@@ -1,0 +1,98 @@
+/* ==========================================================================
+   促融共竞 #2 · 复刻  css/emote.css   （第 105 轮 · 线 D：官方表情图）
+   --------------------------------------------------------------------------
+   为什么单独一张表：表情/聊天这一块的样式原本散在 endfield.css 的「表情系统」小节里，
+   本轮把「格子里的文字换成官方表情图」这件事的所有新增/覆盖规则集中在这里，
+   只在 index.html 里**多挂一行 <link>**（排在 endfield.css 之后 → 同特异性下它赢），
+   不去动 endfield.css / battle.css / screens.css，避免和别的改动线撞车。
+
+   素材（本轮新增，全部从参考项目原样复制，没有改动参考项目里的任何文件）：
+     assets/ui/emoticon/<dir>/<picId>.png   36 张官方表情图（6 套组 × 6 张，120×120 PNG/RGBA）
+   格子底板 / 气泡底板 / 锁按钮仍然是仓库里已有的官方图集
+   assets/ui/coop/actmultiv3_emoticon_panel#0(.a).png（运行时 RGB+alpha 合成，见 js/ui/lan.js）。
+   唯一强调色：#1a3ec8（--ef-signal）。没有任何 emoji 字符。
+   ========================================================================== */
+
+/* ---------- 0. 通用：官方表情图本体（面板格子 / 两种气泡共用） ---------- */
+.lan-eart{display:block;object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+
+/* ---------- 1. 面板格子：底板之上铺官方表情图 ---------- */
+/* 官方 item_bg 是浅色圆角盘面，四周留 3px 内缩；表情图再往里收 4px，压在盘面中央。 */
+.lan-ebtn .lan-eart{position:absolute;left:4px;top:4px;right:4px;bottom:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+
+/* 图没拿到（离线/被裁掉）时不留白框：退回文字标签，功能不因为一张图挂掉 */
+.lan-ebtn.is-noart .lan-eart{display:none}
+.lan-ebtn .lan-ebtn-txt{display:none;font-size:11px;line-height:1.1;color:#141414;text-align:center;max-width:100%;word-break:break-word}
+.lan-ebtn.is-noart .lan-ebtn-txt{display:block}
+
+/* 锁定态：官方 lock_btn 盖在表情图上。原来用的暗罩是对着文字标签定的，
+   现在底下是彩色表情图，暗罩要更实一点，锁才读得出来。 */
+.lan-ebtn .lan-elock{left:50%;top:50%;transform:translate(-50%,-50%);width:26px;height:15px}
+.lan-ebtn.is-locked::before{background:rgba(8,10,14,.52)}
+.lan-ebtn.is-locked{border-radius:4px}
+.lan-ebtn.is-locked .lan-eart{filter:grayscale(1) brightness(.72)}
+
+/* 「待开放」= 线上 id 还没进服务器白名单（战斗外唯一一种锁定）。
+   和「官方规则锁定」长得一样，但 tooltip 说得清是哪一种、为什么。 */
+.lan-ebtn.is-pending::after{content:'';position:absolute;right:2px;top:2px;width:5px;height:5px;border-radius:50%;
+  background:#1a3ec8;box-shadow:0 0 0 1px rgba(0,0,0,.55)}
+
+/* 冷却中（官方 chatCD = 1 秒）：整格半透明，参考项目 .ewheel__item:disabled 同款 */
+.lan-ebtn.is-cooling{opacity:.5}
+.lan-ebtn:disabled{cursor:default;filter:none}
+
+/* ---------- 1b. 面板下缘那一行：官方套组名很长（「表情套组：卫戍协议」），要单独占一行 ----------
+   原来套组名与页码点挤在同一条 56px 宽的槽里（还是给「通用」这种两个字的名字留的），
+   换成官方名之后必然被截成「表情套组…」。这里把套组名整行居中放上一行、页码点与 ‹ › 放下一行，
+   战斗面板与非战斗浮条用同一套相对位置，只是基准高度不同。 */
+.lan-epanel .lan-eglabel{left:12px;right:12px;max-width:none;bottom:64px;text-align:center;
+  font-size:11px;line-height:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lan-epanel .lan-ppdots{left:50%;transform:translateX(-50%);bottom:44px}
+.lan-epanel .lan-enav{bottom:42px;font-size:15px;line-height:13px}
+.lan-epanel .lan-enav.is-prev{left:18px}
+.lan-epanel .lan-enav.is-next{right:18px}
+/* 浮条：整条加高 24px 给套组名那一行让位（fixed 定位向上长，不会顶掉别的东西） */
+.lan-ebar .lan-epager{height:210px}
+.lan-ebar .lan-eglabel{left:12px;right:12px;max-width:none;bottom:26px;text-align:center;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;font-size:11px}
+.lan-ebar .lan-ppdots{bottom:9px}
+.lan-ebar .lan-enav{bottom:7px}
+
+/* ---------- 2. 战斗内两种气泡：官方 popup 底板 + 表情图 + 阵营徽标/昵称 ---------- */
+/* 官方底板 134×129 的盘面内区约 110×77（.leb-in 已经框好了），
+   昵称一行 11px 再加 3px 间距，剩下的 63px 给表情图 → 图给 56×56，正好不顶出尾巴那一侧的边。 */
+.lan-ebub .leb-in{gap:3px}
+.lan-ebub .leb-art{display:flex;align-items:center;justify-content:center;width:56px;height:56px;max-width:100%}
+.lan-ebub .leb-art .lan-eart{width:100%;height:100%}
+/* 不认识的 id（旧版本对端 / 手搓帧）：还是给一行文字，别留一个空气泡 */
+.lan-ebub .leb-t{font-size:15px;font-weight:700;color:#fff;text-shadow:0 2px 6px #000;line-height:1.15;word-break:break-word}
+
+/* ---------- 3. 战斗外（房间 / 备赛）浮泡：同一张官方表情图 ---------- */
+.lan-emote .le-art{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 auto}
+.lan-emote .le-art .lan-eart{width:100%;height:100%}
+.lan-emote .le-t{color:#dfe6f2;font-size:13px}
+
+/* ---------- 3b. 联机面板（K.modal）里的「交流 · 表情」行：同一批官方表情图 ---------- */
+/* 原先是 13 个文字按钮（.lan-mini 只有字号和内边距），现在换成 36 张 26px 的官方表情图，
+   一行 6 个，6 行放得下面板高度。 */
+.lan-panel .lan-mini{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  padding:0;margin-left:0;background:rgba(242,240,234,.10)}
+.lan-panel .lan-mini .lan-mini-art{display:block;width:26px;height:26px}
+.lan-panel .lan-mini .lan-mini-art .lan-eart{width:100%;height:100%}
+/* 线上 id 还没进白名单：压暗 + 右上角一个强调色点（和面板里的 is-pending 同一套语义） */
+.lan-panel .lan-mini.is-pending{position:relative;opacity:.5}
+.lan-panel .lan-mini.is-pending::after{content:'';position:absolute;right:1px;top:1px;width:5px;height:5px;border-radius:50%;
+  background:#1a3ec8;box-shadow:0 0 0 1px rgba(0,0,0,.55)}
+
+/* ---------- 4. 非战斗浮条 #lan-ebar：格子尺寸跟战斗面板一致，只是底板换成深色 ---------- */
+/* 浮条底板是深色的（endfield.css 19.5），所以「待开放」那把小锁要提亮一点才看得见。 */
+.lan-ebar .lan-elock{filter:brightness(1.25)}
+.lan-ebar .lan-ebtn.is-locked::before{background:rgba(4,5,8,.6)}
+
+/* ---------- 5. 局内聊天：展开/收起的状态只由 .on 决定，这里只补两点 ---------- */
+/* 收起时整条聊天（400×44 的空行）不该再挡住战场点击：容器让出指针，只留「聊天」按钮可点。
+   原来收起后那条 285px 的空白行一直吃点击，想点它底下的格子会没反应。 */
+.lan-chat:not(.on){pointer-events:none}
+.lan-chat:not(.on) .lan-chatbtn{pointer-events:auto}
+/* 输入框获得焦点时给整条聊天一个明确的「正在输入」提示，Esc / 点外部都能收 */
+.lan-chat.on .lan-chatlog{box-shadow:0 6px 20px rgba(0,0,0,.5),0 0 0 1px rgba(26,62,200,.35)}

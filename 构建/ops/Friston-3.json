@@ -1,0 +1,1 @@
+{"name":"Friston-3","id":"char_4093_frston","rarity":0,"class":"重装","branch":"铁卫","pos":"近战位","trait":"能够阻挡三个敌人，且不受部署数量限制，但再部署时间极长","nation":"罗德岛","coder":"过失帝国","cost":["3"],"block":"3","aspd":"1.2s","stats":{"e0":"1152","e0a":"198","e0d":"235","e0r":"0"},"skills":[],"talents":[{"name":"存续·II","cond":"潜能2","eff":"部署后10秒内周围八格的所有友方单位获得55点"}]}

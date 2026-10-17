@@ -1,0 +1,354 @@
+[
+  {
+    "name": "hard",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard",
+    "sha": "7031d441b668b34f63fa23659d8bba0946c3d517",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7031d441b668b34f63fa23659d8bba0946c3d517",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7031d441b668b34f63fa23659d8bba0946c3d517",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_end-l-1.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json",
+    "sha": "c99338cb7fc304ae69b3c0d923b56022fd1ef914",
+    "size": 502714,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/c99338cb7fc304ae69b3c0d923b56022fd1ef914",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/c99338cb7fc304ae69b3c0d923b56022fd1ef914",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_end-l-2.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json",
+    "sha": "184bf87a015aa6ec83626e9c7ac132ebd9c22087",
+    "size": 497054,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/184bf87a015aa6ec83626e9c7ac132ebd9c22087",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/184bf87a015aa6ec83626e9c7ac132ebd9c22087",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_end-l-3.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json",
+    "sha": "412e2f406e11acd8f626ab23c6eb636f945c5055",
+    "size": 513027,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/412e2f406e11acd8f626ab23c6eb636f945c5055",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/412e2f406e11acd8f626ab23c6eb636f945c5055",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-1.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json",
+    "sha": "7ed5546f378bece177e4dedbf5eb23a0e6ed9ea1",
+    "size": 494268,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/7ed5546f378bece177e4dedbf5eb23a0e6ed9ea1",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/7ed5546f378bece177e4dedbf5eb23a0e6ed9ea1",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-2.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json",
+    "sha": "b442d6ff07de69225137021d33e5ce648cf04964",
+    "size": 498884,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/b442d6ff07de69225137021d33e5ce648cf04964",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/b442d6ff07de69225137021d33e5ce648cf04964",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-3.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json",
+    "sha": "af67b5a639091fd6bccb47a7d6eef6d82e21c8ef",
+    "size": 497866,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/af67b5a639091fd6bccb47a7d6eef6d82e21c8ef",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/af67b5a639091fd6bccb47a7d6eef6d82e21c8ef",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-4.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json",
+    "sha": "ee2d03ede819498f0553a7ae5c2b532ee4a49841",
+    "size": 491104,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/ee2d03ede819498f0553a7ae5c2b532ee4a49841",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/ee2d03ede819498f0553a7ae5c2b532ee4a49841",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-5.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json",
+    "sha": "cefb1dabec30f823b514f9ca2fbb12dd67d7b298",
+    "size": 494299,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/cefb1dabec30f823b514f9ca2fbb12dd67d7b298",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/cefb1dabec30f823b514f9ca2fbb12dd67d7b298",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-6.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json",
+    "sha": "6c5450fd06dff2a6a6ca4b91c67fe9e16d1c76ef",
+    "size": 498907,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/6c5450fd06dff2a6a6ca4b91c67fe9e16d1c76ef",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/6c5450fd06dff2a6a6ca4b91c67fe9e16d1c76ef",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-7.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json",
+    "sha": "3f84336653905086bc9cdd81dc11590830ca9f7d",
+    "size": 501763,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/3f84336653905086bc9cdd81dc11590830ca9f7d",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/3f84336653905086bc9cdd81dc11590830ca9f7d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-8.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json",
+    "sha": "f1209d51e98df2bb6072c1b29d6dd84b5a95916d",
+    "size": 491106,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/f1209d51e98df2bb6072c1b29d6dd84b5a95916d",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/f1209d51e98df2bb6072c1b29d6dd84b5a95916d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-b-1.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json",
+    "sha": "0f6b9652a88f7e89ec1f047dcb30be9baeed3a1c",
+    "size": 465747,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/0f6b9652a88f7e89ec1f047dcb30be9baeed3a1c",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/0f6b9652a88f7e89ec1f047dcb30be9baeed3a1c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-b-2.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json",
+    "sha": "0b4c4e606ed508f5ccb2713dad2f447bd4748602",
+    "size": 469467,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/0b4c4e606ed508f5ccb2713dad2f447bd4748602",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/0b4c4e606ed508f5ccb2713dad2f447bd4748602",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-b-3.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json",
+    "sha": "fdf3a24e1e3fcec4bf5c278a8fec71fe7cbb74ea",
+    "size": 499668,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/fdf3a24e1e3fcec4bf5c278a8fec71fe7cbb74ea",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/fdf3a24e1e3fcec4bf5c278a8fec71fe7cbb74ea",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-b-4.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json",
+    "sha": "afbe6f8ab878f5a52e99f1e35ec01b8954b1f323",
+    "size": 474459,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/afbe6f8ab878f5a52e99f1e35ec01b8954b1f323",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/afbe6f8ab878f5a52e99f1e35ec01b8954b1f323",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_mid-lr-t-1.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json",
+    "sha": "a877d103928e5cd85403bc62a738676a6bf528c2",
+    "size": 472481,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/a877d103928e5cd85403bc62a738676a6bf528c2",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/a877d103928e5cd85403bc62a738676a6bf528c2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_start-r-1.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json",
+    "sha": "9fb5ba818ec8e8ee0244116b8e69b5fe6b35a0c2",
+    "size": 490774,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/9fb5ba818ec8e8ee0244116b8e69b5fe6b35a0c2",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/9fb5ba818ec8e8ee0244116b8e69b5fe6b35a0c2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_start-r-2.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json",
+    "sha": "aba88dcfc539c83222c6e39666b7f4c7167d5e43",
+    "size": 494566,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/aba88dcfc539c83222c6e39666b7f4c7167d5e43",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/aba88dcfc539c83222c6e39666b7f4c7167d5e43",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_start-r-3.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json",
+    "sha": "6ac7e47c578fd7cc29bef06370a3e257db95e82d",
+    "size": 492670,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/6ac7e47c578fd7cc29bef06370a3e257db95e82d",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/6ac7e47c578fd7cc29bef06370a3e257db95e82d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_start-r-4.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json",
+    "sha": "5e659bbfc76774709faf0cef247bac202fbfebbf",
+    "size": 496462,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/5e659bbfc76774709faf0cef247bac202fbfebbf",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/5e659bbfc76774709faf0cef247bac202fbfebbf",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json"
+    }
+  },
+  {
+    "name": "training",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/training",
+    "sha": "8387819ee147b8d2d054be4d7d08bf1fc459a286",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/8387819ee147b8d2d054be4d7d08bf1fc459a286",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/8387819ee147b8d2d054be4d7d08bf1fc459a286",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training"
+    }
+  }
+]

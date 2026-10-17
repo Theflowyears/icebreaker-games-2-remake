@@ -1,0 +1,155 @@
+/* ==========================================================================
+   促融共竞 #2 · 复刻  基础层
+   舞台 1920x1080，整体等比缩放；两套主题：暗色战场 / 亮色赛前
+   ========================================================================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  /* ---- 历史品牌令牌（第 114 轮收口）----
+     这两个色（青 #2fb6c6 / 品红 #e0324b）是第 94 轮之前的活动配色，与终末地设计语言
+     「奶油纸 + 墨黑 + 唯一强调色钴蓝」不是一套。第 114 轮把令牌本身重新指向设计系统，
+     于是所有还在引用它们的旧规则（kit.css / screens.css / battle.css）一次性收敛，
+     不必逐条删改：主色 → 钴蓝；副色 → 危险赤（语义色：警告 / 对手方 / 危险动作用它）。 */
+  --brand-teal:#1a3ec8;          /* = --ef-signal 钴蓝 */
+  --brand-teal-d:#12309e;        /* = --ef-signal-deep */
+  --brand-red:#d63b2f;           /* = --ef-bad 危险赤（不再作主按钮底色） */
+  --brand-red-d:#a8271f;
+  --brand-gold:#d9822b;          /* = --ef-warn 琥珀（仅剩语义：警告） */
+
+  /* ---- 暗色战场主题 ---- */
+  --dk-bg:#0a0a0b;
+  --dk-panel:rgba(28,26,28,.78);
+  --dk-panel-2:rgba(18,17,18,.86);
+  --dk-line:rgba(255,255,255,.22);
+  --dk-line-2:rgba(255,255,255,.10);
+  --dk-text:#ffffff;
+  --dk-text-2:rgba(255,255,255,.62);
+  --dk-text-3:rgba(255,255,255,.38);
+
+  /* ---- 亮色赛前主题（官方赛前界面是浅色）---- */
+  --lt-bg:#e9e9e9;
+  --lt-bg-2:#f5f5f5;
+  --lt-panel:#ffffff;
+  --lt-ink:#111111;
+  --lt-ink-2:#4a4a4a;
+  --lt-ink-3:#8b8b8b;
+  --lt-line:#d2d2d2;
+  --lt-shadow:0 6px 22px rgba(0,0,0,.18);
+
+  /* ---- 通用 ---- */
+  --ok:#8fc41e;
+  --warn:#f8b729;
+  --info:#019efe;
+  --sp:#ffd200;
+
+  --skew:-8deg;                  /* 官方斜切面板角度 */
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+html,body{
+  height:100%;width:100%;overflow:hidden;background:#000;
+  color:var(--dk-text);
+  font-family:"FZLanTingHeiS-R-GB","Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  font-variant-numeric:tabular-nums;
+}
+
+/* ---------- 舞台：固定 1920x1080，居中缩放 ---------- */
+#stage{
+  position:absolute;left:50%;top:50%;width:1920px;height:1080px;
+  margin:-540px 0 0 -960px;transform-origin:center center;
+  background:#000;overflow:hidden;
+}
+#stage.theme-light{background:var(--lt-bg);color:var(--lt-ink)}
+
+/* ---------- 屏幕 ---------- */
+.screen{position:absolute;inset:0;display:none;overflow:hidden}
+.screen.on{display:block}
+
+/* 屏幕出现动画（官方风格：轻微上浮 + 淡入） */
+@keyframes akIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.screen.on.anim{animation:akIn .22s var(--ease) both}
+@keyframes akFade{from{opacity:0}to{opacity:1}}
+.fadein{animation:akFade .25s var(--ease) both}
+
+/* ---------- 滚动条（官方是不可见细条） ---------- */
+.scrollY{overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
+.scrollY::-webkit-scrollbar{width:8px;height:8px}
+.scrollY::-webkit-scrollbar-track{background:transparent}
+.scrollY::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:4px}
+.theme-light .scrollY{scrollbar-color:rgba(0,0,0,.2) transparent}
+.theme-light .scrollY::-webkit-scrollbar-thumb{background:rgba(0,0,0,.2)}
+.scrollX{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.scrollX::-webkit-scrollbar{display:none}
+
+/* ---------- 通用小工具 ---------- */
+.abs{position:absolute}
+.row{display:flex;align-items:center}
+.col{display:flex;flex-direction:column}
+.center{display:flex;align-items:center;justify-content:center}
+.grow{flex:1 1 auto;min-width:0;min-height:0}
+.nosel{user-select:none}
+.click{cursor:pointer}
+.hide{display:none!important}
+.dim{opacity:.62}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* 文字 */
+.t-en{letter-spacing:.22em;text-transform:uppercase}
+.t-title{font-weight:700;letter-spacing:.04em}
+.t-shadow{text-shadow:0 2px 6px rgba(0,0,0,.7)}
+
+/* 官方细分隔线 */
+.hr{height:1px;background:var(--dk-line-2);width:100%}
+.theme-light .hr{background:var(--lt-line)}
+
+/* ---------- 加载遮罩 ---------- */
+#bootmask{position:absolute;inset:0;background:#000;z-index:9999;display:flex;align-items:center;justify-content:center;
+  transition:opacity .4s ease}
+#bootmask.off{opacity:0;pointer-events:none}
+
+/* ---------- Toast（可排队 + 同文案合并 ×N） ---------- */
+#toasts{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);z-index:9000;
+  display:none;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+#toasts.on{display:flex}
+#toasts .tst{background:var(--ef-ink);border-left:4px solid var(--ef-signal);
+  color:#fff;padding:0 24px;min-height:48px;font-size:17px;font-weight:700;letter-spacing:.04em;
+  white-space:nowrap;display:flex;align-items:center;gap:10px;animation:tstIn .18s ease}
+#toasts .tst-n{color:var(--ef-signal-lit);font-size:15px;font-weight:800}
+@keyframes tstIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* 兼容：旧的单槽节点若仍被别处创建，保持同样外观 */
+#toast{position:absolute;left:50%;bottom:120px;transform:translateX(-50%);z-index:9000;
+  background:var(--ef-ink);border-left:4px solid var(--ef-signal);
+  color:#fff;padding:0 24px;min-height:48px;display:flex;align-items:center;
+  font-size:17px;font-weight:700;letter-spacing:.04em;opacity:0;transition:opacity .2s ease;pointer-events:none;white-space:nowrap}
+#toast.on{opacity:1}
+
+/* ---------- 模态 ---------- */
+#modal{position:absolute;inset:0;z-index:9500;display:none}
+#modal.on{display:block}
+#modal .mask{position:absolute;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(2px)}
+#modal .box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:520px;max-width:1100px;
+  background:var(--dk-panel-2);border:1px solid var(--dk-line);padding:0;
+  /* 弹窗面板永远是深底（--dk-panel-2），但 #stage.theme-light 会把 color 设成 --lt-ink(#111)，
+     于是亮色屏上的弹窗标题变成「深底黑字」完全看不见（squad 的快捷编队/清空确认、
+     赛季手册的玩法说明弹窗都是这样）。这里把弹窗内的默认前景色钉回深色主题。 */
+  color:var(--dk-text)}
+/* 同理：亮色主题把 .ak-btn.ghost 的文字改成了 #111，放进深色弹窗里就是「深底黑字」 */
+#modal .box .ak-btn.ghost{color:#fff;border-color:var(--dk-line)}
+#modal .box .ak-btn.ghost:hover{background:rgba(255,255,255,.10)}
+/* ---------------- 全局返回大厅（除大厅/战斗外都显示） ----------------
+   原来它是 left:18px;top:14px 的悬浮小块，而各屏的 .topstrip 从 left:40px 起排，
+   于是它正好压在顶栏 logo 上（截图证据：文档/shots/82c-*）。现在把它做成顶栏最左侧的一段，
+   再由下面的 :has() 规则给 .topstrip 让出槽位——不改任何一屏的 JS，room/prep/match 一起受益。 */
+#globalback{position:absolute;left:18px;top:9px;z-index:9998;display:none;
+  background:rgba(20,20,22,.82);color:#fff;border:1px solid rgba(255,255,255,.28);
+  font-family:inherit;font-size:16px;padding:0 20px;height:44px;cursor:pointer;border-radius:0}
+#globalback:hover{background:var(--ef-signal);border-color:var(--ef-signal);color:var(--ef-signal-ink)}
+#globalback.on{display:block}
+/* 有顶栏赛事条的屏幕（stages/squad/manual/heat/match/room/prep）：返回键变成顶栏最左的一段，
+   并让 .topstrip 空出左侧槽位 —— 原来它固定在 left:18px;top:14px，正好压在顶栏 logo 上。 */
+#stage:has(#globalback.on):has(.topstrip) #globalback{left:0;top:0;height:72px;padding:0 24px 0 22px;
+  border:0;border-right:1px solid rgba(255,255,255,.20);border-radius:0;
+  background:rgba(18,19,22,.94);font-size:15px;letter-spacing:.04em}
+#stage:has(#globalback.on) .topstrip{padding-left:196px}

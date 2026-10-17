@@ -1,0 +1,872 @@
+{{限时显示duo|end={{#show:{{FULLPAGENAME}}|?活动结束时间#ISO}}|content={{#lst:促融共竞|促融共竞计时板}}}}{{活动信息
+|类型=促融共竞
+|名称=「促融共竞」#2
+|名称缩短=促融共竞 #2
+|副标题=RHODES ISLAND ICEBREAKER GAMES #2
+|活动开始时间=2025-10-21 16:00
+|活动结束时间=2025-11-11 03:59
+|兑换结束时间=2025-11-14 03:59
+|标题图文件名=活动预告 促融共竞02 01.jpg
+|官网链接=0715
+|公告=促融共竞/02/活动公告
+|参加条件关卡=[[3-8|主线关卡3-8]]
+|限时寻访1=[[寻访模拟/联合行动20|联合行动]]
+}}
+<center>{{促融共竞导航}}</center>
+<templatestyles src="促融共竞/styles.css" />
+==项目一览==
+* 可在活动大厅点击“关卡”先行查看所有项目详情，或在比赛准备开始前确认项目。
+{{登场敌人
+|标题=促融共竞 #2
+|活动名称=促融共竞S2
+|标题样式=background:linear-gradient(90deg, #35b4c3 5px, transparent 5px), linear-gradient(45deg,#c8c8c8, #efefef 28%, #f3f3f3 82%,#3ab3c3ad 82% 90%, #d4143dad 90%);color:#5a595a;
+|环境信息=欢迎本届比赛的'''全新'''参赛嘉宾们！<br>准备好在障碍漂航中和TA们打成一片了吗？
+|宽度=80
+|数量=9
+}}
+<tabber>
+初级赛=
+{| class="wikitable" style="display:table;white-space:normal;text-align:center;width:min(690px, 100%);table-layout:fixed;"
+|colspan=9 style="background:#52b9cb;color:white;text-align:left;"|<span style="font-size: large;">'''初级赛'''</span>
+|-
+!colspan=9 style="background:#d0294c;color:white"|常规项目
+|-
+|colspan=9 style="text-align:left;"| {{mdi|timer-lock-open}} IG-8~14 于活动第7日（10/28）解锁
+|-
+|colspan=3|{{关卡链接|IG-1|act2multi_01}}
+|colspan=3|{{关卡链接|IG-2|act2multi_02}}
+|colspan=3|{{关卡链接|IG-3|act2multi_03}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''清除''' 46敌人
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''渗透''' 16[[特别行动队队长|队长]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''占垒''' 3[[留声机]]
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''清除''' 45 → 55敌人
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''渗透''' 20 → 30[[特别行动队队长|队长]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''占垒''' 4 → 8[[留声机]]
+|-
+|colspan=3|{{关卡链接|IG-4|act2multi_rm01}}
+|colspan=3|{{关卡链接|IG-5|act2multi_04}}
+|colspan=3|{{关卡链接|IG-6|act2multi_05}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''营救''' 4[[乌萨斯平民|平民]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''清除''' 30敌人
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''营救''' 3[[乌萨斯平民|平民]]
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''营救''' 3 → 5[[乌萨斯平民|平民]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''清除''' 32 → 40敌人
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''营救''' 4 → 9[[乌萨斯平民|平民]]
+|-
+|colspan=3|{{关卡链接|IG-7|act2multi_06}}
+|colspan=3|{{关卡链接|IG-8|act2multi_rm02}}
+|colspan=3|{{关卡链接|IG-9|act2multi_07}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 150秒
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''占垒''' 4[[留声机]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]17格
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 150 → 180秒
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''占垒''' 4 → 5[[留声机]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]14 → 21格
+|-
+|colspan=3|{{关卡链接|IG-10|act2multi_08}}
+|colspan=3|{{关卡链接|IG-11|act2multi_rm03}}
+|colspan=3|{{关卡链接|IG-12|act2multi_09}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]10格
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''渗透'''6[[岗哨密探长|密探]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''突击''' 所有领袖
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''护送''' [[反巫术变位炸弹|炸弹]]6 → 10格
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''渗透'''6 → 12[[岗哨密探长|密探]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''突击''' 50% → 所有领袖
+|-
+|colspan=3|{{关卡链接|IG-13|act2multi_10}}
+|colspan=3|{{关卡链接|IG-14|act2multi_rm04}}
+|colspan=3|
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 150秒
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]15格
+|colspan=3| 
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 150 → 180秒
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]15 → 25格
+|colspan=3|
+|-
+! colspan=9 style="background:#51e1c4;color:#222"|障碍漂航
+|-
+|colspan=9|{{关卡链接|IG-OR-1|act2multi raft}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|获得1000分
+|colspan=2|获得2000分
+|colspan=2|获得4000分
+|-
+! colspan=9 style="background:#3cbfd0;color:#222"|堡垒守御
+|-
+|colspan=9 style="text-align:left;"| {{mdi|timer-lock-open}} 活动第7日（10/28）解锁
+|-
+|colspan=3|{{关卡链接|IG-DF-1|act2multi_fortress-01}}
+|colspan=3|{{关卡链接|IG-DF-2|act2multi_fortress-02}}
+|colspan=3|{{关卡链接|IG-DF-3|act2multi_fortress-rm01}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|坚守1波次
+|colspan=2|坚守2波次
+|colspan=2|坚守4波次
+|-
+| colspan=9 style="background:#2f2f2f;" | 
+|-
+! colspan=9 | {{mdi|dumbbell}} 训练场
+|-
+| colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 万事开头都需教学（解锁匹配参赛之前必须完成教学赛）<br>完成常规项目教程解锁障碍漂航教程
+|-
+|colspan=3|{{关卡链接|IG-TR-1|act1multi_tr01}}
+|colspan=3|{{关卡链接|IG-TR-2|act2multi tr02}}
+|colspan=3|{{关卡链接|IG-TR-3|act1multi_tr03}}
+|}
+|-|
+高级赛=
+{| class="wikitable" style="display:table;white-space:normal;text-align:center;width:min(690px, 100%);table-layout:fixed;"
+|colspan=9 style="background:#c5893c;color:white;text-align:left;"|<span style="font-size: large;">'''高级赛'''</span>
+|-
+!colspan=9 style="background:#d0294c;color:white"|常规项目
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 初级赛合计获得9枚嘉奖印章解锁<br>{{mdi|timer-lock-open}} IG-EX-8~14 于活动第7日（10/28）解锁
+|-
+|colspan=3|{{关卡链接|IG-EX-1|act2multi_ex01}}
+|colspan=3|{{关卡链接|IG-EX-2|act2multi_ex02}}
+|colspan=3|{{关卡链接|IG-EX-3|act2multi_ex03}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''清除''' 46敌人
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''渗透''' 16[[特别行动队队长|队长]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''占垒''' 3[[留声机]]
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''清除''' 45 → 55敌人
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''渗透''' 20 → 30[[特别行动队队长|队长]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''占垒''' 4 → 8[[留声机]]
+|-
+|colspan=3|{{关卡链接|IG-EX-4|act2multi_rm-ex01}}
+|colspan=3|{{关卡链接|IG-EX-5|act2multi_ex04}}
+|colspan=3|{{关卡链接|IG-EX-6|act2multi_ex05}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''营救''' 4[[乌萨斯平民|平民]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''清除''' 30敌人
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''营救''' 3[[乌萨斯平民|平民]]
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''营救''' 3 → 5[[乌萨斯平民|平民]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''清除''' 32 → 40敌人
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''营救''' 4 → 9[[乌萨斯平民|平民]]
+|-
+|colspan=3|{{关卡链接|IG-EX-7|act2multi_ex06}}
+|colspan=3|{{关卡链接|IG-EX-8|act2multi_rm-ex02}}
+|colspan=3|{{关卡链接|IG-EX-9|act2multi_ex07}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 150秒
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''占垒''' 4[[留声机]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]17格
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 150 → 180秒
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''占垒''' 4 → 5[[留声机]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]14 → 21格
+|-
+|colspan=3|{{关卡链接|IG-EX-10|act2multi_ex08}}
+|colspan=3|{{关卡链接|IG-EX-11|act2multi_rm-ex03}}
+|colspan=3|{{关卡链接|IG-EX-12|act2multi_ex09}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]10格
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''渗透'''6[[岗哨密探长|密探]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''突击''' 所有领袖
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''护送''' [[反巫术变位炸弹|炸弹]]6 → 10格
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''渗透'''6 → 12[[岗哨密探长|密探]]
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''突击''' 50% → 所有领袖
+|-
+|colspan=3|{{关卡链接|IG-EX-13|act2multi_ex10}}
+|colspan=3|{{关卡链接|IG-EX-14|act2multi_rm-ex04}}
+|colspan=3|
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 150秒
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]15格
+|colspan=3| 
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 150 → 180秒
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2| '''护送''' [[反巫术变位炸弹|炸弹]]15 → 25格
+|colspan=3|
+|-
+! colspan=9 style="background:#51e1c4;color:#222"|障碍漂航
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 初级赛合计获得3枚嘉奖印章解锁
+|-
+|colspan=9|{{关卡链接|IG-OR-2|act2multi ex-raft}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|获得3000分
+|colspan=2|获得6000分
+|colspan=2|获得12000分
+|-
+! colspan=9 style="background:#3cbfd0;color:#222"|堡垒守御
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 初级赛合计获得6枚嘉奖印章解锁<br>{{mdi|timer-lock-open}} 活动第7日（10/28）解锁
+|-
+|colspan=3|{{关卡链接|IG-DF-4|act2multi_fortress-ex-01}}
+|colspan=3|{{关卡链接|IG-DF-5|act2multi_fortress-ex-02}}
+|colspan=3|{{关卡链接|IG-DF-6|act2multi_fortress-ex-rm01}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|坚守3波次
+|colspan=2|坚守5波次
+|colspan=2|坚守7波次
+|}
+|-|
+特级赛=
+{| class="wikitable" style="display:table;white-space:normal;text-align:center;width:min(690px, 100%);table-layout:fixed;"
+|colspan=9 style="background:#861221;color:white;text-align:left;"|<span style="font-size: large;">'''特级赛'''</span>
+|-
+!colspan=9 style="background:#d0294c;color:white"|常规项目
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 高级赛合计获得18枚嘉奖印章解锁<br>{{mdi|timer-lock-open}} IG-S-3 于活动第7日（10/28）解锁
+|-
+|colspan=3|{{关卡链接|IG-S-1|act2multi_hard-01}}
+|colspan=3|{{关卡链接|IG-S-2|act2multi_hard-02}}
+|colspan=3|{{关卡链接|IG-S-3|act2multi_hard-03}}
+|-
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''渗透''' 18[[岗哨密探长|密探]]
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 150秒
+|class="stgbge"|{{mdi|numeric-1-circle-outline}}
+|colspan=2| '''生存''' 210秒
+|-
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''突击''' 70% → 所有领袖
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 180 → 210秒
+|class="stgbge"|{{mdi|numeric-2-circle-outline}}{{mdi|plus-thick}}
+|colspan=2|'''生存''' 160 → 190秒
+|-
+! colspan=9 style="background:#51e1c4;color:#222"|障碍漂航
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 高级赛合计获得3枚嘉奖印章解锁
+|-
+|colspan=9|{{关卡链接|IG-S-4|act2multi hard-raft}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|获得4000分
+|colspan=2|获得7000分
+|colspan=2|获得13000分
+|-
+! colspan=9 style="background:#3cbfd0;color:#222"|堡垒守御
+|-
+|colspan=9 style="text-align:left;"| {{mdi|lock-open-variant}} 高级赛合计获得6枚嘉奖印章解锁<br>{{mdi|timer-lock-open}} 活动第7日（10/28）解锁
+|-
+|colspan=9|{{关卡链接|IG-S-5|act2multi_fortress-hard-01}}
+|-
+|colspan=3 class="stgbge"|{{mdi|numeric-1-circle-outline}}{{mdi|numeric-2-circle-outline}}{{mdi|numeric-3-circle-outline}} '''印章规则'''
+|colspan=2|坚守3波次
+|colspan=2|坚守5波次
+|colspan=2|坚守7波次
+|}
+</tabber>
+
+==特殊参赛设置==
+* 【匹配参赛】'''参赛身份'''
+: 在开始匹配前，你需要设定参赛时的身份，这将影响你可以匹配到的玩家身份类型。
+:* '''常规选手'''<br>表示自己将以通常状态出场。可以与其他常规选手匹配。
+:* '''教练'''<br>表示自己将以“帮助协作者”的身份出场。将仅匹配以“学员”身份出场的玩家。<br>※默认无法选择；在【高级赛】的任意4个关卡（不限项目）以3枚嘉奖印章评价完赛后解锁。<br><div style="">此时玩家将佩戴【<div style="display: inline-block;background: #31acbc;border-radius: 50%;outline: solid 3px #3d5c68;width:25px;height:25px;text-align: center;margin-inline: 0.5em;">[[文件:促融共竞 身份 教练 小.png|18px|link=]]</div>教练】标识，完成比赛后该场次赛事将作为'''已协助玩家的场次'''被记录到当前赛季的手册中。</div>
+:* '''学员'''<br>表示自己将以“需要帮助”的身份出场。将仅匹配以“教练”身份出场的玩家。<br><span style="background: #35b4c3; color: white; padding-inline: 5px; border-radius: 2px;">NEW</span> '''使用【学员】身份时，可以无视解锁状态启用【互选模式】。'''
+* <span style="background: linear-gradient(135deg, #42d4da 50%, #9db03f 80%, #ca3f43 80%);padding-inline: 0.5em;border-radius: 10px;">'''互选模式'''</span>
+: 在【高级赛】难度获得18枚嘉奖印章（不限项目）后解锁。
+: 开启后匹配时将只匹配同样开启了【互选模式】的玩家。
+: 以互选模式进入比赛时，'''玩家的最终上阵队伍与选用的比赛风格将在作战开始时与协作者对换。'''
+: ※开启后，各界面将以高亮标识和提示语提示已开启状态，请在此期间多多思考需要给予对方的队伍/对方将要给予你的队伍。
+: ※以组队参赛方式开始时，互选模式由房主控制是否开启。
+
+==编队与比赛风格==
+{{促融共竞比赛风格说明}}
+{| class="wikitable mw-collapsible" style="display:table;white-space:normal;width:100%; max-width:700px;"
+! colspan=3|比赛风格一览
+|-
+!名称
+!比赛风格效果
+!携带物
+|-
+|style="text-align:center;"|[[文件:促融共竞 比赛风格 基础.png|link=|70px]]<br>{{color|#9A72FF|基础 BASIC}}
+|我方干员的攻击力{{color|#d0294c|+10%}}
+|'''[[赛场啦啦队]]'''<hr>部署后一段时间内，双方干员的攻击力{{color|#2ebacb|+20%}}
+|-
+|style="text-align:center;"|[[文件:促融共竞 比赛风格 驻场.png|link=|70px]]<br>{{color|#3E64F6|驻场 ANCHORING}}
+|我方干员在场时攻击力与最大生命值逐渐提升，最多{{color|#2ebacb|+60%}}<br>{{color|#d0294c|'''但'''}} 我方干员再部署时间增加{{color|#d0294c|15%}}
+|'''[[护具分发员]]'''<hr>部署后一段时间内，为在场的双方干员提供{{color|#d0294c|6000}}屏障
+|-
+|style="text-align:center;"|[[文件:促融共竞 比赛风格 游走.png|link=|70px]]<br>{{color|#37CDB2|游走 ROAMING}}
+|我方干员再部署时间减少{{color|#2ebacb|20%}}，初始技力提升{{color|#2ebacb|10}}<br>{{color|#d0294c|'''但'''}} 我方干员可部署人数减少{{color|#d0294c|1}}
+|'''[[混乱烟花箱]]'''<hr>部署后对所有敌人造成伤害，并减少再部署中双方干员的再部署时间至{{color|#d0294c|0}}
+|-
+|style="text-align:center;"|[[文件:促融共竞 比赛风格 攻坚.png|link=|70px]]<br>{{color|#DE4A27|攻坚 OFFENSIVE}}
+|我方干员攻击速度{{color|#2ebacb|+20}}，且造成伤害有{{color|#2ebacb|10%}}概率回复{{color|#d0294c|1}}技力<br>{{color|#d0294c|'''但'''}} 我方干员受到伤害增加{{color|#d0294c|20%}}
+|'''[[猛兽能量饮料]]'''<hr>部署后一段时间内，大幅增加双方干员的攻速，但使防御力和法术抗性减少至{{color|#d0294c|0}}
+|-
+|style="text-align:center;"|[[文件:促融共竞 比赛风格 支援.png|link=|70px]]<br>{{color|#ACCE44|支援 SUPPORTIVE}}
+|我方干员治疗效果提升{{color|#2ebacb|40%}}，且攻击范围内的所有干员每秒技力额外回复{{color|#2ebacb|1}}（不叠加）<br>{{color|#d0294c|'''但'''}} 我方干员造成伤害降低{{color|#d0294c|10%}}
+|'''[[喷射汽水机]]'''<hr>部署后一段时间内，不断喷出汽水瓶砸到随机双方干员，使其获得{{color|#d0294c|+3}}技力
+|-
+|style="text-align:center;"|<span style="background: #35b4c3; color: white; padding-inline: 5px; border-radius: 2px;">NEW</span><br>[[文件:促融共竞 比赛风格 控制.png|link=|70px]]<br>{{color|#FFBB02|控制 DISABLING}}
+|我方干员攻击范围内的敌人受到的一次性晕眩、寒冷、冻结等异常效果影响时间提高{{color|#d0294c|150%}}<br>{{color|#d0294c|'''但'''}} 对于不处于晕眩、寒冷、冻结等异常状态下的敌人造成伤害降低{{color|#d0294c|15%}}
+|'''[[迷幻反射镜]]'''<hr>部署后一段时间内，全场处于异常状态下的敌人受到的物理和法术伤害提升{{color|#d0294c|40%}}，且每隔10秒使攻击范围内的所有敌人晕眩{{color|#d0294c|5}}秒
+|}
+==全新项目【障碍漂航】==
+与协作者一同控制漂流艇，跨越障碍，抵达终点吧！
+{{参阅|促融共竞#项目规则书|【障碍漂航】的基础规则}}
+
+==赛季手册==
+查看赛季手册，可以确认本赛季内的多种赛季记录。
+* '''共竞里程'''记录了本赛季内玩家的个人赛季记录，包括个人名片状态、[[#称号|'''称号''']]、“已完成赛事”数量、作为教练完成的“已协助玩家”数，以及“获赞数”。
+* '''选手影集'''记录了本赛季共竞留下的纪念照片。
+
+===称号===
+'''称号'''为本赛季内与其他玩家游玩时外显的自定义称号，可在共竞里程-左侧个人名片上方查看和修改。
+* 一个完整的称号由'''前缀'''与'''后缀'''组成，玩家可随意搭配给出的前后缀。<br>默认仅解锁“平凡的”“博士”一组前后缀，其余称号前后缀需要完成[[#共竞里程任务|共竞里程任务]]解锁。
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table; white-space:normal; text-align:center; width:14em;"
+!colspan=2|称号前后缀一览
+|-
+!style="width:7em" | 前缀 
+!style="width:7em" | 后缀
+|-
+| 平凡的 || 博士
+|-
+| 可能是 || 运动员
+|-
+| 高大的 || 源石虫
+|-
+| 娇小的 || 探照灯
+|-
+| 木制的 || 观众
+|-
+| 金属的 || 薄荷冰激凌
+|-
+| 源石驱动的 || 雪球
+|-
+| 可加热的 || 甘蓝气泡水
+|-
+| 炎国风 || 岩壳蟹
+|-
+| 雪祀常备 || 海嗣
+|-
+| 龙门特供 || 形象大使
+|-
+| 最新发明的 || 售票员
+|-
+| 想象中的 || 问询台
+|-
+| 卡西米尔式 || 救生员
+|-
+| 真的是 || 颁奖嘉宾
+|-
+| 好吃的 || 朋友
+|-
+| 天选的 || 你
+|-
+| 诚邀见证 || 舵手
+|-
+| 我就是 || 领航员
+|-
+| 经验丰富的 || 赛艇大师
+|-
+| 呼风唤雨的 || 船长
+|-
+| 岿然不动的 || 水上传奇
+|-
+| 看好了！ || 建筑工
+|-
+| 坚持住！ || 安全员
+|-
+| 明白了！ || 维修师
+|-
+| 不知疲倦的 || 街道
+|-
+| 四肢发达的 || 村落
+|-
+| 头脑明晰的 || 小镇
+|-
+| 简直是 || 移动城市
+|-
+| 请勿触碰 || 守护者
+|-
+| 小心 || 最佳导师
+|-
+| 记忆中的 || 我
+|-
+| 动人的 || 赛事干事
+|-
+| 敬请笑纳 || 特邀解说员
+|-
+|  || 理疗师
+|}
+
+===共竞里程任务===
+完成共竞里程任务，获得[[参赛认证-S2|参赛认证]]的同时解锁称号前后缀，个性化你的称号。
+{{cbox2|lv=0|icon=clipboard-check|text='''由于任务需求文本较为复杂，PRTS已为您整理了任务需求，请仔细核对。'''}}
+{|class = "wikitable mw-collapsible mw-collapsed" style = "text-align:center; display:table; white-space:normal; width:min(800px, 100%);"
+|-
+! colspan=2|任务
+! colspan=2|奖励
+|-
+!colspan=4 style="background:#D0294C;color:white"|常规项目
+|-
+|rowspan=14 style="background: linear-gradient(0deg, #31acbc 5px, #e5e5e5 5px);color: #1a9cad;width:4em;"|'''初级赛'''
+|以3枚嘉奖印章完成IG-1
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;width:8em;"|{{mdi|label-outline|flip=h}} 运动员
+|-
+|以3枚嘉奖印章完成IG-2
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 源石虫
+|-
+|以3枚嘉奖印章完成IG-3
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 探照灯
+|-
+|以3枚嘉奖印章完成IG-4
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 观众
+|-
+|以3枚嘉奖印章完成IG-5
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 可能是
+|-
+|以3枚嘉奖印章完成IG-6
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 高大的
+|-
+|以3枚嘉奖印章完成IG-7
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 娇小的
+|-
+|以3枚嘉奖印章完成IG-8
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 薄荷冰激凌
+|-
+|以3枚嘉奖印章完成IG-9
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 雪球
+|-
+|以3枚嘉奖印章完成IG-10
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 甘蓝气泡水
+|-
+|以3枚嘉奖印章完成IG-11
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 岩壳蟹
+|-
+|以3枚嘉奖印章完成IG-12
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 木制的
+|-
+|以3枚嘉奖印章完成IG-13
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 金属的
+|-
+|以3枚嘉奖印章完成IG-14
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 源石驱动的
+|-
+|rowspan=14 style="background: linear-gradient(0deg, #C5893C 5px, #0000 5px), linear-gradient(180deg, #C5893C 5px, #0000 5px), linear-gradient(180deg, #e5e5e5, #e5e5e5);color: #C5893C;"|'''高级赛'''
+|以3枚嘉奖印章完成IG-EX-1
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 海嗣
+|-
+|以3枚嘉奖印章完成IG-EX-2
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 形象大使
+|-
+|以3枚嘉奖印章完成IG-EX-3
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 售票员
+|-
+|以3枚嘉奖印章完成IG-EX-4
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 可加热的
+|-
+|以3枚嘉奖印章完成IG-EX-5
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 炎国风
+|-
+|以3枚嘉奖印章完成IG-EX-6
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 雪祀常备
+|-
+|以3枚嘉奖印章完成IG-EX-7
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 龙门特供
+|-
+|以3枚嘉奖印章完成IG-EX-8
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 问询台
+|-
+|以3枚嘉奖印章完成IG-EX-9
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 救生员
+|-
+|以3枚嘉奖印章完成IG-EX-10
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 颁奖嘉宾
+|-
+|以3枚嘉奖印章完成IG-EX-11
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 最新发明的
+|-
+|以3枚嘉奖印章完成IG-EX-12
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 想象中的
+|-
+|以3枚嘉奖印章完成IG-EX-13
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 卡西米尔式
+|-
+|以3枚嘉奖印章完成IG-EX-14
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 朋友
+|-
+|rowspan=3 style="background: linear-gradient(180deg, #861221 5px, #e5e5e5 5px);color: #861221;"|'''特级赛'''
+|以3枚嘉奖印章完成IG-S-1
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 真的是
+|-
+|以3枚嘉奖印章完成IG-S-2
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 好吃的
+|-
+|以3枚嘉奖印章完成IG-S-3
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 你
+|-
+!colspan=4 style="background:#51e1c4;color:#222"|障碍漂航
+|-
+!style="color: #1a9cad;"|初级赛
+|以3枚嘉奖印章完成IG-OR-1
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 舵手
+|-
+!style="color: #C5893C;"|高级赛
+|以3枚嘉奖印章完成IG-OR-2
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 领航员
+|-
+!style="color: #861221;"|特级赛
+|以3枚嘉奖印章完成IG-S-4
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 赛艇大师
+|-
+!rowspan=4|漂航历程
+|累计部署任意浮板15次（不包括训练赛）
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 经验丰富的
+|-
+|累计部署任意浮板30次（不包括训练赛）
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 船长
+|-
+|一次障碍漂航比赛中击败<红宝石飞翼>、<蓝宝石飞翼><br>或<钻石飞翼>3次（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 呼风唤雨的
+|-
+|一次障碍漂航比赛中击败<红宝石飞翼>、<蓝宝石飞翼><br>或<钻石飞翼>7次（不包括训练赛）
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 水上传奇
+|-
+!colspan=4 style="background:#3CBFD0;color:#222"|堡垒守御
+|-
+|rowspan=3 style="background: linear-gradient(0deg, #31acbc 5px, #e5e5e5 5px);color: #1a9cad;"|'''初级赛'''
+|以3枚嘉奖印章完成IG-DF-1
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 建筑工
+|-
+|以3枚嘉奖印章完成IG-DF-2
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 安全员
+|-
+|以3枚嘉奖印章完成IG-DF-3
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 维修师
+|-
+|rowspan=3 style="background: linear-gradient(0deg, #C5893C 5px, #0000 5px), linear-gradient(180deg, #C5893C 5px, #0000 5px), linear-gradient(180deg, #e5e5e5, #e5e5e5);color: #C5893C;"|'''高级赛'''
+|以3枚嘉奖印章完成IG-DF-4
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 街道
+|-
+|以3枚嘉奖印章完成IG-DF-5
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 村落
+|-
+|以3枚嘉奖印章完成IG-DF-6
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 小镇
+|-
+|rowspan=2 style="background: linear-gradient(180deg, #861221 5px, #e5e5e5 5px);color: #861221;"|'''特级赛'''
+|以3枚嘉奖印章完成IG-S-5
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 移动城市
+|-
+|在IG-S-5中，试炼丰碑伤害达到1000点
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 岿然不动的
+|-
+!rowspan=3|守御历程
+|所有堡垒守御比赛累计抵御10个波次（不包括训练赛）
+|{{道具图标|参赛认证-S2|15|45px}}
+|style="text-align:left;"|{{mdi|label}} 看好了！
+|-
+|所有堡垒守御比赛累计抵御20个波次（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 坚持住！
+|-
+|所有堡垒守御比赛累计抵御50个波次（不包括训练赛）
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 守护者
+|-
+!colspan=4 style="background:linear-gradient(135deg, #51e1c4 10%, #ECECEC 30% 70%, #cfcfcf 90%);color:#222"|大满贯任务
+|-
+!style="color: #C5893C;"|高级赛
+|以3枚嘉奖印章完成所有高级赛
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 天选的
+|-
+!style="color: #861221;"|特级赛
+|以3枚嘉奖印章完成所有特级赛
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 诚邀见证
+|-
+|style="background: linear-gradient(#fff5, white), linear-gradient(135deg, #D0294C, #51e1c4, #198593 70%);color: #7d5924;"|'''ALL'''
+|以3枚嘉奖印章完成所有比赛（不包括训练赛）
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 我就是
+|-
+!colspan=4 style="background:#262626;color:white"|促融历程任务
+|-
+!rowspan=2|指引
+|以教练身份完成3次比赛
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 明白了！
+|-
+|以教练身份完成6次比赛
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 最佳导师
+|-
+!rowspan=2|反转
+|以互选模式完成3次比赛
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 我
+|-
+|以互选模式完成6次比赛
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 不知疲倦的
+|-
+!rowspan=2|近战专长
+|累计使用近战干员造成20000点伤害（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 四肢发达的
+|-
+|累计使用近战干员造成100000点伤害（不包括训练赛）
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 赛事干事
+|-
+!rowspan=2|远程专长
+|累计使用远程干员造成20000点伤害（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 特邀解说员
+|-
+|累计使用远程干员造成100000点伤害（不包括训练赛）
+|{{道具图标|参赛认证-S2|40|45px}}
+|style="text-align:left;"|{{mdi|label}} 头脑明晰的
+|-
+!rowspan=4|赛场一瞥
+|干员累计发动技能超过100次（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 简直是
+|-
+|干员累计承受超过50000点伤害（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 请勿触碰
+|-
+|干员累计治疗50000点（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label-outline|flip=h}} 理疗师
+|-
+|累计部署100次干员（不包括训练赛）
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 小心
+|-
+!rowspan=3|共竞新星
+|累计捐献100点费用
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 记忆中的
+|-
+|累计获得20张照片
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 动人的
+|-
+|累计获得10个赞
+|{{道具图标|参赛认证-S2|25|45px}}
+|style="text-align:left;"|{{mdi|label}} 敬请笑纳
+|}
+
+{{促融共竞选手影集说明|赛季=S2}}
+==赛事热度==
+{{促融共竞参赛认证说明|赛季=S2}}
+{{活动里程碑2/style|bg=linear-gradient(135deg, #ffffff 5%, #e0e0e0 5% 65%, #d1d1d1 65%)|color=#676767}}
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=60|1|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=60|2|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=60|3|中级作战记录|16|{{道具图标|中级作战记录||48px}}}}
+{{活动里程碑2|exp=60|4|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=60|5|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+<!---->
+{{活动里程碑2|exp=70|6|提纯源岩|2|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=70|7|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=70|8|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=70|9|高级作战记录|8|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=70|10|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+<!---->
+{{活动里程碑2|exp=80|11|技巧概要·卷3|5|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=80|12|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(135deg, #f57f17 5%, #e0e0e0 5% 65%, #dfd3ac 65%)}}
+{{活动里程碑2|exp=80|13|家具零件|200|{{道具图标|家具零件||48px}}}}
+{{活动里程碑2|exp=80|14|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=80|15|龙门币|10000|{{道具图标|龙门币||48px}}}}
+<!---->
+{{活动里程碑2|exp=90|16|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=90|17|中级作战记录|16|{{道具图标|中级作战记录||48px}}}}
+{{活动里程碑2|exp=90|18|聚合凝胶|2|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=90|19|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=90|20|“助威团成员”|1|{{名片头像|activity_MULTI2|48px|link=个人头像一览#助威团成员}}|bg=linear-gradient(135deg, #fff 5%, #34b5c0 5% 65%, #4ed8bc 65%)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=100|21|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=100|22|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=100|23|高级作战记录|8|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=100|24|提纯源岩|2|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=100|25|技巧概要·卷3|5|{{道具图标|技巧概要·卷3||48px}}}}
+<!---->
+{{活动里程碑2|exp=100|26|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=100|27|家具零件|200|{{道具图标|家具零件||48px}}}}
+{{活动里程碑2|exp=100|28|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=100|29|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=100|30|聚合凝胶|2|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+<!---->
+{{活动里程碑2|exp=110|31|中级作战记录|16|{{道具图标|中级作战记录||48px}}}}
+{{活动里程碑2|exp=110|32|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=110|33|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=110|34|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=110|35|模组数据块|1|{{道具图标|模组数据块||48px}}|bg=linear-gradient(135deg, #f57f17 5%, #e0e0e0 5% 65%, #dfd3ac 65%)}}
+</ul>
+{| class="wikitable" style="width:min(800px, 100%); display:table; margin-bottom: 5px;"
+!style="background: linear-gradient(180deg, #424242, #34b5c0);color: white;"| 活动第7日（10/28）开放后续热度等级
+|}
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=110|36|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=110|37|提纯源岩|2|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=110|38|高级作战记录|8|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=110|39|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=110|40|技巧概要·卷3|5|{{道具图标|技巧概要·卷3||48px}}}}
+<!---->
+{{活动里程碑2|exp=120|41|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=120|42|家具零件|200|{{道具图标|家具零件||48px}}}}
+{{活动里程碑2|exp=120|43|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(135deg, #f57f17 5%, #e0e0e0 5% 65%, #dfd3ac 65%)}}
+{{活动里程碑2|exp=120|44|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=120|45|一人车队|1|{{皮肤头像|贾维|48px|1}}|bg=linear-gradient(135deg, #fff 5%, #34b5c0 5% 65%, #4ed8bc 65%)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=120|46|中级作战记录|16|{{道具图标|中级作战记录||48px}}}}
+{{活动里程碑2|exp=120|47|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=120|48|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=120|49|聚合凝胶|2|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=120|50|龙门币|10000|{{道具图标|龙门币||48px}}}}
+<!---->
+{{活动里程碑2|exp=120|51|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=120|52|高级作战记录|8|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=120|53|聚酸酯组|3|{{道具图标|聚酸酯组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=120|54|技巧概要·卷3|5|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=120|55|凝胶|3|{{道具图标|凝胶||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+<!---->
+{{活动里程碑2|exp=120|56|提纯源岩|2|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+{{活动里程碑2|exp=120|57|家具零件|200|{{道具图标|家具零件||48px}}}}
+{{活动里程碑2|exp=120|58|转质盐组|3|{{道具图标|转质盐组||48px}}|bg=linear-gradient(135deg, #2196f3 5%, #e0e0e0 5% 65%, #b6d5ef 65%)}}
+{{活动里程碑2|exp=120|59|龙门币|10000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=120|60|聚合凝胶|2|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(135deg, #c973d7 5%, #e0e0e0 5% 65%, #c8bfd9 65%)}}
+</ul>
+{| class="wikitable" style="text-align:center; display:table; white-space:normal; max-width:815px; width:100%;"
+! 报酬合计
+|-
+|{{名片头像|activity_MULTI2|48px|link=个人头像一览#助威团成员}}{{皮肤头像|贾维|48px|1}}{{道具图标|龙门币|9万|48px}}{{道具图标|高级作战记录|32|48px}}{{道具图标|中级作战记录|6
+4|48px}}{{道具图标|技巧概要·卷3|20|48px}}{{道具图标|技巧概要·卷2|40|48px}}<br>{{道具图标|模组数据块|1|48px}}{{道具图标|晶体电子单元|2|48px}}{{道具图标|转质盐组|18|48px}}{{道具图标|聚合凝胶|8|48px}}{{道具图标|凝胶|18|48px}}{{道具图标|提纯源岩|8|48px}}{{道具图标|聚酸酯组|18|48px}}{{道具图标|家具零件|800|48px}}
+|}
+
+==蚀刻章套组==
+{{#widget:MedalShowcase}}
+{{蚀刻章展示|medalgroup=medalGroupActivityAct2multi}}
+
+==音乐鉴赏==
+{{#invoke:MusicTable|table|表格标题=[[文件:图标_促融共竞02.png|x64px|link=]]
+
+|标题1=罗德行进曲
+|样式1=旧曲
+|资源1=https://music.163.com/song/media/outer/url?id=2683364318
+
+|标题2=Against the Rising Tide
+|样式2=
+|资源2=https://music.163.com/song/media/outer/url?id=2757219978
+}}

@@ -1,0 +1,1 @@
+{"name":"CONFESS-47","id":"char_4188_confes","rarity":0,"class":"先锋","branch":"尖兵","pos":"近战位","trait":"能够阻挡两个敌人，且不受部署数量限制，但再部署时间极长","nation":"拉特兰","coder":"抽象Rotate","cost":["3"],"block":"2","aspd":"1.05s","stats":{"e0":"770","e0a":"192","e0d":"154","e0r":"0"},"skills":[],"talents":[{"name":"先付费，再告解·II","cond":"潜能2","eff":"首次阻挡敌人时立即获得2点部署费用，并使该敌人6秒"}]}

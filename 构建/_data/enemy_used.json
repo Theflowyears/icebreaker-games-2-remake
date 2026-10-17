@@ -1,0 +1,898 @@
+[
+ {
+  "id": "enemy_1286_dumcy_2",
+  "name": "特别行动队队长"
+ },
+ {
+  "id": "enemy_1288_duskls",
+  "name": "深池逐火战士"
+ },
+ {
+  "id": "enemy_1290_duflm",
+  "name": "深池引火者"
+ },
+ {
+  "id": "enemy_1291_dusrch",
+  "name": "沼泽探照车"
+ },
+ {
+  "id": "enemy_1293_duswrd",
+  "name": "深池护卫队成员"
+ },
+ {
+  "id": "enemy_1007_slime_3",
+  "name": "源石虫·β"
+ },
+ {
+  "id": "enemy_1021_bslime",
+  "name": "高能源石虫"
+ },
+ {
+  "id": "enemy_1004_mslime",
+  "name": "酸液源石虫"
+ },
+ {
+  "id": "enemy_1023_jmage",
+  "name": "隐形术师"
+ },
+ {
+  "id": "enemy_1020_obsv",
+  "name": "技术侦察兵"
+ },
+ {
+  "id": "enemy_1062_rager",
+  "name": "狂暴宿主士兵"
+ },
+ {
+  "id": "enemy_1173_duspfr",
+  "name": "深池焚毁者"
+ },
+ {
+  "id": "enemy_1174_duholy",
+  "name": "深池伙友卫队"
+ },
+ {
+  "id": "enemy_1175_dushdo",
+  "name": "深池伙友影刃"
+ },
+ {
+  "id": "enemy_1176_dusocr",
+  "name": "深池塑能术师"
+ },
+ {
+  "id": "enemy_1030_wteeth",
+  "name": "拾荒者"
+ },
+ {
+  "id": "enemy_1093_ccsbr",
+  "name": "提亚卡乌战士"
+ },
+ {
+  "id": "enemy_1094_ccspm",
+  "name": "提亚卡乌投矛手"
+ },
+ {
+  "id": "enemy_1096_ccwitch_2",
+  "name": "提亚卡乌大巫"
+ },
+ {
+  "id": "enemy_1177_dufrbl",
+  "name": "净浊之焰"
+ },
+ {
+  "id": "enemy_1259_durwar",
+  "name": "湖畔志愿者"
+ },
+ {
+  "id": "enemy_1260_durmag",
+  "name": "沙堡建筑者"
+ },
+ {
+  "id": "enemy_1262_durplc",
+  "name": "钢铁冲浪教练"
+ },
+ {
+  "id": "enemy_1263_durbus",
+  "name": "全封闭沙滩车"
+ },
+ {
+  "id": "enemy_1088_ltsmer",
+  "name": "莱塔尼亚轻语者"
+ },
+ {
+  "id": "enemy_1092_mdgint",
+  "name": "泥岩巨像"
+ },
+ {
+  "id": "enemy_1185_nmekgt",
+  "name": "梦魇效仿者"
+ },
+ {
+  "id": "enemy_1185_nmekgt_2",
+  "name": "梦魇追随者"
+ },
+ {
+  "id": "enemy_1181_napkgt_2",
+  "name": "骑士领蛰伏者"
+ },
+ {
+  "id": "enemy_1091_mdhmmr",
+  "name": "泥岩小队践行者"
+ },
+ {
+  "id": "enemy_1087_ltwolf",
+  "name": "冬灵猎犬"
+ },
+ {
+  "id": "enemy_1184_cadkgt_2",
+  "name": "散华骑士团精锐"
+ },
+ {
+  "id": "enemy_1100_scorpn_2",
+  "name": "训练用残暴钳兽"
+ },
+ {
+  "id": "enemy_1103_wdkght_2",
+  "name": "沸血骑士团精锐"
+ },
+ {
+  "id": "enemy_1513_dekght",
+  "name": "腐败骑士"
+ },
+ {
+  "id": "enemy_1513_dekght_2",
+  "name": "凋零骑士"
+ },
+ {
+  "id": "enemy_10087_hlchgr_2",
+  "name": "精锐圣堂剑士"
+ },
+ {
+  "id": "enemy_10088_hlsnip",
+  "name": "圣堂射手"
+ },
+ {
+  "id": "enemy_10089_hlsprt_2",
+  "name": "资深圣堂保育员"
+ },
+ {
+  "id": "enemy_10083_hlbird_2",
+  "name": "“萨科塔展翅”"
+ },
+ {
+  "id": "enemy_10084_hlegle",
+  "name": "“萨科塔之眼”"
+ },
+ {
+  "id": "enemy_10085_hllevi_2",
+  "name": "“萨科塔昂首”"
+ },
+ {
+  "id": "enemy_1090_mdsnpr",
+  "name": "泥岩小队掷能者"
+ },
+ {
+  "id": "enemy_10094_crstf_2",
+  "name": "执拗的收音师"
+ },
+ {
+  "id": "enemy_10095_crgst_2",
+  "name": "沉浸艺术的群演"
+ },
+ {
+  "id": "enemy_10096_crprp_2",
+  "name": "渴求瞩目的道具师"
+ },
+ {
+  "id": "enemy_10097_crshd_2",
+  "name": "顺从内心的设计师"
+ },
+ {
+  "id": "enemy_10098_crhro_2",
+  "name": "命定的主角"
+ },
+ {
+  "id": "enemy_10099_crvln_2",
+  "name": "命定的反派"
+ },
+ {
+  "id": "enemy_10101_crgun_2",
+  "name": "宣泄暴力的摄影师"
+ },
+ {
+  "id": "enemy_10102_crblt",
+  "name": "报废的胶卷"
+ },
+ {
+  "id": "enemy_2010_csdcr",
+  "name": "绯红歌伶"
+ },
+ {
+  "id": "enemy_2012_csbln",
+  "name": "“小惊喜”"
+ },
+ {
+  "id": "enemy_10101_crgun",
+  "name": "不满摄影师"
+ },
+ {
+  "id": "enemy_10102_crblt_2",
+  "name": "彻底报废的胶卷"
+ },
+ {
+  "id": "enemy_10095_crgst",
+  "name": "加戏群演"
+ },
+ {
+  "id": "enemy_3001_upeopl",
+  "name": "乌萨斯平民"
+ },
+ {
+  "id": "enemy_1113_empace",
+  "name": "帝国前锋精锐"
+ },
+ {
+  "id": "enemy_1109_uabone",
+  "name": "乌萨斯突袭弩手"
+ },
+ {
+  "id": "enemy_1403_gunsho_2",
+  "name": "速射劲弩手"
+ },
+ {
+  "id": "enemy_1404_msnip",
+  "name": "重弩突袭者"
+ },
+ {
+  "id": "enemy_1309_mhboar",
+  "name": "凶豕兽"
+ },
+ {
+  "id": "enemy_1332_cbterm",
+  "name": "“交通亭”量产型"
+ },
+ {
+  "id": "enemy_1330_cbrush",
+  "name": "“肇事者”量产型"
+ },
+ {
+  "id": "enemy_10034_cnvsax",
+  "name": "节日爵士乐手"
+ },
+ {
+  "id": "enemy_1081_sotisd",
+  "name": "游击队盾卫"
+ },
+ {
+  "id": "enemy_10035_cnvdnc",
+  "name": "热烈舞团独舞者"
+ },
+ {
+  "id": "enemy_1500_skulsr",
+  "name": "碎骨"
+ },
+ {
+  "id": "enemy_1359_ekulsr",
+  "name": "匪帮轰击者"
+ },
+ {
+  "id": "enemy_1359_ekulsr_2",
+  "name": "匪帮轰击者头目"
+ },
+ {
+  "id": "enemy_1501_demonk",
+  "name": "萨卡兹百夫长"
+ },
+ {
+  "id": "enemy_1114_rgrdmn",
+  "name": "萨卡兹宿主百夫长"
+ },
+ {
+  "id": "enemy_1114_rgrdmn_2",
+  "name": "萨卡兹宿主卫巢百夫长"
+ },
+ {
+  "id": "enemy_1504_cqbw",
+  "name": "W"
+ },
+ {
+  "id": "enemy_1273_stmgun",
+  "name": "伦蒂尼姆城防自行炮"
+ },
+ {
+  "id": "enemy_1273_stmgun_2",
+  "name": "高准度伦蒂尼姆城防自行炮"
+ },
+ {
+  "id": "enemy_1025_reveng",
+  "name": "寻仇者"
+ },
+ {
+  "id": "enemy_1025_reveng_2",
+  "name": "复仇者"
+ },
+ {
+  "id": "enemy_1508_faust",
+  "name": "浮士德"
+ },
+ {
+  "id": "enemy_1009_lurker",
+  "name": "潜伏者"
+ },
+ {
+  "id": "enemy_1404_msnip_2",
+  "name": "重弩猎杀者"
+ },
+ {
+  "id": "enemy_1507_mephi",
+  "name": "梅菲斯特"
+ },
+ {
+  "id": "enemy_1061_zomshd",
+  "name": "宿主重装士兵"
+ },
+ {
+  "id": "enemy_1061_zomshd_2",
+  "name": "宿主重装组长"
+ },
+ {
+  "id": "enemy_1044_zomstr",
+  "name": "宿主拾荒者"
+ },
+ {
+  "id": "enemy_1044_zomstr_2",
+  "name": "宿主流浪者"
+ },
+ {
+  "id": "enemy_1369_bmbcar1",
+  "name": "反巫术变位炸弹"
+ },
+ {
+  "id": "enemy_1370_bmbcar2",
+  "name": "反巫术变位炸弹"
+ },
+ {
+  "id": "enemy_1351_yhhshp",
+  "name": "“好朋友”"
+ },
+ {
+  "id": "enemy_1344_ddlamb",
+  "name": "温泉“淘气包”"
+ },
+ {
+  "id": "enemy_1348_rllamb",
+  "name": "城市“风行者”"
+ },
+ {
+  "id": "enemy_1350_mgcshp",
+  "name": "风情街“星术师”"
+ },
+ {
+  "id": "enemy_1349_rckshp",
+  "name": "“大个子”"
+ },
+ {
+  "id": "enemy_1192_krgscr",
+  "name": "冰原术师"
+ },
+ {
+  "id": "enemy_1191_krgrg",
+  "name": "冰原卫法者"
+ },
+ {
+  "id": "enemy_1403_gunsho",
+  "name": "速射轻弩手"
+ },
+ {
+  "id": "enemy_1405_boomer",
+  "name": "鲁莽掷弹兵"
+ },
+ {
+  "id": "enemy_1406_chghmr",
+  "name": "战线推进者"
+ },
+ {
+  "id": "enemy_1363_spnshd",
+  "name": "萨卡兹骸骨卫士"
+ },
+ {
+  "id": "enemy_1305_mhslim",
+  "name": "灼热源石虫"
+ },
+ {
+  "id": "enemy_1310_mhprpn",
+  "name": "棘兽"
+ },
+ {
+  "id": "enemy_1428_lrsoul",
+  "name": "魂灵涡流"
+ },
+ {
+  "id": "enemy_1429_lrwzrd",
+  "name": "聚焦魂灵残迹"
+ },
+ {
+  "id": "enemy_1367_dseed",
+  "name": "血珀"
+ },
+ {
+  "id": "enemy_1345_tplamb",
+  "name": "风情街“操盘手”"
+ },
+ {
+  "id": "enemy_1363_spnshd_2",
+  "name": "萨卡兹骸骨卫士长"
+ },
+ {
+  "id": "enemy_1386_winmag",
+  "name": "访问团术师"
+ },
+ {
+  "id": "enemy_1386_winmag_2",
+  "name": "访问团术师长"
+ },
+ {
+  "id": "enemy_1388_wingnt",
+  "name": "“投石机”"
+ },
+ {
+  "id": "enemy_1388_wingnt_2",
+  "name": "“榴弹炮”"
+ },
+ {
+  "id": "enemy_1385_winbom",
+  "name": "“喷射罐”"
+ },
+ {
+  "id": "enemy_1385_winbom_2",
+  "name": "“喷爆罐”"
+ },
+ {
+  "id": "enemy_1384_winfrz",
+  "name": "封冻高山驮兽"
+ },
+ {
+  "id": "enemy_1384_winfrz_2",
+  "name": "沉眠高山驮兽"
+ },
+ {
+  "id": "enemy_1535_wlfmster",
+  "name": "扎罗，“狼之主”"
+ },
+ {
+  "id": "enemy_1277_sgman",
+  "name": "家族士兵"
+ },
+ {
+  "id": "enemy_1279_sgbdg",
+  "name": "家族恫吓者"
+ },
+ {
+  "id": "enemy_1281_sgcar",
+  "name": "家族专用轿车"
+ },
+ {
+  "id": "enemy_1283_sgkill",
+  "name": "家族灭迹人"
+ },
+ {
+  "id": "enemy_1282_sgelder",
+  "name": "家族角头"
+ },
+ {
+  "id": "enemy_1120_vofwiz_2",
+  "name": "危险术师囚犯"
+ },
+ {
+  "id": "enemy_1121_lifbos_2",
+  "name": "传奇重犯"
+ },
+ {
+  "id": "enemy_1516_jakill",
+  "name": "杰斯顿·威廉姆斯"
+ },
+ {
+  "id": "enemy_1558_sgactr",
+  "name": "祖巴伊达姆，从往昔来"
+ },
+ {
+  "id": "enemy_10010_sgnja",
+  "name": "市井盗贼"
+ },
+ {
+  "id": "enemy_10013_sgrob",
+  "name": "风情区小型车辇"
+ },
+ {
+  "id": "enemy_10016_sggint",
+  "name": "“愤怒蹬踏”"
+ },
+ {
+  "id": "enemy_10020_sgcat",
+  "name": "米奥，热烈的考验者"
+ },
+ {
+  "id": "enemy_3004_speople",
+  "name": "叙拉古平民"
+ },
+ {
+  "id": "enemy_1117_liiprr_2",
+  "name": "神射手囚犯"
+ },
+ {
+  "id": "enemy_10009_sggem",
+  "name": "结晶"
+ },
+ {
+  "id": "enemy_10015_sgbird",
+  "name": "“滑翔的玩具”"
+ },
+ {
+  "id": "enemy_10018_sgrobh",
+  "name": "“独轮车玩具”"
+ },
+ {
+  "id": "enemy_1116_liprr",
+  "name": "普通囚犯"
+ },
+ {
+  "id": "enemy_1118_lidbox",
+  "name": "拳手囚犯"
+ },
+ {
+  "id": "enemy_1119_vofsd",
+  "name": "强壮囚犯"
+ },
+ {
+  "id": "enemy_1284_sgprst",
+  "name": "阿格尼尔神父"
+ },
+ {
+  "id": "enemy_1278_sgbow",
+  "name": "家族弩手"
+ },
+ {
+  "id": "enemy_1118_lidbox_2",
+  "name": "拳师囚犯"
+ },
+ {
+  "id": "enemy_1119_vofsd_2",
+  "name": "巨汉囚犯"
+ },
+ {
+  "id": "enemy_1277_sgman_2",
+  "name": "家族精英士兵"
+ },
+ {
+  "id": "enemy_1278_sgbow_2",
+  "name": "家族精英弩手"
+ },
+ {
+  "id": "enemy_10016_sggint_2",
+  "name": "“连续地愤怒蹬踏”"
+ },
+ {
+  "id": "enemy_1158_divman_2",
+  "name": "潜水队长"
+ },
+ {
+  "id": "enemy_1159_swfmob_2",
+  "name": "不法分子头目"
+ },
+ {
+  "id": "enemy_1160_hvyslr_2",
+  "name": "码头水手长"
+ },
+ {
+  "id": "enemy_1161_tidmag_2",
+  "name": "领潮员"
+ },
+ {
+  "id": "enemy_1162_magmot_2",
+  "name": "领潮员快艇"
+ },
+ {
+  "id": "enemy_1163_hvymot_2",
+  "name": "水手长重艇"
+ },
+ {
+  "id": "enemy_1263_durbus_2",
+  "name": "竞赛级沙滩车"
+ },
+ {
+  "id": "enemy_1164_bmbmot_2",
+  "name": "无人爆破重艇"
+ },
+ {
+  "id": "enemy_1313_wdfmr",
+  "name": "诺伯特平民"
+ },
+ {
+  "id": "enemy_1315_wdyjd_2",
+  "name": "岗哨密探长"
+ },
+ {
+  "id": "enemy_1561_crzjdg",
+  "name": "安纳斯塔西奥，赎罪者"
+ },
+ {
+  "id": "enemy_1561_crzjdg_2",
+  "name": "盐坨子炮靶心"
+ },
+ {
+  "id": "enemy_10042_prtrop_2",
+  "name": "扶桥老手"
+ },
+ {
+  "id": "enemy_10043_sailor_2",
+  "name": "历险水手"
+ },
+ {
+  "id": "enemy_10045_parrot_2",
+  "name": "噩兆飞鳞"
+ },
+ {
+  "id": "enemy_10046_pshark_2",
+  "name": "裂地盐鳞"
+ },
+ {
+  "id": "enemy_10048_prtsld_2",
+  "name": "恐怖厨子"
+ },
+ {
+  "id": "enemy_1302_ymtro_2",
+  "name": "“越长尘”"
+ },
+ {
+  "id": "enemy_1109_uabone_2",
+  "name": "乌萨斯高级突袭弩手"
+ },
+ {
+  "id": "enemy_10044_wintun_2",
+  "name": "朗姆酒推荐者"
+ },
+ {
+  "id": "enemy_1406_chghmr_2",
+  "name": "战线突破者"
+ },
+ {
+  "id": "enemy_1405_boomer_2",
+  "name": "无畏掷弹兵"
+ },
+ {
+  "id": "enemy_1107_uoffcr",
+  "name": "感染者纠察官"
+ },
+ {
+  "id": "enemy_1107_uoffcr_2",
+  "name": "感染者高级纠察官"
+ },
+ {
+  "id": "enemy_1110_uamord",
+  "name": "乌萨斯着铠术师"
+ },
+ {
+  "id": "enemy_1110_uamord_2",
+  "name": "乌萨斯高级着铠术师"
+ },
+ {
+  "id": "enemy_1111_ucommd",
+  "name": "乌萨斯突击者"
+ },
+ {
+  "id": "enemy_1111_ucommd_2",
+  "name": "乌萨斯突击者队长"
+ },
+ {
+  "id": "enemy_1112_emppnt",
+  "name": "帝国炮火先兆者"
+ },
+ {
+  "id": "enemy_1112_emppnt_2",
+  "name": "帝国炮火中枢先兆者"
+ },
+ {
+  "id": "enemy_1067_snslime",
+  "name": "冰爆源石虫"
+ },
+ {
+  "id": "enemy_1389_winbab",
+  "name": "访问团强攻手"
+ },
+ {
+  "id": "enemy_1389_winbab_2",
+  "name": "访问团强攻冠军"
+ },
+ {
+  "id": "enemy_1022_dmage_2",
+  "name": "萨卡兹术师组长"
+ },
+ {
+  "id": "enemy_1062_rager_2",
+  "name": "狂暴宿主组长"
+ },
+ {
+  "id": "enemy_1089_ltlntc",
+  "name": "冬灵血巫"
+ },
+ {
+  "id": "enemy_1089_ltlntc_2",
+  "name": "冬灵血巫大师"
+ },
+ {
+  "id": "enemy_1090_mdsnpr_2",
+  "name": "泥岩小队掷能者组长"
+ },
+ {
+  "id": "enemy_1113_empace_2",
+  "name": "帝国前锋百战精锐"
+ },
+ {
+  "id": "enemy_1120_vofwiz",
+  "name": "术师囚犯"
+ },
+ {
+  "id": "enemy_1121_lifbos",
+  "name": "重犯"
+ },
+ {
+  "id": "enemy_1117_liiprr",
+  "name": "射手囚犯"
+ },
+ {
+  "id": "enemy_1101_plkght",
+  "name": "呼啸骑士团学徒"
+ },
+ {
+  "id": "enemy_1101_plkght_2",
+  "name": "呼啸骑士团精锐"
+ },
+ {
+  "id": "enemy_1216_cansld",
+  "name": "寻路者阵地破坏者"
+ },
+ {
+  "id": "enemy_1216_cansld_2",
+  "name": "寻路者阵地撕裂者"
+ },
+ {
+  "id": "enemy_1217_rescar",
+  "name": "寻路者甜品商"
+ },
+ {
+  "id": "enemy_1217_rescar_2",
+  "name": "寻路者知名甜品商"
+ },
+ {
+  "id": "enemy_1218_bomscr",
+  "name": "糖果车"
+ },
+ {
+  "id": "enemy_1218_bomscr_2",
+  "name": "精致糖果车"
+ },
+ {
+  "id": "enemy_1219_mtrbty",
+  "name": "寻路者信使"
+ },
+ {
+  "id": "enemy_1088_ltsmer_2",
+  "name": "莱塔尼亚吟唱者"
+ },
+ {
+  "id": "enemy_1010_demon",
+  "name": "萨卡兹大剑手"
+ },
+ {
+  "id": "enemy_1319_wdfmpm",
+  "name": "叛乱煽动者"
+ },
+ {
+  "id": "enemy_1319_wdfmpm_2",
+  "name": "叛乱鼓动者"
+ },
+ {
+  "id": "enemy_1318_wdsmgc",
+  "name": "萨卡兹悖谬裂变学徒"
+ },
+ {
+  "id": "enemy_1318_wdsmgc_2",
+  "name": "萨卡兹悖谬裂变术师"
+ },
+ {
+  "id": "enemy_1317_wdexg_2",
+  "name": "萨卡兹悖谬谍报长"
+ },
+ {
+  "id": "enemy_1261_dursho",
+  "name": "排球发球车"
+ },
+ {
+  "id": "enemy_1261_dursho_2",
+  "name": "排球重扣车"
+ },
+ {
+  "id": "enemy_1036_amraoe",
+  "name": "护盾高阶术师"
+ },
+ {
+  "id": "enemy_1322_wdgyht",
+  "name": "“灰礼帽”"
+ },
+ {
+  "id": "enemy_1324_wdsdw",
+  "name": "萨卡兹悖谬裂变学徒"
+ },
+ {
+  "id": "enemy_1324_wdsdw_2",
+  "name": "萨卡兹悖谬裂变术师"
+ },
+ {
+  "id": "enemy_1331_cbsisy",
+  "name": "“十字路口”量产型"
+ },
+ {
+  "id": "enemy_1331_cbsisy_2",
+  "name": "“十字路口”试做型"
+ },
+ {
+  "id": "enemy_1399_dhtb",
+  "name": "天桩-乙"
+ },
+ {
+  "id": "enemy_1399_dhtb_2",
+  "name": "失控天桩-乙"
+ },
+ {
+  "id": "enemy_1400_dhtbgj",
+  "name": "身上的天标"
+ },
+ {
+  "id": "enemy_1400_dhtbgj_2",
+  "name": "身上的天标二"
+ },
+ {
+  "id": "enemy_1050_lslime",
+  "name": "“庞贝”"
+ },
+ {
+  "id": "enemy_1141_merbow",
+  "name": "战术弩手"
+ },
+ {
+  "id": "enemy_1141_merbow_2",
+  "name": "战术弩手组长"
+ },
+ {
+  "id": "enemy_1145_atkspd",
+  "name": "破片"
+ },
+ {
+  "id": "enemy_1145_atkspd_2",
+  "name": "破片U型"
+ },
+ {
+  "id": "enemy_1144_merlgd",
+  "name": "战争幽灵"
+ },
+ {
+  "id": "enemy_1144_merlgd_2",
+  "name": "传奇战争幽灵"
+ },
+ {
+  "id": "enemy_1146_defspd",
+  "name": "铁砧"
+ },
+ {
+  "id": "enemy_1146_defspd_2",
+  "name": "铁砧B型"
+ },
+ {
+  "id": "enemy_1256_lyacpa",
+  "name": "R-11突击动力装甲"
+ },
+ {
+  "id": "enemy_1256_lyacpa_2",
+  "name": "R-11a突击动力装甲"
+ }
+]

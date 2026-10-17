@@ -1,0 +1,1 @@
+{"name":"杜林","id":"char_501_durin","rarity":1,"class":"术师","branch":"中坚术师","pos":"远程位","trait":"攻击造成法术伤害","nation":"罗德岛","coder":"Skade","cost":["12"],"block":"1","aspd":"1.6s","stats":{"e0":"952","e0a":"340","e0d":"62","e0r":"10"},"skills":[],"talents":[{"name":"小个子的幸运","cond":"30级","eff":"获得50%的法术闪避"}]}

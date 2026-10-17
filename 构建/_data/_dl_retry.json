@@ -1,0 +1,252 @@
+[
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_hard-01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_hard-01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_hard-01.json",
+  "expect": 727111,
+  "actual": 727111,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_hard-01.json https://cdn.jsdelivr.net/gh/Kengxxia",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-01.json",
+  "expect": 272545,
+  "actual": 272545,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_rm01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_rm01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_rm01.json",
+  "expect": 876607,
+  "actual": 876607,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_rm01.json https://cdn.jsdelivr.net/gh/Kengxxiao/A",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-03.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-03.json",
+  "expect": 418199,
+  "actual": 418199,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-02.json",
+  "expect": 800557,
+  "actual": 800557,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm01.json",
+  "expect": 391818,
+  "actual": 391818,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm01.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm02.json",
+  "expect": 312924,
+  "actual": 312924,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm02.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm03.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm03.json",
+  "expect": 310440,
+  "actual": 310440,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm03.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm04.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm04.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm04.json",
+  "expect": 288853,
+  "actual": 288853,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm04.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm05.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm05.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm05.json",
+  "expect": 298648,
+  "actual": 298648,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm05.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm06.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm06.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm06.json",
+  "expect": 532178,
+  "actual": 532178,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm06.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_01.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_01.json",
+  "expect": 212378,
+  "actual": 212378,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm07.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm07.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm07.json",
+  "expect": 574475,
+  "actual": 574475,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm07.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_tr02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_tr02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_tr02.json",
+  "expect": 128642,
+  "actual": 128642,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_tr02.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_02.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_02.json",
+  "expect": 351703,
+  "actual": 351703,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_04.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_04.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_04.json",
+  "expect": 240027,
+  "actual": 240027,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_04.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_03.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_03.json",
+  "expect": 427562,
+  "actual": 427562,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_05.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_05.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_05.json",
+  "expect": 239165,
+  "actual": 239165,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_05.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_07.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_07.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_07.json",
+  "expect": 174691,
+  "actual": 174691,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_07.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_06.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_06.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_06.json",
+  "expect": 342347,
+  "actual": 342347,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_06.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_football.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_football.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_football.json",
+  "expect": 1129987,
+  "actual": 1129987,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_football.json https://cdn.jsdelivr.net/gh/Kengxxiao",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_fortress.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_fortress.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_fortress.json",
+  "expect": 959421,
+  "actual": 959421,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_fortress.json https://cdn.jsdelivr.net/gh/Kengxxiao",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr01.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr01.json",
+  "expect": 106522,
+  "actual": 106522,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr03.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr03.json",
+  "expect": 160394,
+  "actual": 160394,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark",
+  "src": "s1"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr02.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr02.json",
+  "expect": 129182,
+  "actual": 129182,
+  "ok": true,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark",
+  "src": "s1"
+ }
+]

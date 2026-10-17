@@ -1,0 +1,1106 @@
+{
+ "v": 2,
+ "generatedBy": "构建/build_tileatlas.js",
+ "note": "tileKey → 官方地块贴图子矩形。rect = 源图像素 [x,y,w,h]，y 向下。变体按格坐标 hash 取。themes/levelTheme = 个别关卡整套换地面（目前只有 dock：木栈道）。backdrop/cliff = 底图平面与岛缘崖面材质（沿用参考项目 tiles.js buildPlaneQuads / buildTileQuads 的口径）。",
+ "sources": {
+  "A": {
+   "path": "data/tile-atlas/TX_Multi_player_A.png",
+   "w": 2048,
+   "h": 2048,
+   "note": "促融共竞（联机 v3）主地块图集 8x8@256，来源 素材工程/maps_mp_unpack（官方 [uc]multiv3.ab 的 Albedo）"
+  },
+  "AC": {
+   "path": "assets/maps/tex/TX_Multi_player_common_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "促融共竞通用标记图集 4x4@256（传送台 / 目标 / 出生 / 符文），同包 common_A"
+  },
+  "LMC": {
+   "path": "assets/maps/tex/TX_ETC_LMC_D.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "龙门特殊地块（水面 / 传送台），arts/maps/common/res.ab"
+  },
+  "LMc": {
+   "path": "assets/maps/tex/TX_LM_common_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "龙门通用地块图集 4x4@256（警示侧板 / 斜纹），map_lungmen/res.ab"
+  },
+  "WATER": {
+   "path": "assets/maps/tex/TX_Water_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "官方水面材质底图（common/res.ab 的 lambert1_Base_Color，water_plane 用的那张）"
+  },
+  "DOSS": {
+   "path": "assets/maps/tex/TX_Doss_shore_A.png",
+   "w": 2048,
+   "h": 2048,
+   "note": "多索雷斯海岸主图集 8x8@256（沙地 / 木栈道），map_doss_shore/res.ab"
+  },
+  "SAND": {
+   "path": "assets/maps/tex/TX_Doss_shore_sandground_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "海岸连续沙地（非网格，裁 256 方块用）"
+  },
+  "MUD": {
+   "path": "assets/maps/tex/TX_Doss_shore_sandground_B.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "海岸连续泥地 / 湿地"
+  },
+  "GEN": {
+   "path": "assets/maps/tex/_gen/TX_reed_mud_A.png",
+   "w": 768,
+   "h": 256,
+   "note": "本脚本合成：官方芦苇 × 官方泥地（源 TX_Doss_shore_common_A 的透明底芦苇）"
+  },
+  "MARK": {
+   "path": "assets/maps/tex/_gen/TX_markers_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "本脚本合成：官方标记贴花（AC 整张，透明底）× 官方混凝土 A[0,1024] → 不透明地面砖"
+  },
+  "ICE": {
+   "path": "assets/maps/tex/TX_Qcity_ice_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "切尔诺伯格冰原 4x4@256（冰面 / 冰台），map_chernobog_ice/res.ab"
+  },
+  "QCITY": {
+   "path": "assets/maps/tex/TX_Qcity_Common_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "切尔诺伯格通用 4x4@256（熔岩龟裂岩 / 警示斜纹），map_chernobog_a/res.ab"
+  },
+  "WILD": {
+   "path": "assets/maps/tex/T_wilds_A.png",
+   "w": 2048,
+   "h": 2048,
+   "note": "荒野主图集 8x8@256（草地 / 木板 / 岩），map_wild/res.ab"
+  },
+  "WILDC": {
+   "path": "assets/maps/tex/T_wilds_common_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "荒野通用 4x4@256（龟裂干土）"
+  },
+  "MGC": {
+   "path": "assets/maps/tex/T_MGcity_common_A.png",
+   "w": 1024,
+   "h": 1024,
+   "note": "MG 城通用 4x4@256（盾徽 / 雷击符文），map_mgcity/res.ab"
+  },
+  "VOLC": {
+   "path": "assets/maps/tex/TX_volcano_A.png",
+   "w": 2048,
+   "h": 2048,
+   "note": "火山主图集 8x8@256（红热熔岩 / 熔岩网格），map_volcano/res.ab"
+  }
+ },
+ "tiles": {
+  "road": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     512,
+     256,
+     256
+    ],
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     0,
+     1280,
+     256,
+     256
+    ],
+    [
+     0,
+     1536,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "floor": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     512,
+     256,
+     256
+    ],
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     0,
+     1280,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "stairs": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     512,
+     256,
+     256
+    ],
+    [
+     0,
+     1536,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "passable_wall": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     0,
+     1280,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "passable_wall_forbidden": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     768,
+     256,
+     256
+    ],
+    [
+     0,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "start": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     256,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "start_cooperate": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     256,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "end": {
+   "s": "A",
+   "v": [
+    [
+     768,
+     1536,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "end_cooperate": {
+   "s": "A",
+   "v": [
+    [
+     768,
+     1536,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "empty": {
+   "s": "A",
+   "v": [
+    [
+     512,
+     768,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "fence_bound": {
+   "s": "A",
+   "v": [
+    [
+     768,
+     768,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "allygoal": {
+   "s": "A",
+   "v": [
+    [
+     768,
+     1536,
+     256,
+     256
+    ]
+   ],
+   "tint": "#a0c8ff",
+   "cls": "exact"
+  },
+  "forbidden": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     768,
+     256,
+     256
+    ],
+    [
+     0,
+     768,
+     256,
+     256
+    ],
+    [
+     768,
+     0,
+     256,
+     256
+    ],
+    [
+     0,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "wall": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "side": [
+    0,
+    768,
+    256,
+    256
+   ],
+   "sideS": "LMc",
+   "cls": "exact"
+  },
+  "telin": {
+   "s": "MARK",
+   "v": [
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "telout": {
+   "s": "MARK",
+   "v": [
+    [
+     512,
+     768,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "enemygoal": {
+   "s": "MARK",
+   "v": [
+    [
+     512,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "flystart": {
+   "s": "MARK",
+   "v": [
+    [
+     0,
+     256,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "grvtybtn": {
+   "s": "MARK",
+   "v": [
+    [
+     0,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "healing": {
+   "s": "MGC",
+   "v": [
+    [
+     0,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "defup": {
+   "s": "MGC",
+   "v": [
+    [
+     256,
+     512,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "codpsea": {
+   "s": "LMC",
+   "v": [
+    [
+     736,
+     872,
+     128,
+     128
+    ]
+   ],
+   "cls": "exact"
+  },
+  "deepwater": {
+   "s": "LMC",
+   "v": [
+    [
+     320,
+     512,
+     128,
+     128
+    ]
+   ],
+   "cls": "exact"
+  },
+  "deepsea": {
+   "s": "WATER",
+   "v": [
+    [
+     576,
+     456,
+     128,
+     128
+    ]
+   ],
+   "cls": "exact"
+  },
+  "quicksand": {
+   "s": "SAND",
+   "v": [
+    [
+     384,
+     640,
+     256,
+     256
+    ],
+    [
+     352,
+     0,
+     256,
+     256
+    ],
+    [
+     768,
+     640,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "sandrope_2": {
+   "s": "SAND",
+   "v": [
+    [
+     352,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "mire": {
+   "s": "MUD",
+   "v": [
+    [
+     384,
+     640,
+     256,
+     256
+    ],
+    [
+     768,
+     640,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "reed": {
+   "s": "GEN",
+   "v": [
+    [
+     0,
+     0,
+     256,
+     256
+    ],
+    [
+     512,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "reedw": {
+   "s": "GEN",
+   "v": [
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "reedf": {
+   "s": "GEN",
+   "v": [
+    [
+     512,
+     0,
+     256,
+     256
+    ],
+    [
+     0,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "icestr": {
+   "s": "ICE",
+   "v": [
+    [
+     0,
+     0,
+     256,
+     256
+    ],
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "icetur_lt": {
+   "s": "ICE",
+   "v": [
+    [
+     512,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "icetur_rt": {
+   "s": "ICE",
+   "v": [
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "icetur_lb": {
+   "s": "ICE",
+   "v": [
+    [
+     0,
+     256,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "icetur_rb": {
+   "s": "ICE",
+   "v": [
+    [
+     512,
+     256,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "volcano": {
+   "s": "VOLC",
+   "v": [
+    [
+     1792,
+     1280,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "volspread": {
+   "s": "QCITY",
+   "v": [
+    [
+     256,
+     256,
+     256,
+     256
+    ],
+    [
+     512,
+     256,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "infection": {
+   "s": "QCITY",
+   "v": [
+    [
+     256,
+     768,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "wooden_wall": {
+   "s": "DOSS",
+   "v": [
+    [
+     0,
+     512,
+     256,
+     256
+    ],
+    [
+     256,
+     512,
+     256,
+     256
+    ]
+   ],
+   "side": [
+    256,
+    1536,
+    256,
+    256
+   ],
+   "sideS": "DOSS",
+   "cls": "exact"
+  },
+  "merope": {
+   "s": "DOSS",
+   "v": [
+    [
+     0,
+     0,
+     256,
+     256
+    ],
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "football": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     512,
+     256,
+     256
+    ],
+    [
+     0,
+     1024,
+     256,
+     256
+    ],
+    [
+     0,
+     1280,
+     256,
+     256
+    ]
+   ],
+   "cls": "exact"
+  },
+  "sleep_road": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1280,
+     256,
+     256
+    ],
+    [
+     0,
+     1024,
+     256,
+     256
+    ]
+   ],
+   "tint": "#8f9ac0",
+   "cls": "approx"
+  },
+  "sleep_wall": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     0,
+     256,
+     256
+    ]
+   ],
+   "tint": "#8fa8d0",
+   "side": [
+    0,
+    768,
+    256,
+    256
+   ],
+   "sideS": "LMc",
+   "cls": "exact"
+  },
+  "ristar_road": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1280,
+     256,
+     256
+    ]
+   ],
+   "tint": "#a9a9d8",
+   "cls": "approx"
+  },
+  "ristar_road_forbidden": {
+   "s": "A",
+   "v": [
+    [
+     256,
+     768,
+     256,
+     256
+    ]
+   ],
+   "tint": "#a9a9d8",
+   "cls": "approx"
+  },
+  "rcm_operator": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1024,
+     256,
+     256
+    ]
+   ],
+   "tint": "#9fd8d8",
+   "cls": "approx"
+  },
+  "smog": {
+   "s": "A",
+   "v": [
+    [
+     0,
+     1024,
+     256,
+     256
+    ]
+   ],
+   "tint": "#a8a8b0",
+   "cls": "approx"
+  },
+  "creep": {
+   "s": "QCITY",
+   "v": [
+    [
+     256,
+     256,
+     256,
+     256
+    ]
+   ],
+   "tint": "#b090d0",
+   "cls": "approx"
+  },
+  "creepf": {
+   "s": "QCITY",
+   "v": [
+    [
+     256,
+     256,
+     256,
+     256
+    ]
+   ],
+   "tint": "#b090d0",
+   "cls": "approx"
+  }
+ },
+ "backdrop": {
+  "s": "A",
+  "v": [
+   [
+    1280,
+    0,
+    256,
+    256
+   ]
+  ]
+ },
+ "cliff": {
+  "s": "A",
+  "v": [
+   [
+    1536,
+    0,
+    256,
+    256
+   ]
+  ]
+ },
+ "notDrawn": [
+  "hole"
+ ],
+ "wallConn": {
+  "single": [
+   256,
+   0,
+   256,
+   256
+  ],
+  "left": [
+   0,
+   0,
+   256,
+   256
+  ],
+  "mid": [
+   512,
+   0,
+   256,
+   256
+  ],
+  "right": [
+   0,
+   0,
+   256,
+   256
+  ],
+  "rightFlip": true
+ },
+ "themes": {
+  "dock": {
+   "road": {
+    "s": "WILD",
+    "v": [
+     [
+      256,
+      0,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "stairs": {
+    "s": "WILD",
+    "v": [
+     [
+      256,
+      0,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "floor": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "forbidden": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "passable_wall": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "wooden_wall": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ],
+    "side": [
+     0,
+     512,
+     256,
+     256
+    ],
+    "sideS": "DOSS",
+    "cls": "exact"
+   },
+   "wall": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ],
+    "side": [
+     0,
+     512,
+     256,
+     256
+    ],
+    "sideS": "DOSS",
+    "cls": "exact"
+   },
+   "merope": {
+    "s": "DOSS",
+    "v": [
+     [
+      0,
+      0,
+      256,
+      256
+     ]
+    ],
+    "cls": "exact"
+   },
+   "backdrop": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      512,
+      256,
+      256
+     ]
+    ]
+   },
+   "cliff": {
+    "s": "DOSS",
+    "v": [
+     [
+      256,
+      1536,
+      256,
+      256
+     ]
+    ]
+   },
+   "wallConn": {
+    "single": [
+     256,
+     512,
+     256,
+     256
+    ],
+    "left": [
+     256,
+     512,
+     256,
+     256
+    ],
+    "mid": [
+     256,
+     512,
+     256,
+     256
+    ],
+    "right": [
+     256,
+     512,
+     256,
+     256
+    ],
+    "rightFlip": false
+   }
+  }
+ },
+ "levelTheme": {
+  "IG-9": "dock",
+  "IG-OR-1": "dock",
+  "IG-OR-2": "dock",
+  "IG-S-4": "dock",
+  "IG-TR-2": "dock",
+  "act2multi_07": "dock",
+  "act2multi_raft_normal_basic": "dock",
+  "act2multi_raft_ex_basic": "dock",
+  "act2multi_raft_hard_basic": "dock",
+  "act2multi_raft_tr_basic": "dock",
+  "act2multi_raft_mid-lr-1": "dock",
+  "act2multi_raft_mid_lr_1": "dock",
+  "act2multi_raft_hard_end-l-1": "dock",
+  "act2multi_raft_hard_end_l_1": "dock",
+  "act2multi_raft_tr_start-r": "dock",
+  "act2multi_raft_tr_start_r": "dock"
+ }
+}

@@ -1,0 +1,1 @@
+{"name":"12F","id":"char_009_12fce","rarity":1,"class":"术师","branch":"扩散术师","pos":"远程位","trait":"攻击造成群体法术伤害","nation":"罗德岛","coder":"海猫络合物","cost":["24"],"block":"1","aspd":"2.9s","stats":{"e0":"1461","e0a":"432","e0d":"50","e0r":"10"},"skills":[],"talents":[{"name":"闪避率提升","cond":"30级","eff":"获得50%的物理闪避"}]}

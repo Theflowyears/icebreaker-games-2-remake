@@ -1,0 +1,1649 @@
+/* ==========================================================================
+   促融共竞 #2 · 复刻  界面重做（第 94 轮）· 明日方舟：终末地设计语言
+   --------------------------------------------------------------------------
+   依据（原始素材已存 文档/reference/endfield/，来源见 文档/94）：
+     · 官方站点 CSS 产物色值统计：#191919 x85 / #fff x76 / #fffa00 x57 /
+       #d9d9d9 x22 / #999 x19 / #35373c x15 / #00ffa2 x9 …（文档/reference/endfield/css-*.css）
+     · 官方 KV：米白纸底 + 墨黑落款 + 蓝/黄细标尺 + 点阵 + 点线连接符
+   两个面：
+     A 场外（大厅/关卡/编队/备赛/手册/热度/结算/加载）→ 奶油纸底 paper + 墨黑 ink + 钴蓝 signal（97 轮起）
+     B 战斗内 HUD                                    → 近黑蓝灰玻璃 + 青/薄荷强调
+   规则：全直角（圆角只保留给形状本身是圆的东西）、细黑实线、宽字距全大写拉丁小标签、
+        大号等宽数字、信息层级靠「线 + 字距 + 色块」而不是阴影/渐变。
+   负载顺序：index.html 里本文件排在 base/kit/screens/battle 之后，故同级选择器可直接覆盖。
+   禁止改：css/battle.css、js/battle/render.js、js/ui/battle-screen.js 等（并行线占用）。
+   ========================================================================== */
+
+:root{
+  /* ---------- A 面：纸 / 墨 / 线（终末地官网） ---------- */
+  --ef-paper:#f2f0ea;      /* 应用纸底（比纯白暖一档） */
+  --ef-paper-2:#faf8f3;    /* 面板 / 卡片 */
+  --ef-paper-3:#e8e5dc;    /* 沉底块 / 表头 */
+  --ef-paper-4:#ddd9cd;    /* 更深的沉底 */
+  --ef-ink:#141414;        /* 墨（正文 / 标题） */
+  --ef-ink-2:#43433f;      /* 次要文字（对纸底 9:1） */
+  --ef-ink-3:#6f6f64;      /* 三级文字 / 标注（第 105 轮：由 #7d7d75 加深，小字号可读性 ↑；对纸底 ≈4.4:1） */
+  --ef-line:#cfcabc;       /* 细线 */
+  --ef-line-2:#b3ada0;     /* 重线 */
+  --ef-signal:#1a3ec8;     /* ★钴蓝（唯一强调色，少用）—— 第 97 轮由「信号黄」改为钴蓝 */
+  --ef-signal-deep:#12309e;/* 钴蓝·按下 / 悬停 */
+  --ef-signal-ink:#ffffff; /* 钴蓝底上的字 */
+  --ef-signal-lit:#7f9dff; /* 钴蓝·深底上的文字/描线（墨底、玻璃底专用；钴蓝直接压墨底只有 2.2:1） */
+  --ef-signal-soft:rgba(26,62,200,.10); /* 钴蓝淡底（悬停 / 选中底纹） */
+  --ef-accent-blue:#1a3ec8;/* 官网辅助蓝（= 钴蓝，保留旧名） */
+  --ef-ok:#00a86b;         /* 已验证 / 在线 */
+  --ef-oxblood:#9a2333;    /* 深赤：只作「协作者 / 对手方」的区分色，和信号黄搭配（不用于正文） */
+  --ef-warn:#d9822b;
+  --ef-bad:#d63b2f;
+  --ef-shadow:6px 6px 0 rgba(20,20,20,.10);
+
+  /* ---------- B 面：战斗内玻璃 / 青 ---------- */
+  --ef-hud-bg:rgba(18,22,28,.88);
+  --ef-hud-bg-2:rgba(12,16,21,.94);
+  --ef-hud-line:rgba(127,233,255,.34);
+  --ef-hud-line-2:rgba(127,233,255,.14);
+  --ef-hud-cyan:#7fe9ff;
+  --ef-hud-mint:#5fe3d0;
+  --ef-hud-text:#e7f2f7;
+  --ef-hud-dim:rgba(231,242,247,.58);
+}
+
+/* 把「亮色赛前主题」整体换成纸感（各屏 theme:'light' 都走这条） */
+#stage.theme-light{
+  background:var(--ef-paper);color:var(--ef-ink);
+  font-family:"Novecento Sans Wide","Space Grotesk","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ==========================================================================
+   1. 通用：全大写宽字距拉丁小标签 / 等宽数字 / 技术标注
+   ========================================================================== */
+.ef-kicker{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--ef-ink-3);white-space:nowrap;
+}
+.ef-kicker.on-paper{color:#6f6a5e}
+.ef-rule{height:1px;background:var(--ef-ink);border:0;width:100%;display:block}
+.ef-rule.soft{background:var(--ef-line)}
+.ef-rule.thick{height:3px}
+.ef-num{font-family:"Consolas","SFMono-Regular","Roboto Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.ef-code{
+  font-family:"Consolas","SFMono-Regular","Roboto Mono",ui-monospace,monospace;
+  font-size:11px;letter-spacing:.16em;color:var(--ef-ink-3);text-transform:uppercase;
+}
+/* 技术标注：细线 + 小方块 + 编号 */
+.ef-tick{position:relative;padding-left:13px}
+.ef-tick::before{content:'';position:absolute;left:0;top:50%;width:7px;height:1px;background:var(--ef-ink-3)}
+.ef-tick::after{content:'';position:absolute;left:0;top:50%;width:2px;height:9px;transform:translateY(-50%);background:var(--ef-ink-3)}
+/* 点阵装饰（官网大量使用） */
+.ef-dots{
+  background-image:radial-gradient(var(--ef-ink-3) 1px,transparent 1.2px);
+  background-size:9px 9px;opacity:.35;pointer-events:none;
+}
+/* 斜切楔形（官网标题块的切角） */
+.ef-wedge{clip-path:polygon(0 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.ef-wedge-r{clip-path:polygon(18px 0,100% 0,100% 100%,0 100%)}
+.ef-cut{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+/* 描边盒（切角是 1px 线的做法：外黑内纸两层 clip-path 叠出斜角描边） */
+.ef-frame{position:relative}
+.ef-frame::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  box-shadow:inset 0 0 0 1px var(--ef-ink);
+}
+
+/* ==========================================================================
+   2. 面板 / 卡片 / 标签
+   ========================================================================== */
+.ef-panel{position:relative;background:var(--ef-paper-2);border:1px solid var(--ef-line);box-shadow:none}
+.ef-panel.ink{border-color:var(--ef-ink)}
+.ef-panel > .ef-panel-h{
+  display:flex;align-items:center;gap:12px;min-height:34px;padding:8px 14px;
+  background:var(--ef-paper-3);border-bottom:1px solid var(--ef-line);
+}
+.ef-panel.ink > .ef-panel-h{background:var(--ef-ink);border-bottom-color:var(--ef-ink);color:#fff}
+.ef-panel > .ef-panel-h .ef-kicker{color:inherit;opacity:.72}
+.ef-panel > .ef-panel-b{padding:14px}
+/* 角标：左上一个小黑方块 + 编号（官网 title block 的简化） */
+.ef-tag{
+  display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;
+  font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--ef-ink);color:#fff;
+}
+.ef-tag.signal{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ef-tag.ghost{background:transparent;color:var(--ef-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.ef-tag.dim{background:var(--ef-paper-3);color:var(--ef-ink-2)}
+.ef-tag.ok{background:var(--ef-ok);color:#fff}
+.ef-tag.bad{background:var(--ef-bad);color:#fff}
+
+/* ==========================================================================
+   3. 按钮
+   ========================================================================== */
+.ef-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-family:inherit;font-size:16px;font-weight:700;letter-spacing:.10em;text-transform:uppercase;
+  padding:0 22px;height:44px;cursor:pointer;border:0;border-radius:0;
+  background:var(--ef-ink);color:var(--ef-paper);transition:background .12s linear,color .12s linear;
+}
+.ef-btn:hover{background:#000}
+.ef-btn.signal{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.ef-btn.signal:hover{background:var(--ef-signal-deep)}
+.ef-btn.ghost{background:transparent;color:var(--ef-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.ef-btn.ghost:hover{background:rgba(20,20,20,.08)}
+.ef-btn.sm{height:32px;font-size:13px;padding:0 14px}
+.ef-btn.lg{height:60px;font-size:20px;padding:0 34px}
+.ef-btn:disabled,.ef-btn.is-off{background:var(--ef-paper-3);color:var(--ef-ink-3);cursor:not-allowed;box-shadow:none;border:1px solid var(--ef-line)}
+
+/* ==========================================================================
+   4. 进度条 / 仪表
+   ========================================================================== */
+.ef-bar{position:relative;height:10px;background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line);overflow:hidden}
+.ef-bar > i{position:absolute;left:0;top:0;bottom:0;background:var(--ef-signal);box-shadow:inset 0 0 0 1px rgba(20,20,20,.35);transition:width .2s linear}
+.ef-bar.ink > i{background:var(--ef-ink);box-shadow:none}
+.ef-bar.cyan > i{background:var(--ef-hud-cyan);box-shadow:none}
+/* 刻度线：每 10% 一格 */
+.ef-bar.ticks::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0,transparent calc(10% - 1px),rgba(20,20,20,.28) calc(10% - 1px),rgba(20,20,20,.28) 10%);
+}
+
+/* ==========================================================================
+   5. 纸面底纹（替换原来的浅灰斜纹 + 水印）
+   ========================================================================== */
+/* 底图来源：官网 official-v4 的节段底图 bg.9e174372.jpg（2560×1440，"纸 + 等高线"，**无任何文字**）。
+   它是纯灰白纸面 + 极细等高线 —— 正是终末地官网每一节背后的那张底。用法：
+     · background-image 直接铺满，opacity 把官方纸灰压到我们的暖纸 token 上（见 17.7 的说明）；
+     · 不叠任何多层渐变糊；技术像素网格与点阵仍由 CSS 生成，用来补「图纸感」。 */
+.raceBG{background:var(--ef-paper)}
+/* 官方节段底图单独一层：只让「图」带透明度，装饰网格仍然全不透明 */
+.raceBG::before{
+  content:'';position:absolute;inset:0;opacity:var(--ef-paper-img-opacity,.46);
+  background-image:url(../assets/ui/endfield/ef-paper-base.jpg);
+  background-size:cover;background-position:50% 30%;background-repeat:no-repeat;
+}
+/* 技术像素网格：叠在底图之上、内容之下 */
+.raceBG .ef-paper-grid,
+.raceBG::after{position:absolute;inset:0;pointer-events:none}
+.raceBG > .ef-paper-grid{
+  opacity:.5;
+  background:
+    linear-gradient(90deg,rgba(20,20,20,.055) 1px,transparent 1px) 0 0/96px 100%,
+    linear-gradient(0deg,rgba(20,20,20,.055) 1px,transparent 1px) 0 0/100% 96px;
+}
+.raceBG::after{
+  content:'';position:absolute;inset:0;opacity:1;
+  background:radial-gradient(rgba(20,20,20,.22) 1px,transparent 1.4px) 0 0/10px 10px;
+  -webkit-mask-image:radial-gradient(120% 90% at 88% 6%,#000 0%,transparent 55%);
+  mask-image:radial-gradient(120% 90% at 88% 6%,#000 0%,transparent 55%);
+  transform:none;
+}
+.watermark{color:var(--ef-ink);opacity:.085;font-weight:800;letter-spacing:.02em}
+
+/* ==========================================================================
+   6. 顶部赛事条：墨黑底 + 信号黄强调线（官网 header 的黑 + 黄）
+   ========================================================================== */
+.topstrip{
+  background:var(--ef-ink);color:#fff;border-bottom:3px solid var(--ef-signal);
+  box-shadow:none;height:72px;
+}
+.topstrip .dim{color:rgba(255,255,255,.56)}
+.topstrip .live{background:var(--ef-signal);color:var(--ef-signal-ink);letter-spacing:.2em;font-weight:800}
+.topstrip .live::before{background:var(--ef-signal-ink)}
+.topstrip .ts-logo{height:32px;filter:none}
+.topstrip input,.topstrip .ak-input{background:#000;color:#fff;border-color:rgba(255,255,255,.3)}
+
+/* 底部跑马灯：墨黑细条 + 等宽字 */
+.marquee{background:var(--ef-ink);color:rgba(255,255,255,.62);border-top:0;height:44px}
+.mq-track{font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+
+/* ==========================================================================
+   7. 主行动按钮（.ak-action）：墨黑实心 + 黄条，或黄底墨字
+   ========================================================================== */
+.ak-action,.hm-btn{
+  background:var(--ef-ink);color:var(--ef-paper);border:0;border-radius:0;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px));
+  box-shadow:none;outline:0;transition:background .12s linear;
+}
+.ak-action:hover,.hm-btn:hover{background:#000;filter:none;transform:none}
+.ak-action .aa-mark{color:var(--ef-signal-lit);opacity:.9;letter-spacing:.2em;font-weight:700}
+.ak-action.dark,.hm-btn.dark{background:var(--ef-paper-2);color:var(--ef-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.ak-action.dark:hover,.hm-btn.dark:hover{background:var(--ef-paper-3)}
+.ak-action.dark .aa-mark{color:var(--ef-ink-3)}
+/* 信号黄变体：整块黄 + 墨字 + 黑描边（唯一强调动作） */
+.ak-action.signal,.hm-btn.signal{
+  background:var(--ef-signal);color:var(--ef-signal-ink);
+  box-shadow:inset 0 0 0 1px var(--ef-ink);
+}
+.ak-action.signal .aa-mark{color:rgba(255,255,255,.72)}
+.hm-btn.teal{background:transparent;color:var(--ef-ink);box-shadow:inset 0 0 0 1px var(--ef-ink);border:0}
+.hm-btn.teal:hover{background:rgba(20,20,20,.07)}
+.ak-action.grey{background:var(--ef-paper-3);color:var(--ef-ink-3);box-shadow:inset 0 0 0 1px var(--ef-line);cursor:not-allowed}
+
+/* ==========================================================================
+   8. 大厅（home）：满屏纸面 + 官方 KV 装框 + 墨黑标题块
+   ========================================================================== */
+/* 底图三层（自上而下：技术网格 / 墨线山水 KV / 奶油纸底图）
+   · .hm-kv   = 官方 KV 的**无字原图** assets/ui/endfield/ef-kv-nature.jpg（3200×2560，人物+雪山+极光，无排版文字）
+   · .hm      = 官方节段纸底 ef-paper-base.jpg（等高线纸），透明度 --ef-paper-img-opacity
+   · .hm-scrim= 纸色渐变遮罩：保证左侧 46% 之上的墨黑字对纸底 ≥ 12:1（__uichk 有实测断言） */
+.hm{color:var(--ef-ink);background:var(--ef-paper)}
+.hm::before{
+  content:'';position:absolute;inset:0;opacity:var(--ef-paper-img-opacity,.46);pointer-events:none;
+  background:url(../assets/ui/endfield/ef-paper-base.jpg) 50% 30%/cover no-repeat;
+}
+.hm-kv{
+  opacity:var(--ef-kv-opacity,.44);transform:none;
+  background-image:url(../assets/ui/endfield/ef-kv-nature.jpg);
+  background-position:74% 34%;background-size:cover;background-repeat:no-repeat;
+  filter:saturate(.82) contrast(1.04) brightness(1.04);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.25) 34%,#000 72%),
+                     linear-gradient(0deg,transparent 0,rgba(0,0,0,.55) 26%,#000 62%);
+  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.25) 34%,#000 72%),
+             linear-gradient(0deg,transparent 0,rgba(0,0,0,.55) 26%,#000 62%);
+  -webkit-mask-composite:source-in;mask-composite:intersect;
+}
+.hm-scrim{background:linear-gradient(90deg,
+  rgba(242,240,234,.97) 0%,rgba(242,240,234,.93) 40%,rgba(242,240,234,.72) 58%,
+  rgba(242,240,234,.22) 76%,rgba(242,240,234,0) 100%)}
+.hm-grid{opacity:.5;
+  background-image:linear-gradient(rgba(20,20,20,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,20,.10) 1px,transparent 1px);
+  background-size:96px 96px;-webkit-mask-image:none;mask-image:none}
+.hm-scan{opacity:1;
+  background:repeating-linear-gradient(0deg,rgba(20,20,20,.055) 0 1px,transparent 1px 5px);
+  animation:none;top:0;bottom:0;height:auto}
+.hm-brand img{filter:none;height:64px}
+.hm-brand .hm-bt{color:var(--ef-ink);font-size:60px;font-weight:900;transform:none;text-shadow:none;letter-spacing:-.01em}
+.hm-brand .hm-bt em{color:var(--ef-signal-ink);background:var(--ef-signal);padding:0 8px;box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.hm-en{color:var(--ef-ink-3);letter-spacing:.5em}
+.hm-tag{background:var(--ef-ink);color:#fff;transform:none;box-shadow:none;border-radius:0;letter-spacing:.1em}
+.hm-tag>span{transform:none}
+.hm-tag.t2{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.hm-tag.t3{background:transparent;color:var(--ef-ink);border:1px solid var(--ef-line);font-weight:600}
+.hm-item{
+  background:var(--ef-paper-2);color:var(--ef-ink);border:1px solid var(--ef-line);border-left:4px solid var(--ef-ink);
+  clip-path:polygon(0 0,100% 0,calc(100% - 24px) 100%,0 100%);box-shadow:none;
+}
+.hm-item:hover{background:var(--ef-signal);color:var(--ef-signal-ink);border-left-color:var(--ef-ink);transform:none;
+  box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.hm-item .hi-ic{background:transparent;border:1px solid var(--ef-ink);color:var(--ef-ink);font-weight:700}
+.hm-item:hover .hi-ic{background:var(--ef-ink);color:#fff;border-color:var(--ef-ink)}
+.hm-item .hi-tx b{font-size:26px;font-weight:800;letter-spacing:.01em;color:inherit}
+.hm-item .hi-tx span{color:var(--ef-ink-3)}
+.hm-item:hover .hi-tx span{color:rgba(255,255,255,.74)}
+.hm-item .hi-en{color:var(--ef-ink-3);letter-spacing:.32em}
+.hm-item:hover .hi-en{color:rgba(255,255,255,.62)}
+.hm-item .hi-go{color:var(--ef-ink-3)}
+.hm-item:hover .hi-go{color:var(--ef-signal-ink);transform:none}
+.hm-card,.hm-stat,.hm-ifc{
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);box-shadow:none;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);
+}
+.hm-card.acc{border-color:var(--ef-ink)}
+.hm-card .hc-h{color:var(--ef-ink-3);letter-spacing:.3em}
+.hm-card .hc-h b{color:var(--ef-ink);font-family:inherit}
+.hm-card .hc-n{color:var(--ef-ink-2)}
+.hm-bar{background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.hm-bar i{background:var(--ef-ink)}
+.hm-me .me-av{border:1px solid var(--ef-ink);box-shadow:none}
+.hm-me .me-tx b{color:var(--ef-ink)}
+.hm-me .me-tx span{color:var(--ef-ink-3)}
+.hm-me .me-lv i{color:var(--ef-ink-3);letter-spacing:.3em}
+.hm-me .me-lv b{color:var(--ef-signal-ink);background:var(--ef-signal);padding:0 8px;box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.hm-stat{border-top:4px solid var(--ef-ink)}
+.hm-stat i{color:var(--ef-ink-3);letter-spacing:.3em}
+.hm-stat b{color:var(--ef-ink)}
+.hm-stat.gold{border-top-color:var(--ef-signal);background:var(--ef-signal);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.hm-stat.gold i{color:rgba(255,255,255,.76)}
+.hm-stat.gold b{color:var(--ef-signal-ink)}
+.hm-stat.red{border-top-color:var(--ef-ink)}
+.hm-ifc{border-top:3px solid var(--ef-ink);clip-path:none}
+.hm-ifc b{color:var(--ef-ink-3);letter-spacing:.3em}
+.hm-ifc span{color:var(--ef-ink)}
+.hm-ifc i{color:var(--ef-ink-2)}
+
+/* ==========================================================================
+   9. 房间 / 选图（room）
+   ========================================================================== */
+.roombar{background:var(--ef-paper-2);border:1px solid var(--ef-ink);box-shadow:none;padding:4px 4px 4px 14px}
+.roombar .lbl{color:var(--ef-ink-3);letter-spacing:.2em;font-size:12px;text-transform:uppercase}
+.roombar .code{color:var(--ef-ink);font-weight:700;font-size:20px}
+.ak-pill{border-radius:0;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.ak-pill.tealbtn{background:var(--ef-ink);color:#fff}
+.ak-pill.tealbtn:hover{background:#000}
+.ak-pill.grey{background:var(--ef-paper-3);color:var(--ef-ink-2)}
+.ak-pill.red{background:var(--ef-bad)}
+.ak-pill.gold{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ak-pill.dark{background:var(--ef-ink)}
+
+.seatcard{
+  background:var(--ef-paper-2);box-shadow:none;border:1px solid var(--ef-ink);
+}
+.seatcard.me{outline:0;border:1px solid var(--ef-ink);box-shadow:inset 4px 0 0 0 var(--ef-signal)}
+/* 单机 AI 协作流程的队友资料卡：与「自己」同规格，但用信号黄实心角标区分 */
+.seatcard.is-collab{border:1px solid var(--ef-ink);box-shadow:inset 0 0 0 3px var(--ef-signal)}
+.seatcard .sc-face{filter:grayscale(1) contrast(1.1);opacity:.5}
+.seatcard .sc-avatar{border:2px solid var(--ef-ink);box-shadow:none;border-radius:0}
+.seatcard .sc-lv{background:var(--ef-signal);color:var(--ef-signal-ink);border:1px solid var(--ef-ink);border-radius:0;box-shadow:none}
+.seatcard .sc-online{background:var(--ef-ok);border:2px solid var(--ef-paper-2);border-radius:0}
+.seatcard .sc-info{background:var(--ef-paper-2)}
+.seatcard .sc-name{color:var(--ef-ink)}
+.seatcard .sc-title{color:var(--ef-ink-2)}
+.seatcard .sc-id{color:var(--ef-ink-3);letter-spacing:.14em}
+.seatcard .sc-role{background:var(--ef-ink);color:#fff;border-radius:0;letter-spacing:.2em;font-weight:700;padding:4px 14px}
+.seatcard .sc-btn{border-radius:0;font-weight:700;letter-spacing:.08em}
+.seatcard .sc-btn.red{background:var(--ef-ink);color:#fff}
+.seatcard .sc-btn.ghost{background:transparent;color:var(--ef-ink);border:1px solid var(--ef-ink)}
+.seatcard .prepcheck{background:var(--ef-signal);color:var(--ef-signal-ink);border-radius:0;box-shadow:inset 0 0 0 1px var(--ef-ink);transform:none}
+.seatcard .prepcheck .pc-ico{background:var(--ef-signal-ink);border-radius:0;box-shadow:none}
+.seatcard .prepcheck .pc-ico::after{border-color:var(--ef-signal)}
+.seatcard .prepcheck .pc-txt{text-shadow:none;letter-spacing:.2em}
+
+/* 空席位（联机房间无对端时的队友位） */
+.seatcard.seat-empty{
+  background:transparent;border:1px dashed var(--ef-line-2);box-shadow:none;
+}
+.seatcard.seat-empty::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(90deg,rgba(20,20,20,.05) 1px,transparent 1px),
+                   linear-gradient(0deg,rgba(20,20,20,.05) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+.seatcard .se-body{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:14px;padding:26px;text-align:center;z-index:3}
+.seatcard .se-ic{width:104px;height:104px;object-fit:contain;opacity:.34;filter:grayscale(1)}
+.seatcard .se-t{font-size:24px;font-weight:800;letter-spacing:.06em;color:var(--ef-ink)}
+.seatcard .se-en{font-size:11px;letter-spacing:.34em;color:var(--ef-ink-3);text-transform:uppercase;margin-top:-8px}
+.seatcard .se-hint{font-size:14px;line-height:1.9;color:var(--ef-ink-2);max-width:280px}
+.seatcard .se-invite{
+  display:flex;align-items:center;gap:10px;background:var(--ef-paper-3);border:1px solid var(--ef-line);
+  padding:9px 12px;width:100%;max-width:290px;text-align:left;
+}
+.seatcard .se-invite .iv-code{
+  font-family:"Consolas","Roboto Mono",ui-monospace,monospace;font-size:20px;font-weight:800;letter-spacing:.16em;color:var(--ef-ink);
+}
+.seatcard .se-invite .iv-lbl{font-size:10px;letter-spacing:.24em;color:var(--ef-ink-3);text-transform:uppercase}
+.seatcard .se-steps{font-size:12px;line-height:1.8;color:var(--ef-ink-3);text-align:left;max-width:290px}
+.seatcard .se-steps b{color:var(--ef-ink)}
+
+.mapFrame{background:var(--ef-paper-3);border:1px solid var(--ef-ink);box-shadow:none}
+.mapFrame .zoom{background:var(--ef-signal);color:var(--ef-signal-ink);border-radius:0;border:1px solid var(--ef-ink)}
+.mapFrame .zoom:hover{background:var(--ef-signal-deep)}
+.stagebar{background:var(--ef-ink);color:#fff;border-radius:0;letter-spacing:.1em}
+.league{background:var(--ef-ink);border-radius:0;letter-spacing:.16em}
+.league::before{border-radius:0;border-color:var(--ef-signal-lit)}
+.league.adv{background:#3a3a3a}
+.league.exp{background:var(--ef-bad)}
+.toggleBtn{background:var(--ef-paper-2);color:var(--ef-ink);border:1px solid var(--ef-ink);border-radius:0;font-weight:700;letter-spacing:.08em}
+.modeTabs{gap:0}
+.modeTab{background:var(--ef-paper-3);color:var(--ef-ink-2);border-right:1px solid var(--ef-line);font-weight:700;letter-spacing:.08em}
+.modeTab.on{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+
+/* 关卡详情弹窗 / 图库 */
+.akDialog{box-shadow:none!important;border:1px solid var(--ef-ink);background:var(--ef-paper-2)}
+.akDialog .dlg-head{background:var(--ef-ink);color:#fff;height:68px;border-bottom:3px solid var(--ef-signal)}
+.akDialog .dlg-head .dh-icon{background:var(--ef-signal);color:var(--ef-signal-ink);font-weight:800}
+.akDialog .dlg-head b{letter-spacing:.04em}
+.akDialog .dlg-close{color:#fff}
+.akDialog .dlg-close:hover{background:rgba(255,255,255,.16)}
+.sd-h{color:var(--ef-ink);border-bottom:2px solid var(--ef-ink)}
+.sd-desc{color:var(--ef-ink-2)}
+.sd-obj{background:var(--ef-paper-3);border-left:3px solid var(--ef-ink)}
+.sd-obj .oi{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.sd-obj .ot{color:var(--ef-ink)}
+.sd-obj .ow{color:var(--ef-signal-ink);background:var(--ef-signal);padding:0 8px;box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.sd-arrow{color:var(--ef-ink-3)}
+.sd-record{border-top:1px solid var(--ef-line)}
+.seal{background:var(--ef-paper-3);border-radius:0}
+.seal.on{background:var(--ef-signal);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+
+/* ==========================================================================
+   10. 关卡一览（stages）
+   ========================================================================== */
+.stages-nav,.stages-body{background:transparent}
+.stages-body .stage-card{
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);box-shadow:none;
+}
+.stages-body .stage-card:hover{border-color:var(--ef-ink)}
+.stages-body .stage-card .card-head{border-bottom:1px solid var(--ef-line)}
+
+/* ==========================================================================
+   11. 备赛（prep / squad）
+   ========================================================================== */
+.prepTop{background:var(--ef-paper-2);box-shadow:none;border-bottom:1px solid var(--ef-ink);height:72px}
+.prepTop .pt-back,.prepTop .pt-map{color:var(--ef-ink);font-weight:600}
+.prepTop .pt-back:hover,.prepTop .pt-map:hover{background:rgba(20,20,20,.07)}
+.prepTop .pt-sep{background:var(--ef-line)}
+.prepCountdown{border:2px solid var(--ef-ink);color:var(--ef-signal-ink);background:var(--ef-signal);border-radius:0}
+.prepBody{background:var(--ef-paper)}
+.prepMain{background:var(--ef-paper)}
+.prepSide{background:var(--ef-ink);width:78px}
+.prepSide .ps{color:rgba(255,255,255,.5)}
+.prepSide .ps.on{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.prepTitle{color:var(--ef-ink);letter-spacing:-.01em}
+.prepHero{border-bottom:3px solid var(--ef-ink)}
+.prepHero .ph-bg{filter:grayscale(1) brightness(.5) contrast(1.15)}
+.prepHero .ph-tx b{color:#fff}
+.lineupHint{background:var(--ef-paper-3);color:var(--ef-ink-2);border-radius:0;box-shadow:inset 0 0 0 1px var(--ef-line)}
+.nextBtn{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.nextBtn:hover{background:var(--ef-signal-deep)}
+.nextBtn.grey{background:var(--ef-paper-3);color:var(--ef-ink-3);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.candStrip{background:var(--ef-paper-3);border-top:1px solid var(--ef-ink)}
+.candHint{color:var(--ef-ink-2)}
+.pcard{background:var(--ef-paper-2);box-shadow:none;border:1px solid var(--ef-line)}
+.pcard:hover{box-shadow:none;border-color:var(--ef-ink);transform:none}
+.pcard .pc-handle{background:var(--ef-line);border-radius:0}
+.pcard .pc-bar{background:var(--ef-ink)}
+.pcard .pc-prof{background:var(--ef-paper-3)}
+.pcard .pc-lv{background:var(--ef-paper-2)}
+.pcard.empty{background:var(--ef-paper-3);border:1px dashed var(--ef-line-2);box-shadow:none}
+.pcard.empty::after{color:var(--ef-line-2)}
+.pcard.sel{outline:2px solid var(--ef-ink);outline-offset:-3px;box-shadow:inset 0 0 0 6px var(--ef-signal)}
+.pcard .pc-temp{background:var(--ef-ink);color:var(--ef-signal-lit);border-radius:0}
+.slot{background:var(--ef-paper-3);border:1px solid var(--ef-line)}
+.slot:hover{background:var(--ef-paper-4)}
+.slot.on{outline:2px solid var(--ef-ink);outline-offset:-3px;box-shadow:inset 0 0 0 6px var(--ef-signal)}
+.slot.on::after{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.slot .sl-mastery{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.slot.original{background:var(--ef-paper-2);color:var(--ef-ink)}
+.slot.empty{background:transparent;border:1px dashed var(--ef-line-2)}
+.slot.empty::after{background:var(--ef-line-2)}
+.slot.mod{background:var(--ef-paper-3)}
+.slot.mod .sl-emblem{border-color:var(--ef-ink)}
+.cfgName{color:var(--ef-ink)}
+.tabPills{background:transparent;box-shadow:inset 0 0 0 1px var(--ef-line);border-radius:0}
+.tabPill{color:var(--ef-ink-3);font-weight:700;letter-spacing:.06em}
+.tabPill.on{background:var(--ef-ink);color:var(--ef-signal-lit);box-shadow:none}
+.tutMask{background:rgba(242,240,234,.7)}
+.tutPanel{background:var(--ef-paper-2);box-shadow:none;border-top:1px solid var(--ef-ink);border-bottom:1px solid var(--ef-ink)}
+.tutStep{background:var(--ef-paper-3);color:var(--ef-ink-3);border:1px solid var(--ef-line)}
+.tutStep.done{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.tutStep.cur{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.tutCap{color:var(--ef-ink)}
+.tutEn{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.tutTitle{color:var(--ef-ink)}
+.tutSub{color:var(--ef-ink-2)}
+.tutLive{color:var(--ef-line-2)}
+
+/* 编队页（squad）的通用亮色件 */
+.ak-opcard{background:var(--ef-paper-3);border-color:var(--ef-line-2)}
+.theme-light .ak-opcard{background:var(--ef-paper-3);border-color:var(--ef-line-2)}
+.theme-light .ak-opcard.empty{background:var(--ef-paper-2);border-color:var(--ef-line)}
+.ak-item{background:var(--ef-paper-2);border-left:3px solid transparent;border-bottom:1px solid var(--ef-line)}
+.ak-item:hover{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ak-item.on{background:var(--ef-paper-3);border-left-color:var(--ef-ink)}
+.ak-tabs{border-bottom:1px solid var(--ef-line)}
+.ak-tab{color:var(--ef-ink-3);font-weight:700;letter-spacing:.08em}
+.ak-tab.on{color:var(--ef-ink)}
+.ak-tab.on::after{background:var(--ef-signal);height:4px;left:0;right:0}
+.theme-light .ak-tab{color:var(--ef-ink-3)}
+.theme-light .ak-tab.on{color:var(--ef-ink)}
+.theme-light .ak-tab.on::after{background:var(--ef-signal)}
+.ak-check{border-color:var(--ef-ink-3);border-radius:0}
+.ak-check.on{background:var(--ef-ink);border-color:var(--ef-ink)}
+.ak-check.on::after{border-color:var(--ef-signal)}
+.ak-input{background:var(--ef-paper-2);border:1px solid var(--ef-line-2);color:var(--ef-ink);border-radius:0}
+.ak-input:focus{border-color:var(--ef-ink)}
+.theme-light .ak-input{background:var(--ef-paper-2);border-color:var(--ef-line-2);color:var(--ef-ink)}
+.ak-track{background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.ak-track>i{background:var(--ef-ink)}
+.ak-spin{border-color:var(--ef-line);border-top-color:var(--ef-ink)}
+.ak-slash{background:repeating-linear-gradient(-45deg,rgba(20,20,20,.16) 0 6px,transparent 6px 14px)}
+.theme-light .hr{background:var(--ef-line)}
+.theme-light .scrollY::-webkit-scrollbar-thumb{background:rgba(20,20,20,.28)}
+
+/* ==========================================================================
+   12. 结算（result）
+   ========================================================================== */
+/* 结算：右侧纸面 + 左侧立绘。底图不再用活动 banner（带文字），
+   改为「官方纸底 + 该场上场干员立绘」，文字全部压在纸面上（__uichk 实测 3.64:1 起）。 */
+.resultWrap{background:var(--ef-paper)}
+.resultWrap::after{
+  content:'';position:absolute;left:1180px;right:0;top:0;bottom:0;pointer-events:none;
+  opacity:.30;z-index:-1;
+  background:url(../assets/ui/endfield/ef-paper-base.jpg) 50% 30%/cover no-repeat;
+}
+.resultBG{opacity:0}
+.resultWrap .watermark{color:var(--ef-ink);opacity:.09}
+.resultHead .rh-name{color:var(--ef-ink)}
+.resultHead .rh-en{color:var(--ef-ink-3);border-color:var(--ef-line-2)}
+.resultBar{background:var(--ef-ink);color:#fff;box-shadow:none;border-left:4px solid var(--ef-signal)}
+.resStage{background:var(--ef-paper-2);box-shadow:none;border:1px solid var(--ef-line);color:var(--ef-ink)}
+.resStage .ck{color:var(--ef-ok)}
+.resReward{background:var(--ef-paper-2);border-left:4px solid var(--ef-signal);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.resPlus{background:var(--ef-ink);color:var(--ef-signal-lit)}
+.resLv .lv{color:var(--ef-ink-3)}
+.resLv .num{color:var(--ef-ink);font-family:"Consolas",ui-monospace,monospace}
+.resExpWrap{background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.resExpWrap>i{background:var(--ef-signal)}
+.resExpTxt{color:var(--ef-ink-3)}
+.rankBadge{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.rankTime{color:#fff}
+.reportBtn{background:var(--ef-ink);color:#fff;border-radius:0}
+.homeBtn{background:var(--ef-ink);color:#fff;border-radius:0}
+.namecard{background:var(--ef-ink);color:#fff;border-radius:0}
+.namecard .nc-lv{background:var(--ef-signal);color:var(--ef-signal-ink);border-radius:0}
+.namecard .nc-avatar{border-radius:0}
+.namecard .nc-id{color:rgba(255,255,255,.6)}
+
+/* ==========================================================================
+   13. 加载页（loading）
+   ========================================================================== */
+/* 加载页：用官方**纯等高线**底（bg.269aa2f3.jpg 2560×626，无文字），横带居中，上方压纸色 */
+.loadingWrap{background:var(--ef-paper)}
+/* 用户报「加载页有一层白纱笼罩」：这条 ::before 是 absolute 定位（z-index 自动），
+   而加载页的文字/logo 都是**未定位的流内元素** —— 按 CSS 绘制顺序，定位元素画在流内内容之上，
+   于是这张 opacity .62 的纸带把 logo、关卡名、进度条全糊了一层白纱。
+   改成 z-index:-1：仍然压在纸底上，但落到所有内容之下。 */
+.loadingWrap::before{
+  content:'';position:absolute;inset:0;pointer-events:none;opacity:.62;z-index:-1;
+  background:url(../assets/ui/endfield/ef-paper-band.jpg) 50% 50%/cover no-repeat;
+}
+.loadingWrap::after{background:radial-gradient(70% 60% at 50% 45%,transparent 30%,rgba(20,20,20,.10) 100%)}
+/* 官方 logo 是彩色整块标识：纸底上原样呈现，不加灰阶/不压暗 */
+.loadingLogo{box-shadow:0 0 0 1px rgba(20,20,20,.28);filter:none;opacity:1}
+.loadingEn{color:var(--ef-ink-3);letter-spacing:.4em}
+.loadingOp{color:var(--ef-ink-2);letter-spacing:.5em}
+.loadingCode{color:var(--ef-ink);font-family:"Consolas",ui-monospace,monospace;font-weight:800}
+.loadingName{color:var(--ef-ink-2);letter-spacing:.2em}
+.loadingBarWrap{background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line)}
+.loadingBarWrap>i{background:var(--ef-signal)}
+.loadingTip{color:var(--ef-ink-2)}
+.loadingDots{color:var(--ef-ink-3)}
+
+/* ==========================================================================
+   14. 弹窗 / 轻提示 / 全局返回
+   ========================================================================== */
+#modal .box{background:var(--ef-ink);border:1px solid var(--ef-ink);color:var(--ef-paper)}
+#modal .box .ak-btn.ghost{color:var(--ef-paper);border-color:rgba(242,240,234,.4)}
+#modal .box .ak-btn.ghost:hover{background:rgba(242,240,234,.12)}
+#modal .box .ak-btn{background:var(--ef-signal);color:var(--ef-signal-ink)}
+#modal .box .ak-btn:hover{background:var(--ef-signal-deep)}
+#toasts .tst{background:var(--ef-ink);border-left:4px solid var(--ef-signal);border-radius:0;color:#fff}
+#toasts .tst-n{color:var(--ef-signal-lit)}
+#toast{background:var(--ef-ink);border-left:4px solid var(--ef-signal);border-radius:0;color:#fff}
+#globalback{background:var(--ef-paper-2);color:var(--ef-ink);border:1px solid var(--ef-ink);border-radius:0;font-weight:700;letter-spacing:.08em}
+#globalback:hover{background:var(--ef-signal);border-color:var(--ef-ink);color:var(--ef-signal-ink)}
+#stage:has(#globalback.on):has(.topstrip) #globalback{background:var(--ef-ink);color:#fff;border-right:1px solid rgba(255,255,255,.2)}
+#stage:has(#globalback.on):has(.topstrip) #globalback:hover{background:var(--ef-signal);color:var(--ef-signal-ink)}
+
+/* ==========================================================================
+   15. B 面：战斗内 HUD —— 近黑蓝灰玻璃 + 青/薄荷 1px 亮线 + 切角
+   （只覆盖变量与外观，不动 battle.css 的任何一个盒子尺寸，
+     故 __hudchk 的几何/文本断言不受影响）
+   ========================================================================== */
+.hud{font-family:"Novecento Sans Wide","Space Grotesk","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+/* 战斗内一层克制的冷色暗角 + 极细扫描纹（终末地游戏内是「冷色低饱和底 + 单一鲜艳强调」）。
+   两个伪元素都放在 z-index:-1 的底层，不参与布局、也不影响 __hudchk 的任何几何/读数断言。 */
+.hud::before{
+  content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(120% 88% at 50% 44%,transparent 40%,rgba(6,10,14,var(--ef-hud-vignette,.55)) 100%),
+    radial-gradient(90% 60% at 84% 8%,rgba(127,233,255,.055) 0%,transparent 62%);
+}
+.hud::after{
+  content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.30;
+  background:repeating-linear-gradient(0deg,rgba(127,233,255,.055) 0 1px,transparent 1px 4px);
+  -webkit-mask-image:linear-gradient(0deg,rgba(0,0,0,.9) 0,transparent 42%);
+  mask-image:linear-gradient(0deg,rgba(0,0,0,.9) 0,transparent 42%);
+}
+.hud .hud-topbar,.hud .hud-cost,.hud .hud-deck,.hud .hud-mark,.hud .hud-item{font-variant-numeric:tabular-nums}
+
+/* 顶部：三段玻璃条 + 细亮线 */
+.hud .hud-side{background:var(--ef-hud-bg);border:1px solid var(--ef-hud-line-2);border-bottom:2px solid var(--ef-hud-line);color:var(--ef-hud-text)}
+.hud .hud-side.a{background:linear-gradient(90deg,rgba(95,227,208,.26) 0%,var(--ef-hud-bg) 62%)}
+.hud .hud-side.b{background:linear-gradient(270deg,rgba(127,233,255,.26) 0%,var(--ef-hud-bg) 62%)}
+.hud .hud-side .num{color:#fff;font-family:"Consolas",ui-monospace,monospace;font-weight:700}
+.hud .hud-side .hero{filter:hue-rotate(150deg) saturate(.85) brightness(1.25)}
+.hud .hud-row1{background:var(--ef-hud-bg);border:1px solid var(--ef-hud-line-2);border-bottom:0}
+.hud .hud-row2{background:rgba(12,16,21,.72);border-top:1px solid var(--ef-hud-line-2)}
+.hud .hud-stage{background:rgba(127,233,255,.14);color:var(--ef-hud-cyan);border:1px solid var(--ef-hud-line);
+  font-family:"Consolas",ui-monospace,monospace;letter-spacing:.14em}
+.hud .hud-stage.p2{background:rgba(255,90,120,.20);color:#ffb3c2;border-color:rgba(255,90,120,.55)}
+.hud .hud-mini{color:rgba(231,242,247,.42);letter-spacing:.24em}
+.hud .hud-kill,.hud .hud-killtotal b{color:#fff;font-family:"Consolas",ui-monospace,monospace}
+.hud .hud-kill span,.hud .hud-killtotal span{color:var(--ef-hud-dim)}
+.hud .hud-killtotal i{color:var(--ef-hud-dim);letter-spacing:.2em}
+.hud .hud-timer{color:var(--ef-hud-mint);font-family:"Consolas",ui-monospace,monospace;font-weight:700;letter-spacing:.08em}
+.hud .hud-mission{color:var(--ef-hud-dim)}
+.hud .hud-ping{color:var(--ef-hud-mint);font-family:"Consolas",ui-monospace,monospace}
+
+/* 右上按钮：切角玻璃 + 青色描边 */
+.hud .hud-speed,.hud .hud-pausebtn{
+  background:var(--ef-hud-bg);border:1px solid var(--ef-hud-line-2);transform:none;border-radius:0;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+}
+.hud .hud-speed img{transform:none;filter:saturate(.9)}
+.hud .hud-speed:hover,.hud .hud-pausebtn:hover{background:rgba(28,38,48,.92);border-color:var(--ef-hud-line)}
+.hud .hud-speed.on{box-shadow:inset 0 0 0 1px var(--ef-hud-cyan)}
+.hud .hud-pausebtn i{background:var(--ef-hud-cyan);transform:none}
+.hud .hud-pausebtn.on{background:rgba(30,52,62,.95);box-shadow:inset 0 0 0 1px var(--ef-hud-cyan)}
+.hud .hud-speedlights i{background:rgba(231,242,247,.20)}
+.hud .hud-speedlights i.me.on{background:var(--ef-hud-mint)}
+.hud .hud-speedlights i.mate.on{background:var(--ef-hud-cyan)}
+.hud .hud-speedhint{background:rgba(18,22,28,.94);color:var(--ef-hud-mint);border:1px solid var(--ef-hud-line);border-radius:0}
+
+/* 费用：等宽大号 + 青色刻度条 */
+.hud .hud-cost .num{color:#fff;font-family:"Consolas",ui-monospace,monospace;font-weight:700;
+  text-shadow:0 0 18px rgba(127,233,255,.35),0 2px 8px rgba(0,0,0,.9)}
+.hud .hud-cost .num.max{color:var(--ef-hud-cyan)}
+.hud .hud-cost .track{background:rgba(127,233,255,.16);box-shadow:inset 0 0 0 1px var(--ef-hud-line-2)}
+.hud .hud-cost .track>i{background:var(--ef-hud-cyan);box-shadow:0 0 8px rgba(127,233,255,.6)}
+.hud .hud-cost .left{background:rgba(18,22,28,.88);border:1px solid var(--ef-hud-line-2);border-radius:0;color:var(--ef-hud-text)}
+.hud .hud-cost .left.zero{background:rgba(70,16,24,.9);border-color:rgba(255,110,130,.5)}
+.hud .hud-cost .maxflag{color:var(--ef-hud-cyan);letter-spacing:.2em}
+
+/* 标记按钮 / 携带物：玻璃 + 青色 */
+.hud .hud-mark{background:rgba(18,22,28,.66);border:1px solid var(--ef-hud-line-2);border-radius:0;
+  clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.hud .hud-mark .ic{color:var(--ef-hud-cyan)}
+.hud .hud-mark .t{color:var(--ef-hud-dim);letter-spacing:.12em}
+.hud .hud-mark:hover{background:rgba(127,233,255,.20)}
+.hud .hud-item .ibox{background:rgba(18,22,28,.82);border:1px solid var(--ef-hud-line-2);border-radius:0;color:var(--ef-hud-text)}
+.hud .hud-item .icost{color:var(--ef-hud-mint)}
+.hud .hud-reqcost .ic{background:rgba(127,233,255,.16);color:var(--ef-hud-cyan);border:1px solid var(--ef-hud-line)}
+
+/* 干员卡：玻璃顶带 + 青色投影 */
+.hud .hud-bcard{background:#0d1116;box-shadow:0 -4px 18px rgba(0,0,0,.6)}
+.hud .hud-bcard .costbox{background:rgba(10,14,19,.78)}
+.hud .hud-bcard .cost{font-family:"Consolas",ui-monospace,monospace;font-weight:700}
+.hud .hud-bcard .profbox{background:#dfe7ea}
+.hud .hud-bcard .status{background:var(--ef-hud-mint)}
+.hud .hud-bcard.sel{outline:1px solid var(--ef-hud-cyan);outline-offset:-3px;
+  box-shadow:0 0 0 3px rgba(127,233,255,.22),0 -4px 18px rgba(0,0,0,.6)}
+.hud .hud-bcard.cant .cost{color:#ff8f9f}
+.hud .hud-bcard .nm{background:linear-gradient(0deg,rgba(6,9,12,.96) 40%,transparent)}
+
+/* 暂停面板 */
+.hud .hud-pause .pbox{background:var(--ef-hud-bg-2);border:1px solid var(--ef-hud-line);border-radius:0}
+.hud .hud-pause .ptitle{color:var(--ef-hud-cyan);letter-spacing:.42em;font-weight:700}
+.hud .hud-pause .prow{color:var(--ef-hud-text)}
+.hud .hud-pause .pseg button{background:rgba(127,233,255,.08);color:var(--ef-hud-dim);border:1px solid var(--ef-hud-line-2);border-radius:0}
+.hud .hud-pause .pseg button.on{background:var(--ef-hud-cyan);color:#04161c;border-color:var(--ef-hud-cyan);font-weight:700}
+
+/* ==========================================================================
+   16. 动效：终末地的「黄色擦除揭示」（克制的方向性揭示，不做呼吸/噪声）
+   ========================================================================== */
+@keyframes efWipe{from{clip-path:inset(0 100% 0 0);opacity:.4}to{clip-path:inset(0 0 0 0);opacity:1}}
+.screen.on.anim{animation:efWipe .34s cubic-bezier(.22,.8,.2,1) both}
+@keyframes efInk{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ef-in{animation:efInk .3s cubic-bezier(.22,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){
+  .screen.on.anim{animation:none}
+  .mq-track{animation:none}
+  .hm-scan{animation:none}
+}
+
+/* ==========================================================================
+   17. 收尾校准（依据自己看过的截图 94-ui-*.png 逐条调）
+   ========================================================================== */
+/* 17.1 底图参数集中在这里，改一处即可整体调（见 17 节开头的三条规定）：
+        · --ef-paper-img-opacity：官方节段纸底（等高线纸）的叠加强度
+        · --ef-kv-opacity       ：官方无字 KV 在大厅右侧的强度
+        · --ef-hud-vignette     ：战斗内 HUD 的冷色暗角强度 */
+:root{ --ef-paper-img-opacity:.46; --ef-kv-opacity:.44; --ef-hud-vignette:.55 }
+/* 17.2 备赛 hero 的实拍立绘：原来亮度 .42 太亮，纸底上像一块没做完的图；压深成墨色横幅 */
+.prepHero .ph-bg{filter:grayscale(1) brightness(.34) contrast(1.25);opacity:.92}
+.prepHero{background:var(--ef-ink)}
+/* 17.3 结算左栏立绘区：官方是「深色画面 + 字幕框」。立绘本来偏暗，
+        但右栏是纸白，接缝处一黑一白很硬；给左栏压一条墨色渐变把接缝收掉。 */
+.resultWrap::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:1180px;pointer-events:none;
+  background:linear-gradient(90deg,rgba(20,20,20,.34) 0%,rgba(20,20,20,.10) 62%,rgba(20,20,20,0) 100%);
+}
+/* 17.4 结算 / 排名页的底色：右栏必须是纸白，不能被 .resultWrap 的深底带过去 */
+.resultWrap,.rankWrap{background:var(--ef-paper)}
+.resultBG,.rankBG{background-color:#111}
+/* 17.5 空席位的说明文字再收一档，350×350 里不挤 */
+.seatcard .se-hint{font-size:13.5px}
+.seatcard .se-steps{font-size:12.5px}
+/* 17.5a 热度页顶部那段长说明（15px）用 ink-2，避免贴着 3:1 线 */
+.hm-card .hc-n,.heat-page-note{color:var(--ef-ink-2)}
+/* 17.5b 亮色屏上的联赛 / 关卡胶囊：原来是彩色底 + 白字（官方彩），在纸面上既跳又不达标；
+         统一成墨底 + 信号黄标记点，颜色信息改由文字与黄点共同承担 */
+.league{background:var(--ef-ink);color:#fff}
+.league::before{border-color:var(--ef-signal-lit)}
+.stagebar{background:var(--ef-ink);color:#fff}
+/* 17.6 顶栏「房主 / 协作者」胶囊：房主用信号黄、协作者用墨，避免原青色与纸面打架 */
+.ak-pill.tealbtn{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ak-pill.tealbtn:hover{background:var(--ef-signal-deep)}
+
+/* ==========================================================================
+   18. 第九十七轮（W2）· 钴蓝 + 版式重排 + 引导系统 + 分区域等高线
+   --------------------------------------------------------------------------
+   18.0 版式令牌   18.1 通用组件升级   18.2 顶栏 / 跑马灯   18.3 大厅（分区域等高线）
+   18.4 房间（席位卡重排）   18.5 关卡 / 编队 / 备赛   18.6 手册 / 热度 / 结算 / 加载 / 匹配
+   18.7 引导系统（新手引导 / 空态引导 / 操作提示）
+   规则不变：全直角、1px 墨线、宽字距拉丁小标签、层级靠「线 + 字距 + 色块」。
+   唯一强调色 = 钴蓝（--ef-signal #1a3ec8）；**深底上的钴蓝文字一律用 --ef-signal-lit**。
+   ========================================================================== */
+
+/* ---------- 18.0 版式令牌：间距节奏 / 描边 / 阴影 ---------- */
+:root{
+  --ef-s1:6px; --ef-s2:10px; --ef-s3:14px; --ef-s4:20px; --ef-s5:28px; --ef-s6:40px;
+  --ef-panel-shadow:4px 4px 0 rgba(20,20,20,.06);
+  --ef-hair:rgba(20,20,20,.10);
+  --ef-eng:#00806a;      /* 工程模式角标（与钴蓝区分，避免误读为选中态） */
+}
+
+/* ---------- 18.1 通用组件：分区标题 / 面板 / 空态 / 提示条 / 关闭键 ---------- */
+/* 分区标题：大号中文 + 细黑分隔线 + 右侧宽字距拉丁小标签（每一屏统一用它） */
+.ef-sec{display:flex;align-items:baseline;gap:14px;padding-bottom:9px;margin-bottom:var(--ef-s3);
+  border-bottom:1px solid var(--ef-ink)}
+.ef-sec > b{font-size:26px;font-weight:800;letter-spacing:-.01em;color:var(--ef-ink)}
+.ef-sec > i{font-style:normal;font-size:13px;color:var(--ef-ink-3)}
+.ef-sec > .ef-kicker{margin-left:auto}
+.ef-sec.sm > b{font-size:20px}
+.ef-hair{height:1px;background:var(--ef-hair);border:0;margin:var(--ef-s3) 0}
+.ef-panel{box-shadow:var(--ef-panel-shadow)}
+.ef-panel > .ef-panel-h{min-height:38px;padding:9px var(--ef-s3)}
+.ef-panel > .ef-panel-b{padding:var(--ef-s3) var(--ef-s4)}
+.ef-panel.lift{border-color:var(--ef-ink)}
+/* 空态：虚线框 + 图标 + 标题 + 拉丁小标签 + 说明 + 动作（全项目统一） */
+.ef-empty{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:9px;padding:30px 24px;text-align:center;background:var(--ef-paper-2);
+  border:1px dashed var(--ef-line-2)}
+.ef-empty > .ee-ic{width:72px;height:72px;object-fit:contain;opacity:.34;filter:grayscale(1)}
+.ef-empty > .ee-t{font-size:21px;font-weight:800;color:var(--ef-ink);letter-spacing:.02em}
+.ef-empty > .ee-en{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--ef-ink-3);margin-top:-4px}
+.ef-empty > .ee-h{font-size:14px;line-height:1.9;color:var(--ef-ink-2);max-width:520px}
+.ef-empty > .ee-h b{color:var(--ef-ink)}
+.ef-empty > .ee-acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:4px}
+.ef-empty.is-compact{padding:18px 16px;gap:6px}
+.ef-empty.is-compact > .ee-ic{width:46px;height:46px}
+.ef-empty.is-compact > .ee-t{font-size:17px}
+/* 操作提示条：钴蓝淡底 + 左粗条；右上角必带关闭键 */
+.ef-tip{position:relative;display:flex;align-items:flex-start;gap:12px;padding:11px 46px 11px 14px;
+  background:var(--ef-signal-soft);border:1px solid var(--ef-line);border-left:4px solid var(--ef-signal)}
+.ef-tip > .ti-ic{flex:none;width:20px;height:20px;display:flex;align-items:center;justify-content:center;
+  background:var(--ef-signal);color:var(--ef-signal-ink);font-size:13px;font-weight:800;margin-top:1px}
+.ef-tip > .ti-tx{font-size:13.5px;line-height:1.8;color:var(--ef-ink-2)}
+.ef-tip > .ti-tx b{color:var(--ef-ink)}
+.ef-tip > .ti-tx kbd{font-family:Consolas,ui-monospace,monospace;font-size:12px;background:var(--ef-paper-2);
+  border:1px solid var(--ef-line-2);padding:1px 6px;margin:0 2px;color:var(--ef-ink)}
+.ef-tip.plain{background:var(--ef-paper-3);border-left-color:var(--ef-ink-3)}
+.ef-tip.plain > .ti-ic{background:var(--ef-ink);color:#fff}
+/* 通用关闭键（所有引导 / 提示 / 空态都用它，保证「每一处都能关」） */
+.ef-x{flex:none;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--ef-line-2);background:var(--ef-paper-2);color:var(--ef-ink-3);
+  font-family:inherit;font-size:14px;line-height:1;cursor:pointer;border-radius:0;padding:0}
+.ef-x:hover{background:var(--ef-ink);color:#fff;border-color:var(--ef-ink)}
+.ef-x.is-corner{position:absolute;right:8px;top:8px}
+/* 「不再提示」文字键 */
+.ef-never{font-family:inherit;font-size:12px;letter-spacing:.06em;color:var(--ef-ink-3);background:transparent;
+  border:0;border-bottom:1px dashed var(--ef-line-2);cursor:pointer;padding:0 0 1px}
+.ef-never:hover{color:var(--ef-ink);border-bottom-color:var(--ef-ink)}
+/* 引导入口（顶栏 / 面板右上角的 ? ） */
+.ef-help{flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--ef-line-2);background:var(--ef-paper-2);color:var(--ef-ink-2);font-family:inherit;
+  font-size:15px;font-weight:800;cursor:pointer;border-radius:0;padding:0}
+.ef-help:hover{background:var(--ef-signal);color:var(--ef-signal-ink);border-color:var(--ef-ink)}
+/* 工程模式角标（?eng=0 时由 JS 不渲染） */
+.ef-eng{display:inline-flex;align-items:center;gap:7px;height:24px;padding:0 11px;background:var(--ef-eng);
+  color:#fff;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.ef-eng::before{content:'';width:7px;height:7px;background:#fff;animation:efBlink 1.6s steps(2,end) infinite}
+@keyframes efBlink{50%{opacity:.15}}
+
+/* ---------- 18.2 顶栏 / 跑马灯：三段式 + 钴蓝底线 ---------- */
+.topstrip{padding:0 24px;gap:20px}
+.topstrip .ts-left{gap:20px}
+.topstrip .ts-logo{height:30px}
+.topstrip > b,.topstrip .ts-left > b{font-size:20px;font-weight:800;letter-spacing:.02em;color:#fff;white-space:nowrap}
+.topstrip .dim{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.52);white-space:nowrap}
+.topstrip .live{height:24px;padding:0 11px;font-size:11px;letter-spacing:.2em}
+.topstrip .ak-pill{white-space:nowrap}
+.marquee .mq-track{color:rgba(255,255,255,.5)}
+
+/* ---------- 18.3 大厅：分区域等高线（**不是全屏覆盖**） ---------- */
+/* 原来的 .hm-grid 是铺满整屏的 96px 栅格线（「工程网格」），97 轮按要求换成
+   「分区域等高线」：等高线只铺在若干**有边界的区块**里，区块之间与四周一律留白。 */
+.hm-grid{display:none!important}
+.hm-contour{position:absolute;pointer-events:none;background-repeat:no-repeat;z-index:0;
+  background-image:url(../assets/ui/endfield/ef-contour-a.svg);background-size:contain}
+.hm-contour.k-brand{left:56px;top:78px;width:760px;height:296px;opacity:1;background-position:46% 48%;
+  -webkit-mask-image:radial-gradient(78% 74% at 52% 46%,#000 0,transparent 82%);
+  mask-image:radial-gradient(78% 74% at 52% 46%,#000 0,transparent 82%)}
+.hm-contour.k-foot{left:78px;top:792px;width:1010px;height:210px;opacity:.92;
+  background-image:url(../assets/ui/endfield/ef-contour-b.svg);background-position:50% 50%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%),
+    linear-gradient(0deg,transparent 0,#000 26%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%),
+    linear-gradient(0deg,transparent 0,#000 26%,#000 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+.hm-contour.k-side{left:1180px;top:906px;width:620px;height:168px;opacity:.85;
+  background-image:url(../assets/ui/endfield/ef-contour-c.svg);background-position:60% 40%;
+  -webkit-mask-image:radial-gradient(70% 80% at 55% 45%,#000 0,transparent 80%);
+  mask-image:radial-gradient(70% 80% at 55% 45%,#000 0,transparent 80%)}
+.hm-grid + *{position:relative}
+.hm-left,.hm-right{position:absolute;z-index:2}
+/* 大厅版式节奏：主菜单密集、右侧信息块之间留白一致 */
+.hm-nav{margin-top:34px;gap:12px}
+.hm-item{height:96px;padding:0 26px 0 24px;gap:18px}
+.hm-item .hi-tx b{font-size:25px}
+.hm-item .hi-tx span{margin-top:4px}
+.hm-item .hi-ic{width:50px;height:50px}
+.hm-item .hi-en{top:14px}
+.hm-info{margin-top:var(--ef-s5);gap:12px}
+.hm-ifc{padding:15px 18px;min-height:110px}
+.hm-ifc span{font-size:14.5px;line-height:1.6}
+.hm-right{gap:var(--ef-s3)}
+.hm-card{padding:18px 22px}
+.hm-card .hc-h b{font-size:26px}
+.hm-stats{gap:12px}
+.hm-stat{padding:16px 18px}
+.hm-stat b{font-size:25px;margin-top:6px}
+.hm-me .me-av{width:68px;height:68px}
+.hm-me .me-tx b{font-size:24px}
+.hm-btns{gap:11px;margin-top:6px}
+.hm-btn{height:70px;font-size:24px}
+.hm-btn.dark{font-size:23px}
+.hm-brand .hm-bt{font-size:56px}
+.hm-tags{gap:12px;margin-top:22px}
+
+/* ---------- 18.4 房间：席位卡重排（★ 玩家 ID / 头像错位修复） ---------- */
+/* 旧版把 .sc-lv 定位在 left:6px;top:96px —— 与 left:20px;top:20px;104×104 的头像**叠在一起**，
+   .sc-info 又整条压在立绘上，底部按钮再压住 ID 行 → 300px 内三个元素互相错位。
+   新版改为「左侧头像列 + 右侧资料列」的显式对齐：
+     头像  left 20 / top 54 / 96×96
+     等级条 left 20 / top 158 / 96×26   ← 与头像同宽同左边界（探针逐元素断言）
+     资料块 left 130 / top 54 / right 16 ← 与头像右边界 116 + 14 间距对齐
+     在线点 left 130 / top 106（= 资料块左边界，与 ID 行同行） */
+.seatcard{background:var(--ef-paper-2);border:1px solid var(--ef-ink);box-shadow:var(--ef-panel-shadow);
+  overflow:hidden}
+.seatcard::before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:var(--ef-ink);z-index:3}
+.seatcard .sc-face{position:absolute;right:0;bottom:0;width:200px;height:238px;left:auto;top:auto;
+  background-size:cover;background-position:50% 14%;opacity:.14;filter:grayscale(1) contrast(1.1);
+  -webkit-mask-image:linear-gradient(0deg,transparent 0,#000 46%);
+  mask-image:linear-gradient(0deg,transparent 0,#000 46%);z-index:0}
+.seatcard .sc-avatar{left:20px;top:54px;width:96px;height:96px;border:1px solid var(--ef-ink);border-radius:0;
+  box-shadow:none;background-position:50% 20%;z-index:2}
+.seatcard .sc-lv{left:20px;top:158px;width:96px;height:26px;border-radius:0;border:1px solid var(--ef-ink);
+  background:var(--ef-signal);color:var(--ef-signal-ink);flex-direction:row;gap:5px;box-shadow:none;z-index:2}
+.seatcard .sc-lv i{font-size:9px;letter-spacing:.18em;opacity:.9}
+.seatcard .sc-lv b{font-size:15px;line-height:1;font-family:Consolas,ui-monospace,monospace;font-weight:800}
+.seatcard .sc-info{left:130px;top:54px;right:16px;bottom:auto;padding:0;background:none;z-index:2}
+.seatcard .sc-name{font-size:20px;font-weight:800;color:var(--ef-ink);line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seatcard .sc-title{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ef-ink-3);margin-top:4px}
+.seatcard .sc-id{font-size:13px;font-family:Consolas,ui-monospace,monospace;letter-spacing:.06em;
+  color:var(--ef-ink-2);margin-top:12px;padding-left:18px}
+.seatcard .sc-online{left:130px;top:106px;width:9px;height:9px;border:0;border-radius:50%;background:var(--ef-ok);z-index:2}
+.seatcard .sc-role{left:auto;right:0;top:3px;height:28px;display:flex;align-items:center;padding:0 14px;
+  background:var(--ef-ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.2em;border-radius:0;z-index:4}
+.seatcard::after{content:'';position:absolute;left:20px;right:20px;bottom:58px;height:1px;background:var(--ef-hair);z-index:1}
+.seatcard .sc-btn{left:auto;right:16px;bottom:16px;border-radius:0;font-size:14px;letter-spacing:.1em;
+  padding:8px 16px;height:32px;z-index:5}
+.seatcard .sc-btn + .sc-btn{right:auto;left:20px;bottom:16px}
+.seatcard .sc-btn.red{background:var(--ef-ink);color:#fff}
+.seatcard .sc-btn.red:hover{background:var(--ef-bad)}
+.seatcard .sc-btn.ghost{background:transparent;color:var(--ef-ink);border:1px solid var(--ef-ink)}
+.seatcard .sc-btn.ghost:hover{background:var(--ef-paper-3)}
+.seatcard.me{outline:0;box-shadow:inset 4px 0 0 0 var(--ef-signal),var(--ef-panel-shadow)}
+.seatcard.is-collab{box-shadow:inset 0 0 0 3px var(--ef-signal),var(--ef-panel-shadow)}
+.seatcard .prepcheck{left:20px;right:auto;top:auto;bottom:60px;padding:8px 14px;border-radius:0;
+  transform:none;background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink);
+  animation:none}
+.seatcard .prepcheck .pc-ico{width:18px;height:18px;border-radius:0;background:var(--ef-signal-ink);box-shadow:none}
+.seatcard .prepcheck .pc-ico::after{left:5px;top:1px;width:6px;height:11px;border-color:var(--ef-signal);border-width:0 2px 2px 0}
+.seatcard .prepcheck .pc-txt{font-size:14px;font-weight:800;letter-spacing:.16em;text-shadow:none}
+/* 空席位：与资料卡同尺寸同心（虚线框 + 邀请三步） */
+.seatcard.seat-empty{background:var(--ef-paper-2);border:1px dashed var(--ef-line-2);box-shadow:none}
+/* 空席位的内容必须**装得进 350×350**：图标/间距收一档，否则「邀请协作者」按钮会被卡片底边裁掉 */
+.seatcard.seat-empty .se-body{gap:8px;padding:14px 16px}
+.seatcard.seat-empty .se-ic{width:58px;height:58px}
+.seatcard.seat-empty .se-t{font-size:19px}
+.seatcard.seat-empty .se-en{font-size:9.5px;margin-top:-4px}
+.seatcard.seat-empty .se-invite{padding:7px 10px}
+.seatcard.seat-empty .se-invite .iv-code{font-size:17px}
+.seatcard.seat-empty .se-steps{font-size:12px;line-height:1.62}
+.seatcard.seat-empty .se-invite .ef-btn.sm{height:28px;font-size:12px;padding:0 11px}
+/* 房间左栏：席位区标题条 */
+.rm-seats-head{position:absolute;left:24px;top:88px;width:350px;display:flex;align-items:baseline;gap:10px;
+  padding-bottom:7px;border-bottom:1px solid var(--ef-ink);z-index:4}
+.rm-seats-head b{font-size:19px;font-weight:800;color:var(--ef-ink)}
+.rm-seats-head .ef-kicker{margin-left:auto}
+.rm-seats-note{position:absolute;left:24px;top:872px;width:350px;font-size:12px;line-height:1.8;color:var(--ef-ink-3);z-index:3}
+
+/* ---------- 18.5 关卡一览 / 编队 / 备赛 ---------- */
+/* 关卡卡片：图 + 标题条 + 两行元数据，间距按 8 的倍数收 */
+[data-stage]{background:var(--ef-paper-2)!important;border:1px solid var(--ef-line)!important;
+  box-shadow:var(--ef-panel-shadow);transition:border-color .12s linear}
+[data-stage]:hover{border-color:var(--ef-ink)!important}
+[data-stage] > div:first-of-type{filter:saturate(.92)}
+.stages-body{padding:24px 32px}
+/* 编队页：职业导轨与顺位页签统一到钴蓝 */
+.pcard .pc-bar{background:var(--ef-ink)}
+.pcard.sel .pc-bar{background:var(--ef-signal)}
+.pcard .pc-name{color:var(--ef-ink);font-weight:700}
+.pcard .pc-handle{background:var(--ef-line);border-radius:0}
+/* 备赛页：hero 压深 + 顶栏节奏 + 侧导轨 */
+.prepTop{padding:0 22px;gap:14px}
+.prepTop .pt-back,.prepTop .pt-map{font-size:16px;padding:9px 16px}
+.prepSide{width:72px;background:var(--ef-ink)}
+.prepSide .ps{width:48px;height:48px;font-size:20px;border-radius:0}
+.prepTitle{font-size:34px}
+.candStrip{padding:14px 20px}
+
+/* ---------- 18.6 手册 / 热度 / 结算 / 加载 / 匹配 ---------- */
+/* 手册屏：顶部说明条 + 表格行的层级 */
+.ak-item{padding:11px 14px}
+.ak-item:hover{background:var(--ef-signal);color:var(--ef-signal-ink)}
+/* 热度屏 */
+.heatCard,.hm-card{box-shadow:var(--ef-panel-shadow)}
+/* 结算：右栏数据块对齐 + 经验条读数加深 */
+.resExpTxt{color:var(--ef-ink-2)!important;font-weight:700}
+.resLv .lv{color:var(--ef-ink-3)}
+.resLv .num{font-size:34px;font-weight:800;color:var(--ef-ink)}
+.resStage{color:var(--ef-ink)}
+.resultWrap{color:var(--ef-ink)}
+/* 加载页：进度读数与提示 */
+.loadingTip{color:var(--ef-ink-2)}
+.loadingCode{letter-spacing:.16em}
+/* 匹配屏：三段流程 */
+.matchStep,.matchBody{color:var(--ef-ink)}
+
+/* ---------- 18.7 引导系统（新手引导 / 空态引导 / 操作提示） ---------- */
+/* 新手引导：聚光灯（一个大 spread 的 box-shadow 抠洞）+ 教练卡。
+   mask 与卡片都只覆盖自己，指针事件默认穿透（卡片与按钮单独打开）。 */
+.ef-tour{position:absolute;inset:0;z-index:9700;pointer-events:none}
+.ef-tour .tv-hole{position:absolute;box-shadow:0 0 0 2px var(--ef-signal),0 0 0 3000px rgba(16,16,18,.66);
+  pointer-events:none;transition:all .18s var(--ease)}
+.ef-tour .tv-card{position:absolute;width:440px;background:var(--ef-paper-2);border:1px solid var(--ef-ink);
+  box-shadow:8px 8px 0 rgba(20,20,20,.30);pointer-events:auto}
+.ef-tour .tv-h{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;background:var(--ef-ink);color:#fff;
+  border-bottom:3px solid var(--ef-signal)}
+.ef-tour .tv-h b{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+.ef-tour .tv-h .ef-x{width:24px;height:24px;background:transparent;border-color:rgba(255,255,255,.34);color:#fff}
+.ef-tour .tv-h .ef-x:hover{background:#fff;color:var(--ef-ink)}
+.ef-tour .tv-b{padding:16px 18px}
+.ef-tour .tv-t{font-size:22px;font-weight:800;color:var(--ef-ink);line-height:1.3}
+.ef-tour .tv-en{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ef-ink-3);margin-top:5px}
+.ef-tour .tv-d{font-size:14.5px;line-height:1.9;color:var(--ef-ink-2);margin-top:10px}
+.ef-tour .tv-f{display:flex;align-items:center;gap:10px;padding:11px 16px;background:var(--ef-paper-3);
+  border-top:1px solid var(--ef-line)}
+.ef-tour .tv-dots{display:flex;gap:5px;margin-left:auto;margin-right:2px}
+.ef-tour .tv-dots i{display:block;width:18px;height:4px;background:var(--ef-line-2)}
+.ef-tour .tv-dots i.on{background:var(--ef-signal)}
+.ef-tour .tv-num{font-family:Consolas,ui-monospace,monospace;font-size:12px;color:var(--ef-ink-3)}
+/* 引导速查清单（「?」按钮打开）：所有条目都可再次触发，也可整体关闭 */
+.ef-guide-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--ef-line);background:var(--ef-paper-2)}
+.ef-guide-list > button{display:flex;align-items:center;gap:12px;padding:12px 14px;background:transparent;border:0;
+  border-bottom:1px solid var(--ef-hair);font-family:inherit;font-size:15px;color:var(--ef-ink);cursor:pointer;text-align:left}
+.ef-guide-list > button:last-child{border-bottom:0}
+.ef-guide-list > button:hover{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ef-guide-list > button i{font-style:normal;font-family:Consolas,ui-monospace,monospace;font-size:12px;color:var(--ef-ink-3)}
+.ef-guide-list > button:hover i{color:rgba(255,255,255,.7)}
+/* 深底（弹窗 / 墨底面板）里的引导件反向配色 */
+#modal .box .ef-tip{background:rgba(127,157,255,.12);border-color:rgba(255,255,255,.18)}
+#modal .box .ef-tip > .ti-tx{color:rgba(255,255,255,.78)}
+/* ---------- 18.8 引导件补充（提示条动作列 / 引导卡头部 / 空态恢复） ---------- */
+.ef-tip{padding-right:14px}
+.ef-tip > .ti-acts{display:flex;align-items:center;gap:9px;margin-left:auto;flex:none;align-self:center}
+.ef-empty > .ef-x.is-corner{right:8px;top:8px}
+.ef-tour .tv-h .grow{flex:1 1 auto}
+.ef-tour .tv-num{font-family:Consolas,ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.72);letter-spacing:.1em}
+
+/* ==========================================================================
+   19. 第 104 轮 · W5 追加：表情系统（交流按钮 / 官方套组分页面板 / 对端气泡）
+   --------------------------------------------------------------------------
+   本小节是**追加**（不改上面任何已有规则），承载脚本 js/ui/lan.js（window.LANUI）。
+   素材：全部来自 assets/ui/coop/actmultiv3_emoticon_panel#0(#0a) 这一张官方图集，
+        lan.js 启动时在 canvas 里把 RGB + 分离 alpha 合成成 data URL 内联使用；
+        合成/加载彻底失败时 [data-lan-art="failed"] 给纯 CSS 兜底，功能不受影响。
+   官方切片（Unity rect，已换算成 CSS y 轴）→ 显示尺寸（1920×1080 设计稿，随 #stage 等比缩放）：
+        交流按钮底板 btn_bg 152×87            → 112×64（右侧竖条 x1770..1882 / y196..260；面板 266..521 不撞请求费用 576）
+        按钮图标 btn_dots 39×26               → 30×20（深色对话框三点，叠在底板中央）
+        面板 expand_bg 173×184                → 240×255（**等比** 1.31×；官方 prefab 的 panel_rect 443×180 是拉伸的）
+        格子 item_bg 165×167                  → 46×46（3 列 × 3 行 = 一页 9 格；官方「通用」套组有 7 项，2 行装不下）
+        锁 lock_btn 152×87                    → 36×21（局内不可用的表情盖一把锁）
+        气泡 popup_self 178×171（尾巴朝右下）  → 134×129（A 位贴左）
+        气泡 popup_other 178×171（尾巴朝左下） → 134×129（B 位贴右）
+   配色：面板 / 格子 / 锁这三张底板本身是**浅色**（官方 actmultiv3 浅色底），所以面板与格子的文字
+        用墨黑；两张气泡底板是深色，气泡文字用白色。这是照素材来的，不是随手定的。
+   ========================================================================== */
+
+/* ---------- 19.1 交流按钮（战斗 HUD 右侧竖条；战斗外用 #lan-ebar 浮条） ---------- */
+.lan-eopen{position:absolute;right:38px;top:196px;box-sizing:border-box;margin:0;padding:0;
+  border:0;cursor:pointer;background-color:transparent;background-repeat:no-repeat;background-position:center;
+  display:flex;align-items:center;justify-content:center;font-family:inherit;
+  transition:filter .12s ease,opacity .12s ease}
+.lan-eopen:hover{filter:brightness(1.12)}
+.lan-eopen.on{filter:brightness(1.24)}
+.lan-eopen.is-cooling{filter:grayscale(.55) brightness(.88);cursor:default}
+.lan-eopen .lan-edots{display:block;background-repeat:no-repeat;background-position:center;opacity:.96}
+/* 素材拿不到：给纯 CSS 兜底底色 + 文字，按钮仍然可点 */
+.lan-eopen[data-lan-art="failed"]{background-color:rgba(20,22,26,.9);border:1px solid rgba(190,205,225,.45);border-radius:4px}
+.lan-eopen[data-lan-art="failed"] .lan-edots{display:none}
+.lan-eopen[data-lan-art="failed"]::after{content:'交流';color:#fff;font-size:14px;letter-spacing:.08em}
+
+/* ---------- 19.2 面板（官方 expand_bg 做底 — 等比不拉伸；3 列 × 3 行 = 一页 9 格） ---------- */
+.lan-epanel{position:absolute;right:38px;top:266px;width:240px;height:255px;box-sizing:border-box;padding:0;
+  border:0;background-color:transparent;background-repeat:no-repeat;background-size:100% 100%;
+  display:none;color:#141414;font-family:inherit}
+.lan-epanel.on{display:block;animation:lan-emo-panel-in 160ms var(--ease,cubic-bezier(.2,.9,.2,1))}
+.lan-epager{position:absolute;left:0;right:0;top:0;bottom:0}
+/* 官方 expand_bg 的不透明盘面大约内缩 11%（上）/ 13%（下）：网格、套组名、页码点都摆在盘面里 */
+.lan-eviewport{position:absolute;left:50%;top:32px;width:150px;height:150px;margin-left:-75px;overflow:hidden;
+  touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.lan-eviewport:active{cursor:grabbing}
+.lan-epage{display:grid;grid-template-columns:repeat(3,46px);grid-auto-rows:46px;gap:6px;
+  align-content:start;justify-content:start;height:100%;
+  animation:lan-emo-page-in 180ms var(--ease,cubic-bezier(.2,.9,.2,1));will-change:transform}
+.lan-epage.is-from-right{animation-name:lan-emo-page-from-right}
+.lan-epage.is-from-left{animation-name:lan-emo-page-from-left}
+.lan-epage.is-dragging{animation:none;transition:none;opacity:.92}
+.lan-eglabel{position:absolute;left:60px;bottom:55px;max-width:56px;overflow:hidden;white-space:nowrap;
+  text-overflow:ellipsis;font-size:11px;letter-spacing:.04em;color:#3a3c36;opacity:.92}
+.lan-ppdots{position:absolute;left:118px;bottom:53px;height:14px;
+  display:flex;align-items:center;justify-content:center;gap:7px}
+.lan-ppdot{width:9px;height:9px;padding:0;border:0;border-radius:2px;background:rgba(20,20,20,.26);
+  cursor:pointer;transition:background .12s ease,transform .12s ease}
+.lan-ppdot:hover{background:rgba(20,20,20,.5)}
+.lan-ppdot.is-on{background:#141414;transform:scale(1.1)}
+.lan-enav{position:absolute;bottom:52px;width:18px;height:16px;padding:0;border:0;background:transparent;
+  color:rgba(20,20,20,.5);font-family:inherit;font-size:16px;line-height:14px;cursor:pointer;z-index:1;
+  transition:color .12s ease,opacity .12s ease}
+.lan-enav.is-prev{left:38px}
+.lan-enav.is-next{right:34px}
+.lan-enav:hover:not(:disabled){color:#141414}
+.lan-enav:disabled{opacity:.18;cursor:default}
+
+/* ---------- 19.3 格子（官方 item_bg 做底 + 文案；锁定态盖官方 lock_btn） ---------- */
+.lan-ebtn{position:relative;width:46px;height:46px;box-sizing:border-box;margin:0;padding:3px;
+  border:0;background-color:transparent;background-repeat:no-repeat;background-size:100% 100%;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:inherit;
+  font-size:12px;line-height:1.12;color:#141414;text-align:center;
+  transition:filter .1s ease,transform 90ms var(--ease,cubic-bezier(.2,.9,.2,1)),opacity .12s ease}
+.lan-ebtn > b{font-weight:600;max-width:100%;word-break:break-word}
+.lan-ebtn:hover:not(:disabled){filter:brightness(1.06)}
+.lan-ebtn:active:not(:disabled){transform:scale(.94)}
+.lan-ebtn:focus-visible{outline:2px solid #1a3ec8;outline-offset:1px}
+.lan-ebtn:disabled{cursor:default}
+.lan-ebtn.is-cooling{opacity:.5}
+/* 锁定：盘面压一层暗罩 + 官方 lock_btn 居中（浅色底板上才看得清那把锁） */
+.lan-ebtn.is-locked::before{content:'';position:absolute;inset:0;border-radius:7px;background:rgba(12,14,18,.34)}
+.lan-ebtn.is-locked > b{opacity:.34}
+.lan-ebtn .lan-elock{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:none;z-index:1;
+  background-repeat:no-repeat;background-size:100% 100%}
+.lan-ebtn.is-locked .lan-elock{display:block}
+.lan-ebtn[data-lan-art="failed"]{background-color:rgba(20,20,20,.86);border:1px solid rgba(255,255,255,.32);border-radius:3px;color:#fff}
+.lan-elock[data-lan-art="failed"]{display:none}
+
+/* ---------- 19.4 对端气泡（官方 popup_self / popup_other；弹出 → 3 秒 → 淡出） ---------- */
+.lan-ebub{position:absolute;top:206px;width:134px;height:129px;box-sizing:border-box;
+  background-repeat:no-repeat;background-size:100% 100%;pointer-events:none;z-index:3;
+  --lan-ebub-ttl:3000ms;--lan-ebub-age:0ms;transform-origin:50% 88%;
+  animation:lan-emo-bubble-pop 240ms var(--ease,cubic-bezier(.2,.9,.2,1)) calc(0ms - var(--lan-ebub-age)) both,
+            lan-emo-bubble-out 300ms ease-in-out calc(var(--lan-ebub-ttl) - 300ms - var(--lan-ebub-age)) forwards}
+.lan-ebub[data-side="A"]{left:150px}
+.lan-ebub[data-side="B"]{right:150px}
+.lan-ebub .leb-in{position:absolute;left:12px;right:12px;top:22px;bottom:30px;display:flex;
+  flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center}
+.lan-ebub .leb-who{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-size:11px;color:rgba(255,255,255,.84)}
+.lan-ebub .leb-who b{display:inline-block;margin-right:4px;padding:0 5px;border-radius:3px;
+  background:var(--ef-signal,#1a3ec8);color:#fff;font-size:11px;font-weight:700}
+.lan-ebub[data-side="B"] .leb-who b{background:var(--ef-ok,#00a86b)}
+.lan-ebub .leb-t{font-size:16px;font-weight:700;color:#fff;text-shadow:0 2px 6px #000;
+  line-height:1.15;word-break:break-word}
+.lan-ebub[data-lan-art="failed"]{background-color:rgba(14,16,20,.94);border:1px solid rgba(190,205,225,.45);border-radius:8px}
+
+/* ---------- 19.5 非战斗界面（房间 / 备赛）：右下角浮条 + 收到表情的小气泡 ---------- */
+.lan-ebar{position:fixed;right:14px;bottom:56px;z-index:1000;width:240px;box-sizing:border-box;padding:0;
+  border:1px solid rgba(255,255,255,.16);border-radius:4px;background:rgba(16,17,21,.86);
+  box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.lan-ebar .lan-epager{position:relative;left:0;right:0;top:0;bottom:0;height:186px}
+.lan-ebar .lan-eviewport{background:transparent;top:6px}
+.lan-ebar .lan-eglabel{left:8px;bottom:6px}
+.lan-ebar .lan-ppdots{left:50%;bottom:7px;transform:translateX(-50%)}
+.lan-ebar .lan-enav{bottom:6px}
+.lan-ebar .lan-enav.is-prev{left:4px}
+.lan-ebar .lan-enav.is-next{right:4px}
+.lan-ebar .lan-eglabel{color:#cfd6e4}
+.lan-ebar .lan-ppdot{background:rgba(255,255,255,.28)}
+.lan-ebar .lan-ppdot:hover{background:rgba(255,255,255,.55)}
+.lan-ebar .lan-ppdot.is-on{background:#fff}
+.lan-ebar .lan-enav{color:rgba(255,255,255,.6)}
+.lan-ebar .lan-enav:hover:not(:disabled){color:#fff}
+.lan-emote{position:fixed;z-index:1200;display:flex;align-items:center;gap:8px;max-width:min(380px,42vw);
+  padding:8px 14px;border-radius:999px;background:linear-gradient(180deg,rgba(24,26,32,.96),rgba(12,13,17,.96));
+  border:1px solid rgba(120,180,255,.42);color:#e9eef7;font:14px/1.4 inherit;box-shadow:0 8px 24px rgba(0,0,0,.5);
+  opacity:0;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease;pointer-events:none}
+.lan-emote.on{opacity:1;transform:none}
+.lan-emote .le-w{color:#8fb6ff;font-weight:700}
+.lan-emote .le-t{color:#dfe6f2}
+
+/* ---------- 19.6 动画（时序与参考项目 emotes.css 对齐：面板 160ms / 翻页 180ms / 弹出 240ms / 淡出 300ms） ---------- */
+@keyframes lan-emo-panel-in{from{opacity:0;transform:translateY(6px) scale(.96)}}
+@keyframes lan-emo-page-in{from{opacity:.2}}
+@keyframes lan-emo-page-from-right{from{opacity:.2;transform:translateX(45%)}}
+@keyframes lan-emo-page-from-left{from{opacity:.2;transform:translateX(-45%)}}
+@keyframes lan-emo-bubble-pop{0%{opacity:0;transform:scale(.35)}60%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes lan-emo-bubble-out{to{opacity:0;transform:scale(.92)}}
+
+/* 触屏：格子放大一点点，命中区更好按（参考项目 @media (pointer:coarse) 同思路） */
+@media (pointer:coarse){
+  .lan-ebtn{font-size:12px}
+  .lan-eopen{min-width:112px;min-height:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  .lan-epanel.on,.lan-epage,.lan-epage.is-from-right,.lan-epage.is-from-left{animation:none}
+  .lan-ebub{animation:lan-emo-bubble-out 1ms linear calc(var(--lan-ebub-ttl) - 1ms - var(--lan-ebub-age)) forwards}
+}
+
+/* ==========================================================================
+   20. 第 113 轮 · 本轮新增（**只在文件末尾追加**；上面 1–19 节一行未改）
+   --------------------------------------------------------------------------
+   20.1 结算（result · settle）：左栏立绘 / 右栏 8 段网格 —— 同左边界、同宽、等间距
+   20.2 比赛结束（result · rank）：徽章 / 名片 / 时间戳 / 三个按钮装进一张纸面卡
+   20.3 选图快速筛选（room · pick）：搜索框 + 难度段 + 项目段 + 命中卡片轨 + 全部地图一览
+   20.4 备赛末步（prep · final）：右下 300×120 按钮，与页面上任何文字零相交
+   底图（本轮换掉 assets/banner02.jpg）：
+     assets/ui/endfield/ef-paper-base.jpg  整屏「纸 + 等高线」节段底图（官方，无文字）
+     assets/ui/endfield/ef-paper-band.jpg  右栏纸面横幅（同一套官方纸，接近纯白 → 正文 ≥4.5:1）
+     assets/ui/endfield/ef-dark-base.jpg   无立绘时的官方暗色兜底
+   ========================================================================== */
+
+/* ---------- 20.1 结算页（result · settle） ---------- */
+[data-screen="result"] .w3r-bg{position:absolute;inset:0;background:var(--ef-paper)}
+[data-screen="result"] .w3r-bg-img{
+  position:absolute;inset:0;opacity:.42;background-size:cover;background-position:50% 30%;background-repeat:no-repeat;
+}
+/* 左栏：立绘 + 暗色渐变（右栏纸面在 940px 之后，中间用 1px 墨线收边） */
+[data-screen="result"] .w3r-left{
+  position:absolute;left:0;top:0;bottom:44px;width:900px;overflow:hidden;background:#111;
+}
+[data-screen="result"] .w3r-art{position:absolute;inset:0;background:#111 50% 12%/cover no-repeat}
+[data-screen="result"] .w3r-scrim{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(12,12,14,.80) 0%,rgba(12,12,14,.30) 46%,rgba(12,12,14,.88) 100%),
+             linear-gradient(0deg,rgba(12,12,14,.88) 0,rgba(12,12,14,0) 34%);
+}
+[data-screen="result"] .w3r-wm{
+  position:absolute;left:56px;top:96px;font-size:150px;color:#fff;opacity:.15;
+  transform:rotate(-4deg);letter-spacing:.02em;
+}
+[data-screen="result"] .w3r-quote{
+  position:absolute;left:56px;right:56px;bottom:44px;background:rgba(12,12,14,.74);
+  border-left:5px solid var(--ef-signal);padding:16px 22px;color:#fff;
+}
+[data-screen="result"] .w3r-quote b{font-size:22px;letter-spacing:.04em}
+[data-screen="result"] .w3r-qt{font-size:16px;line-height:1.8;color:rgba(255,255,255,.84);margin-top:6px}
+[data-screen="result"] .w3r-rule{
+  position:absolute;left:920px;top:56px;bottom:104px;width:1px;background:var(--ef-ink);
+}
+/* 右栏：一个纵向 flex 列 —— 所有块同左边界（940px）、同宽（940px）、gap 一致（16px） */
+[data-screen="result"] .w3r-right{
+  position:absolute;left:940px;right:40px;top:56px;bottom:104px;
+  background:var(--ef-paper-2);border:1px solid var(--ef-ink);
+  display:flex;flex-direction:column;gap:16px;padding:24px 30px;overflow:hidden;
+}
+[data-screen="result"] .w3r-paper{
+  position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-size:cover;background-position:50% 20%;background-repeat:no-repeat;
+}
+[data-screen="result"] .w3r-right > *:not(.w3r-paper){position:relative;z-index:1}
+[data-screen="result"] .w3r-head{
+  position:relative;left:auto;right:auto;top:auto;text-align:left;
+  display:flex;align-items:flex-end;gap:20px;padding-bottom:12px;border-bottom:1px solid var(--ef-ink);
+}
+[data-screen="result"] .w3r-head-l{flex:1 1 auto;min-width:0}
+[data-screen="result"] .w3r-head .rh-name{font-size:38px;font-weight:800;color:var(--ef-ink);line-height:1.15}
+[data-screen="result"] .w3r-head .rh-en{
+  font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ef-ink-3);
+  border-top:1px solid var(--ef-line-2);border-bottom:1px solid var(--ef-line-2);
+  padding:4px 0;margin-top:8px;display:inline-block;
+}
+[data-screen="result"] .w3r-head-r{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+[data-screen="result"] .w3r-head-r .rh-league{margin-top:0;justify-content:flex-end}
+[data-screen="result"] .w3r-head-r .seals{justify-content:flex-end;margin-top:0}
+[data-screen="result"] .w3r-bar{
+  position:relative;left:auto;right:auto;top:auto;height:auto;min-height:70px;
+  padding:0 24px;display:flex;align-items:center;gap:20px;
+  background:var(--ef-ink);color:#fff;border-left:4px solid var(--ef-signal);box-shadow:none;
+}
+[data-screen="result"] .w3r-bar-t{font-size:21px;color:#fff}
+[data-screen="result"] .w3r-bar-t i{font-style:normal;color:var(--ef-signal-lit);margin-right:10px}
+[data-screen="result"] .w3r-bar-n{font-size:26px;font-weight:800;color:#fff}
+[data-screen="result"] .w3r-stages{position:relative;left:auto;top:auto;display:flex;gap:16px}
+[data-screen="result"] .w3r-stages .resStage{
+  flex:1 1 0;width:auto;height:58px;justify-content:flex-start;gap:12px;padding:0 18px;
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);box-shadow:none;color:var(--ef-ink);
+}
+[data-screen="result"] .w3r-st-en{
+  font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--ef-ink-2);
+}
+[data-screen="result"] .w3r-stages .st-cn{font-size:19px;font-weight:700;color:var(--ef-ink)}
+[data-screen="result"] .w3r-stages .ck{margin-left:auto;font-size:22px}
+[data-screen="result"] .w3r-reward{
+  position:relative;left:auto;top:auto;display:flex;align-items:center;gap:18px;
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);border-left:4px solid var(--ef-signal);
+  box-shadow:none;padding:12px 20px 12px 12px;
+}
+[data-screen="result"] .w3r-reward .resIcon{width:64px;height:64px}
+[data-screen="result"] .w3r-reward-k{display:block;font-size:22px;font-weight:800;color:var(--ef-ink)}
+[data-screen="result"] .w3r-reward-e{
+  display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ef-ink-3);margin-top:4px;
+}
+[data-screen="result"] .w3r-reward .resPlus{
+  background:var(--ef-ink);color:var(--ef-signal-lit);font-size:26px;font-weight:800;padding:8px 22px;
+}
+[data-screen="result"] .w3r-heat{display:flex;align-items:center;gap:22px}
+[data-screen="result"] .w3r-heat .resLv{position:relative;left:auto;top:auto;flex:none;gap:8px}
+[data-screen="result"] .w3r-heat .resLv .num{font-size:42px}
+[data-screen="result"] .w3r-heat-c{flex:1 1 auto;min-width:0}
+[data-screen="result"] .w3r-heat-h{display:flex;align-items:baseline;gap:14px}
+[data-screen="result"] .w3r-heat .resExpTxt{
+  position:relative;left:auto;top:auto;margin-left:auto;font-size:16px;color:var(--ef-ink-2);font-weight:700;
+}
+[data-screen="result"] .w3r-heat .resExpWrap{
+  position:relative;left:auto;top:auto;width:auto;height:16px;margin-top:8px;
+  background:var(--ef-paper-3);box-shadow:inset 0 0 0 1px var(--ef-line);
+}
+[data-screen="result"] .w3r-assess{position:relative;left:auto;top:auto;width:auto;display:flex;gap:20px}
+[data-screen="result"] .w3r-assess .ra-col{flex:1 1 0;min-width:0}
+[data-screen="result"] .w3r-assess .ra-k{
+  font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--ef-ink-3);margin-bottom:8px;
+}
+[data-screen="result"] .w3r-assess .ra-tags{display:flex;flex-wrap:wrap;gap:8px;min-height:38px}
+[data-screen="result"] .w3r-assess .ra-tag{
+  background:var(--ef-paper-3);border-left:4px solid var(--ef-ink);color:var(--ef-ink);
+  font-size:18px;font-weight:700;padding:6px 14px;
+}
+[data-screen="result"] .w3r-assess .ra-tag.mate{border-left-color:var(--ef-oxblood)}
+[data-screen="result"] .w3r-assess .ra-none{font-size:15px;color:var(--ef-ink-3);padding:8px 0}
+[data-screen="result"] .w3r-stats{display:flex;gap:14px}
+[data-screen="result"] .w3r-stat{
+  flex:1 1 0;min-width:0;background:var(--ef-paper-2);border:1px solid var(--ef-line);
+  border-top:3px solid var(--ef-ink);padding:12px 14px;
+}
+[data-screen="result"] .w3r-stat .st-k{
+  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ef-ink-3);
+}
+[data-screen="result"] .w3r-stat .st-v{
+  font-family:Consolas,ui-monospace,monospace;font-size:30px;font-weight:800;color:var(--ef-ink);line-height:1.25;
+}
+[data-screen="result"] .w3r-stat .st-u{font-family:inherit;font-size:14px;font-weight:400;color:var(--ef-ink-3);margin-left:4px}
+[data-screen="result"] .w3r-meta{
+  display:flex;align-items:center;gap:22px;padding:10px 0 0;border-top:1px solid var(--ef-hair);
+}
+[data-screen="result"] .w3r-meta-i{font-size:13px;letter-spacing:.06em;color:var(--ef-ink-3)}
+[data-screen="result"] .w3r-grow{flex:1 1 auto;min-height:0}
+[data-screen="result"] .w3r-foot{display:flex;justify-content:flex-end}
+[data-screen="result"] .w3r-foot .ak-action{width:440px;height:96px;font-size:32px}
+
+/* ---------- 20.2 比赛结束（result · rank） ---------- */
+[data-screen="result"] .w3r-rank{
+  position:absolute;left:260px;right:260px;top:96px;bottom:180px;overflow:hidden;
+  background:var(--ef-paper-2);border:1px solid var(--ef-ink);
+  display:flex;flex-direction:column;padding:26px 40px 30px;
+}
+[data-screen="result"] .w3r-rank > *:not(.w3r-paper):not(.watermark){position:relative;z-index:1}
+/* 水印原来 right:24 / top:-10 正好压在时间戳上（叠字）；挪到「名片」与「底部按钮」之间的空白带 */
+[data-screen="result"] .w3r-rwm{
+  position:absolute;left:auto;right:40px;top:520px;font-size:120px;color:var(--ef-ink);opacity:.07;
+}
+[data-screen="result"] .w3r-rhead{
+  display:flex;align-items:baseline;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--ef-ink);
+}
+[data-screen="result"] .w3r-rt{font-size:30px;font-weight:800;color:var(--ef-ink)}
+[data-screen="result"] .w3r-rhead .rankTime{
+  position:static;left:auto;top:auto;margin-left:auto;font-size:15px;letter-spacing:.06em;
+  color:var(--ef-ink-2);text-shadow:none;
+}
+[data-screen="result"] .w3r-rank .rankCenter{
+  position:static;left:auto;top:auto;transform:none;text-align:center;
+  display:flex;flex-direction:column;align-items:center;padding:26px 0 0;
+}
+[data-screen="result"] .w3r-rank .rankCenter .seals{justify-content:center;margin-top:16px}
+[data-screen="result"] .w3r-rank .rankSub{justify-content:center;margin-top:16px}
+[data-screen="result"] .w3r-rank .rankSub .league{background:var(--ef-ink);color:#fff}
+[data-screen="result"] .w3r-rank .rankSub .stagebar{background:var(--ef-ink);color:#fff}
+[data-screen="result"] .w3r-cards{display:flex;gap:24px;justify-content:center;margin-top:30px}
+[data-screen="result"] .w3r-cards .namecard{position:relative;left:auto;right:auto;top:auto}
+[data-screen="result"] .w3r-rfoot{
+  display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:20px;border-top:1px solid var(--ef-line);
+}
+[data-screen="result"] .w3r-rfoot .reportBtn,
+[data-screen="result"] .w3r-rfoot .homeBtn{position:relative;left:auto;right:auto;top:auto;bottom:auto}
+[data-screen="result"] .w3r-rfoot .reportBtn{background:var(--ef-paper-2);color:var(--ef-ink);box-shadow:inset 0 0 0 1px var(--ef-line-2)}
+[data-screen="result"] .w3r-rfoot .reportBtn:hover{background:var(--ef-paper-3)}
+[data-screen="result"] .w3r-rfoot .ak-action{width:340px;height:84px;font-size:28px}
+
+/* ---------- 20.3 选图快速筛选（room · pick） ---------- */
+/* 筛选条：纸底 + 墨线 + 宽字距小标签；控件全部是原生 input / button（键盘可达、带 aria-label） */
+.rm-filter{
+  position:absolute;left:400px;right:70px;top:60px;height:80px;z-index:4;
+  display:flex;align-items:center;gap:14px;padding:0 18px;
+  background:var(--ef-paper-2);border:1px solid var(--ef-ink);
+}
+.rm-fl{flex:none}
+.rm-search{
+  flex:none;width:300px;height:44px;padding:0 12px;font-family:inherit;font-size:16px;
+  background:var(--ef-paper);color:var(--ef-ink);border:1px solid var(--ef-line-2);border-radius:0;
+  -webkit-appearance:none;appearance:none;
+}
+.rm-search::placeholder{color:var(--ef-ink-3)}
+.rm-search:focus{outline:0;border-color:var(--ef-ink);box-shadow:inset 3px 0 0 var(--ef-signal)}
+.rm-seg{display:flex;flex:none;border:1px solid var(--ef-ink)}
+.rm-seg-btn{
+  height:44px;padding:0 15px;font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.04em;
+  background:var(--ef-paper-3);color:var(--ef-ink-2);border:0;border-right:1px solid var(--ef-line);
+  cursor:pointer;border-radius:0;
+}
+.rm-seg-btn:last-child{border-right:0}
+.rm-seg-btn:hover{background:var(--ef-signal-soft);color:var(--ef-ink)}
+.rm-seg-btn.on{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+.rm-seg-btn:focus-visible{outline:2px solid var(--ef-ink);outline-offset:-3px}
+.rm-vline{flex:none;width:1px;height:44px;background:var(--ef-line-2)}
+.rm-count{
+  flex:none;font-family:Consolas,ui-monospace,monospace;font-size:15px;font-weight:700;
+  color:var(--ef-ink);letter-spacing:.04em;
+}
+/* 命中卡片轨：横向滚动，筛选一变就重画 */
+.rm-rail{
+  position:absolute;left:400px;right:70px;top:152px;height:136px;z-index:3;
+  display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 0;
+}
+.rm-rail::-webkit-scrollbar{height:8px}
+.rm-rail::-webkit-scrollbar-thumb{background:var(--ef-line-2)}
+.rm-card{
+  flex:none;width:186px;height:128px;padding:0;overflow:hidden;cursor:pointer;border-radius:0;
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);font-family:inherit;text-align:left;
+  display:flex;flex-direction:column;
+}
+.rm-card:hover{border-color:var(--ef-ink)}
+.rm-card.on{box-shadow:inset 0 0 0 2px var(--ef-signal);border-color:var(--ef-ink)}
+.rm-card.locked{opacity:.5;cursor:not-allowed}
+.rm-card:focus-visible{outline:2px solid var(--ef-signal);outline-offset:2px}
+.rm-card-img{height:64px;flex:none;background:#1b1b1b center/cover no-repeat}
+.rm-card-tx{flex:1 1 auto;min-width:0;padding:5px 9px;display:flex;flex-direction:column;gap:1px}
+.rm-card-id{font-size:15px;font-weight:800;color:var(--ef-ink);letter-spacing:.04em}
+.rm-card-nm{
+  font-size:12px;color:var(--ef-ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.rm-card-df{font-size:11px;color:var(--ef-ink-3);letter-spacing:.06em}
+.rm-card.on .rm-card-id{color:var(--ef-signal)}
+.rm-empty{
+  flex:none;display:flex;align-items:center;padding:0 18px;height:128px;font-size:15px;color:var(--ef-ink-2);
+  background:var(--ef-paper-2);border:1px dashed var(--ef-line-2);
+}
+.rm-gallery{flex:none}
+/* 「全部地图一览」弹窗：4 列网格，卡片沿用同一套纸 + 墨线 */
+.rm-gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rm-gcard{
+  padding:0;overflow:hidden;cursor:pointer;border-radius:0;font-family:inherit;text-align:left;
+  background:var(--ef-paper-2);border:1px solid var(--ef-line);display:flex;flex-direction:column;
+}
+.rm-gcard:hover{border-color:var(--ef-ink)}
+.rm-gcard.on{box-shadow:inset 0 0 0 2px var(--ef-signal);border-color:var(--ef-ink)}
+.rm-gcard.locked{opacity:.5;cursor:not-allowed}
+.rm-gcard:focus-visible{outline:2px solid var(--ef-signal);outline-offset:2px}
+.rm-gcard .rm-card-img{height:118px}
+.rm-gcard-tx{padding:8px 12px}
+.rm-gcard-h{display:flex;align-items:center;gap:8px}
+.rm-gcard-h .rm-card-nm{font-size:14px;color:var(--ef-ink-2)}
+.rm-gcard-o{font-size:12px;color:var(--ef-ink-3);margin-top:4px}
+.rm-gallery-grid .rm-empty{grid-column:1 / -1;height:auto;padding:24px 18px}
+
+/* ---------- 20.4 备赛末步（prep · final） ---------- */
+/* 按钮单独占右下角一条（300×120，right:36 / bottom:36）；正文内容区收到 right:420，
+   两者之间固定 84px 空档 —— 任何状态下都不会有文字被按钮压住一半。 */
+[data-screen="prep"] .nextBtn.is-final{
+  width:300px;height:120px;font-size:34px;line-height:1.15;gap:6px;
+  align-items:center;justify-content:center;text-align:center;
+}
+[data-screen="prep"] .nextBtn.is-final > b{display:block}
+[data-screen="prep"] .nextBtn.is-final > span{
+  display:block;max-width:264px;font-size:15px;line-height:1.35;white-space:normal;opacity:.95;
+}
+
+/* ==========================================================================
+   21. 第 114 轮 · 全界面美化（**只在文件末尾追加**；1–20 节一行未改）
+   --------------------------------------------------------------------------
+   本轮只做「视觉收口」：不重画版式、不改交互与文案、不动任何 .js。
+   21.0 令牌补充（8 的倍数间距 / 统一控件高度 / 战斗内次要文字提亮）
+   21.1 通用组件收口（.ef-btn .ak-btn .ak-pill .ef-sec .ef-kicker .ef-tip）
+   21.2 顶栏三段式：全部件统一 24px 高、24px 内边距
+   21.3 逐屏间距与对齐（stages / manual / heat / squad / prep / room·pick / room / result）
+   21.4 旧品牌色与 JS 内联色收敛（不能改 js，用属性子串选择器）
+   21.5 深底件：弹窗 / Toast / 联机面板（墨底 + 钴蓝-lit + 青/薄荷）
+   21.6 战斗 HUD：只调描边 / 字重 / 对比度 / 分组留白（尺寸与位置一律不动）
+   21.7 可访问性：焦点可见（:focus-visible）+ prefers-reduced-motion
+   规则不变：全直角、1px 墨线、宽字距拉丁小标签、大号等宽数字；
+            唯一强调色钴蓝；深底上的钴蓝文字一律用 --ef-signal-lit。
+   ========================================================================== */
+
+/* ---------- 21.0 令牌补充 ---------- */
+:root{
+  /* 8 的倍数间距阶（新增规则一律用它；1–20 节的历史令牌 --ef-s1..s6 保持原值不动） */
+  --ef-g1:8px; --ef-g2:16px; --ef-g3:24px; --ef-g4:32px; --ef-g5:40px;
+  /* 控件高度阶：与 .ef-btn 完全一致（44 / 32 / 60），.ak-btn 向它看齐 */
+  --ef-btn-h:44px; --ef-btn-h-sm:32px; --ef-btn-h-lg:60px;
+  --ef-pill-h:26px;
+  /* 战斗内次要文字：.58 → .70（同底同字号下更清晰，不改任何盒子尺寸） */
+  --ef-hud-dim:rgba(231,242,247,.70);
+  --ef-hud-line-2:rgba(127,233,255,.18);
+}
+
+/* ---------- 21.1 通用组件收口 ---------- */
+/* 按钮：三档高度 + 统一字重/字距/直角（kit.css 的 .ak-btn 原本 22px 字 + 12px 上下内边距，
+   同一个弹窗里 .ak-btn 比 .ef-btn 高 9px、字重也不一致，这里对齐到同一套阶） */
+.ak-btn{height:var(--ef-btn-h);padding:0 24px;font-size:17px;font-weight:700;letter-spacing:.10em;border-radius:0}
+.ak-btn.sm{height:var(--ef-btn-h-sm);padding:0 16px;font-size:14px}
+.ak-btn.lg{height:var(--ef-btn-h-lg);padding:0 36px;font-size:22px}
+.ak-btn:disabled,.ak-btn.disabled{box-shadow:none}
+/* 胶囊：全项目统一 26px 高 / 13px 字 / 宽字距 / 直角（原来 22–30px 三种高度并存） */
+.ak-pill{height:var(--ef-pill-h);padding:0 12px;font-size:13px;line-height:1;letter-spacing:.12em;border-radius:0}
+.ak-pill.sm{height:20px;padding:0 8px;font-size:11px;letter-spacing:.14em}
+.ak-pill.red{background:var(--ef-bad);color:#fff}
+.ak-pill.grey{background:var(--ef-paper-3);color:var(--ef-ink-2)}
+.ak-pill.gold{background:var(--ef-signal);color:var(--ef-signal-ink)}
+.ak-pill.dark{background:var(--ef-ink);color:#fff}
+.ak-pill.tealbtn{border-radius:0}                    /* 修 screens.css 残留的 2px 圆角 */
+/* 分区标题：字距与线宽收口（全项目统一节奏：8 / 16） */
+.ef-sec{padding-bottom:var(--ef-g1);margin-bottom:var(--ef-g2);gap:var(--ef-g2)}
+.ef-sec > b{font-size:24px}
+.ef-sec.sm > b{font-size:19px}
+.ef-kicker{font-size:11px;letter-spacing:.36em}
+.ef-panel > .ef-panel-h{padding:10px var(--ef-g2);min-height:40px}
+.ef-panel > .ef-panel-b{padding:var(--ef-g2) var(--ef-g3)}
+.ef-tip{padding:12px var(--ef-g2);gap:12px;align-items:flex-start}
+.ef-tip > .ti-ic{width:22px;height:22px;font-size:14px}
+.ef-empty{padding:var(--ef-g4) var(--ef-g3);gap:12px}
+.ef-x{width:26px;height:26px}          /* 关闭键与「?」引导键在面板里保持同一视觉重量 */
+.ef-help{width:30px;height:30px}
+
+/* ---------- 21.2 顶栏三段式：全部件统一 24px 高 ---------- */
+/* 原来同一行里 .ak-pill 30px / .ef-help 26px / .live 24px / .ef-eng 24px 四种高度，
+   基线各不相同 —— 统一到 24px（= LIVE 与工程模式角标的高度），左右两侧一律 24px 内边距 */
+.topstrip{padding:0 var(--ef-g3);gap:var(--ef-g3)}
+.topstrip .ts-left{gap:var(--ef-g3)}
+.topstrip .ak-pill{height:24px;padding:0 10px;font-size:12px;letter-spacing:.14em;line-height:1}
+.topstrip .ef-help{width:24px;height:24px;font-size:13px}
+.topstrip .live,.topstrip .ef-eng{height:24px;padding:0 10px}
+.topstrip > b,.topstrip .ts-left > b{font-size:19px}
+#stage:has(#globalback.on):has(.topstrip) #globalback{padding:0 var(--ef-g3)}
+.marquee .mq-track{font-size:13px;letter-spacing:.2em}
+
+/* ---------- 21.3 逐屏间距与对齐 ---------- */
+/* 21.3.1 关卡一览：网格行距 18 → 24（8 的倍数）。原来首屏正好露出第 4 行卡片的
+   一张半截图（探针实测：卡片图 885..1014 被视口底边 891 切掉 123px）——
+   行距改成 24 后首屏恰好 3 整行，第 4 行完整落在视口之外（1021.8 / 1045.8 对 1036）。 */
+[data-screen="stages"] div[style*="gap: 18px"]{gap:var(--ef-g3)!important}
+[data-screen="stages"] .stage-card{border-radius:0}
+/* 21.3.2 赛季手册：滚动视口底边收到 y=1026（比跑马灯高 10px）。
+   原视口底边 1036 落在任务行中间 —— 探针实测首屏最后一行只露出 41/51px（半截）。
+   新底边落在 10px 行距空档里：第 18 行整行可见，第 19 行完全在视口外。 */
+[data-screen="manual"] div[style*="inset: 72px 0px 44px"]{bottom:54px!important}
+[data-screen="manual"] div[style*="grid-template-columns: repeat(2"]{gap:12px!important}
+/* 21.3.3 赛事热度：卡片内边距 12 → 16、奖励行 min-height 40 → 56，
+   行高抬到 161px（探针实测原 137px）→ 首屏 3 整段，第 4 段整段落到视口外 */
+[data-screen="heat"] div[data-heat]{padding:var(--ef-g2)!important}
+[data-screen="heat"] div[data-heat] div[style*="min-height: 40px"]{min-height:56px!important}
+/* 21.3.4 编队与比赛风格：候选区行距与内边距收到 8 的倍数；工具栏按钮同高 */
+[data-screen="squad"] div[style*="grid-template-columns: repeat(12"]{gap:var(--ef-g1)!important;padding:var(--ef-g1)!important}
+/* 候选池网格：原内边距 12 + 卡高 150 → 内容 332 高于视口 321，最后一行下沿（含牌底 3px 色条）被裁 5px。
+   内边距收到 8 后再把候选卡高收到 142 → 内容 308 ≤ 视口 319，整屏不再有被裁的半截卡。 */
+/* 候选卡自己带内联 height:150px（squad.js:241），要 !important 才压得住 —— 142 让两行正好装进视口 */
+[data-screen="squad"] div[style*="repeat(12, 1fr)"] > .pcard{height:142px!important}
+/* 候选池条：原来 height:220 + bottom:0，区域一直伸到屏幕底边，而 44px 高的底部跑马灯从 y=1036
+   起就压在它上面 —— 候选卡（120×196）下沿的文字被跑马灯裁掉一截（截图 114-prep 可见）。
+   改为「跑马灯之上收口」：bottom:44px + height:196px（→ 占 y840..1036），卡高收到 168，完整可读。 */
+[data-screen="prep"] .candStrip{height:196px;bottom:44px;align-items:center}
+/* 候选卡是内联 104×172（prep.js:690）：196 - 12×2 = 172，正好整张卡装进可见区，无需改卡面 */
+/* 注：.candHint 是 prepMain 里的静态流内元素（实测 position:static），不能靠定位上移；
+   它到候选池之间的空档是 JS 版式决定的，本轮不改版式，故保持原状。 */
+/* 21.3.5 休息室·选图：底部模式页签原来 bottom:36px 正好压进 44px 高的跑马灯里
+   （探针实测页签 y 998..1044，跑马灯 1036..1080，被切掉 8px）→ 抬到跑马灯之上 */
+[data-screen="room"] .modeTabs{bottom:56px}
+[data-screen="room"] .modeTab{height:40px;padding:0 var(--ef-g3)}
+[data-screen="room"] .roombar{padding:6px 6px 6px var(--ef-g2)}
+/* 21.3.6 休息室·项目选择 / 席位：标题线与卡片内边距对齐 8 的倍数 */
+[data-screen="room"] .seatcard .se-body{gap:var(--ef-g1);padding:var(--ef-g2)}
+[data-screen="room"] .rm-seats-head{padding-bottom:var(--ef-g1)}
+/* 21.3.7 结算：右栏块间距与数据块内边距 16 / 12，底排按钮同高 */
+[data-screen="result"] .w3r-right{gap:var(--ef-g2);padding:var(--ef-g3)}
+[data-screen="result"] .w3r-stats{gap:var(--ef-g2)}
+[data-screen="result"] .w3r-stat{padding:12px var(--ef-g2)}
+/* 结算两种视图（settle / rank）的主按钮原来一个 96px、一个 84px，统一到 88px（11×8） */
+[data-screen="result"] .w3r-foot .ak-action,[data-screen="result"] .w3r-rfoot .ak-action{height:88px}
+
+/* ---------- 21.4 旧品牌色 / JS 内联色收敛 ---------- */
+/* 下列颜色由 js 内联写死（本轮不许改 js），一律用「属性子串选择器 + !important」收口。
+   ★ 关键：这些内联样式是经 CSSOM 写入的（el.style.x = …），浏览器会把十六进制序列化成
+     rgb() 形式，所以子串必须写成 "rgb(230, 0, 76)" 这种带空格的形式 —— 写 #e6004c 匹配不到。
+   语义色保留：赤 = 危险 / 对手方，绿 = 在线 / 达成，琥珀 = 警告。 */
+/* ① 休息室顶栏「✕ 关闭房间」：#e6004c（旧品牌品红）→ --ef-bad（危险赤令牌） */
+.topstrip button.ak-pill[style*="rgb(230, 0, 76)"]{background:var(--ef-bad)!important;color:#fff!important}
+.topstrip button.ak-pill[style*="rgb(230, 0, 76)"]:hover{background:#b8281d!important}
+/* ② 匹配页参赛身份卡 / 互选模式卡：#e6004c 选中描边 → 钴蓝（选中 = 钴蓝，全项目统一） */
+[data-screen="match"] div[style*="2px solid rgb(230, 0, 76)"]{border-color:var(--ef-signal)!important;
+  box-shadow:inset 4px 0 0 0 var(--ef-signal)}
+[data-screen="match"] .ak-pill.red{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+/* 匹配三段流程的「已完成」六边形原来是 --ef-oxblood（深赤，全项目保留给「协作者/对手方」标记）：
+   三步走完时三块深赤并排，观感像报错。改为钴蓝（完成 = 强调色），当前步仍是墨黑、未达仍是细线灰。 */
+[data-screen="match"] div[style*="--ef-oxblood"]{background:var(--ef-signal)!important}
+/* ③ 编队页「比赛风格」选中胶囊：官方给每个风格配了一个色相（紫/蓝/绿/赤/黄绿/琥珀 共 6 种，
+   见 data/styles.js 的 color 字段），选中时整块铺该色 —— 一屏 6 个色相与「唯一强调色钴蓝」冲突。
+   这里把 6 种官方色全部收敛成钴蓝（风格徽标图仍保留官方自带色，作为 26px 小色点）。 */
+[data-screen="squad"] button[style*="rgb(138, 92, 214)"],
+[data-screen="squad"] button[style*="rgb(63, 127, 214)"],
+[data-screen="squad"] button[style*="rgb(63, 168, 107)"],
+[data-screen="squad"] button[style*="rgb(214, 69, 69)"],
+[data-screen="squad"] button[style*="rgb(158, 201, 58)"],
+[data-screen="squad"] button[style*="rgb(224, 160, 32)"]{
+  background:var(--ef-signal)!important;border-color:var(--ef-ink)!important;color:var(--ef-signal-ink)!important;
+  box-shadow:inset 0 0 0 1px var(--ef-ink)}
+/* ④ 赛季手册·称号选中：#e6004c 描边 + 文字 → 钴蓝 */
+[data-screen="manual"] button[style*="border-color: rgb(230, 0, 76)"]{border-color:var(--ef-signal)!important;color:var(--ef-signal)!important}
+/* ⑤ 赛事热度·每日活跃奖励条：#f0c451 金 → 钴蓝淡底（去掉第 4 个色相） */
+[data-screen="heat"] div[style*="solid rgb(240, 196, 81)"]{background:var(--ef-signal-soft)!important;border-left-color:var(--ef-signal)!important}
+/* ⑥ 休息室关卡详情弹窗的信息块 / 「暂未开放」标题：粉底 + 品红 → 钴蓝淡底 + 墨 */
+#modal .box div[style*="rgb(255, 243, 246)"]{background:var(--ef-signal-soft)!important;border-left-color:var(--ef-signal)!important}
+#modal .box div[style*="color: rgb(230, 0, 76)"]{color:var(--ef-ink)!important}
+/* ⑦ 关卡详情·目标徽标 #e6004c / #a81f34 → 墨 / 深赤（深赤本就是「进阶目标」语义色） */
+.sd-obj .oi[style*="rgb(230, 0, 76)"],.oi[style*="rgb(230, 0, 76)"]{background:var(--ef-ink)!important}
+.sd-obj .oi[style*="rgb(168, 31, 52)"],.oi[style*="rgb(168, 31, 52)"]{background:var(--ef-oxblood)!important}
+/* ⑧ 备赛页顺位提示胶囊 #18b7f0 → 钴蓝 */
+[data-screen="prep"] [style*="rgb(24, 183, 240)"]{background:var(--ef-signal)!important;color:var(--ef-signal-ink)!important}
+/* ⑨ 主菜单 KV 扫描线里的旧青色 rgba(47,182,198) → 墨线（screens.css 同一条已收敛） */
+.hm-scan{background:repeating-linear-gradient(0deg,rgba(20,20,20,.055) 0 1px,transparent 1px 5px)}
+
+/* ---------- 21.5 深底件：弹窗 / Toast / 联机面板 ---------- */
+#modal .box{min-width:520px;border:1px solid var(--ef-ink)}
+#modal .box .ak-btn{background:var(--ef-signal);color:var(--ef-signal-ink);box-shadow:inset 0 0 0 1px var(--ef-ink)}
+#modal .box .ak-btn.ghost{background:transparent;color:var(--ef-paper);box-shadow:inset 0 0 0 1px rgba(242,240,234,.4)}
+#toasts .tst{min-height:48px;padding:0 var(--ef-g3);font-size:17px;font-weight:700;letter-spacing:.04em;
+  border-left-width:4px;box-shadow:0 0 0 1px rgba(242,240,234,.10)}
+#toasts .tst-n{font-weight:800;letter-spacing:.06em}
+#toast{min-height:48px;padding:0 var(--ef-g3);font-size:17px;font-weight:700;border-left-width:4px}
+/* 联机面板（js/ui/lan.js）原来是一套「青色开发面板」：薄荷绿标题 + 半透明黑块 + 2–4px 圆角，
+   黑块压在墨底弹窗上等于没有边界。统一成「墨底 + 1px 线 + 钴蓝-lit 强调」。 */
+.lan-panel{color:rgba(242,240,234,.78);font-size:16px;line-height:1.7}
+.lan-panel .lan-box{margin-bottom:var(--ef-g2);padding:12px var(--ef-g2);background:rgba(242,240,234,.04);
+  border-left:3px solid var(--ef-signal);border-radius:0}
+.lan-panel .lan-k{color:var(--ef-signal-lit);letter-spacing:.14em;font-weight:800}
+.lan-panel .lan-row{padding:4px 0;border-bottom:1px dashed rgba(242,240,234,.12)}
+.lan-panel .lan-rk{flex:0 0 120px;color:rgba(242,240,234,.5);letter-spacing:.06em}
+.lan-panel .lan-rv{color:rgba(242,240,234,.92)}
+.lan-panel .lan-rv.ok{color:var(--ef-hud-mint)}
+.lan-panel .lan-rv.warn{color:#f0b44a}
+.lan-panel .lan-rv.bad{color:#ff9a9a}
+.lan-panel .lan-rv.dim{color:rgba(242,240,234,.5)}
+.lan-panel .lan-err{margin-top:var(--ef-g1);color:#ff9a9a}
+.lan-panel .lan-hint{margin-top:var(--ef-g1);color:var(--ef-signal-lit)}
+.lan-panel .lan-warn{margin-top:var(--ef-g1);padding:10px 12px;background:rgba(217,130,43,.14);
+  border-left:3px solid var(--ef-warn);color:#f3cf9b}
+.lan-panel .lan-coderow{margin:var(--ef-g1) 0;gap:12px}
+.lan-panel .lan-code{color:var(--ef-signal-lit);font-size:26px;font-weight:800;letter-spacing:.18em}
+.lan-panel .lan-input{background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(242,240,234,.26);border-radius:0}
+.lan-panel .lan-input:focus{border-color:var(--ef-signal-lit);box-shadow:inset 3px 0 0 var(--ef-signal-lit)}
+.lan-panel .lan-btn,.lan-panel .lan-mini{border-radius:0;background:rgba(242,240,234,.10);
+  border:1px solid rgba(242,240,234,.24);color:var(--ef-paper)}
+.lan-panel .lan-btn{height:34px;padding:0 var(--ef-g2);font-size:15px}
+.lan-panel .lan-btn.primary{background:var(--ef-signal);border-color:var(--ef-signal);color:var(--ef-signal-ink);font-weight:700}
+.lan-panel .lan-btn:hover,.lan-panel .lan-mini:hover{background:rgba(242,240,234,.20)}
+.lan-panel .lan-btn.primary:hover{background:var(--ef-signal-deep)}
+.lan-panel .lan-recent .lan-rk{color:var(--ef-paper);letter-spacing:.1em}
+.lan-dialogmsg{color:rgba(242,240,234,.82)}
+/* 联机横幅 / 状态芯片：直角 + 实心墨底（去掉两层玻璃渐变），状态色仍由 --connecting/--online/… 承担 */
+.lan-banner{background:var(--ef-ink);border:1px solid rgba(242,240,234,.20);border-left-width:4px;border-radius:0;
+  box-shadow:0 0 0 1px rgba(0,0,0,.5);font-size:15px}
+.lan-banner .lan-sub{color:rgba(242,240,234,.62)}
+.lan-banner .lan-act{height:28px;padding:0 12px;border-radius:0;background:rgba(242,240,234,.12);color:var(--ef-paper)}
+.lan-banner .lan-act:hover{background:rgba(242,240,234,.22)}
+.lan-chip{background:var(--ef-ink);border:1px solid rgba(242,240,234,.22);border-radius:0;box-shadow:0 0 0 1px rgba(0,0,0,.5)}
+.lan-chip:hover{border-color:var(--ef-signal-lit)}
+.lan-chip em{color:rgba(242,240,234,.6)}
+.lan-emote{border-radius:0;background:var(--ef-ink);border:1px solid rgba(127,157,255,.5)}
+.lan-emote .le-w{color:var(--ef-signal-lit)}
+.lan-emote .le-t{color:rgba(242,240,234,.9)}
+
+/* ---------- 21.6 战斗 HUD（B 面）：只调描边 / 字重 / 对比度 / 分组留白 ---------- */
+/* 尺寸与位置一律不动（_dev/__hudchk.js 有逐元素几何断言）；这里全部是颜色、字重、字距与描边。 */
+/* 顶部三段玻璃：把两段渐变统一成变量色，底部亮线加粗到 2px（更清楚的分组边界，不占布局） */
+.hud .hud-side{border-bottom-width:2px}
+.hud .hud-mini{color:rgba(231,242,247,.62);font-weight:700;letter-spacing:.28em}
+.hud .hud-mission{color:var(--ef-hud-dim)}
+.hud .hud-kill span,.hud .hud-killtotal span{color:rgba(231,242,247,.78)}
+.hud .hud-killtotal i{color:rgba(231,242,247,.62)}
+.hud .hud-timer{font-weight:700}
+/* 阶段胶囊：文字对比度 ≥ 4.5:1（青 / 粉都压在玻璃底上） */
+.hud .hud-stage{font-weight:800}
+.hud .hud-stage.p2{color:#ffc2ce}
+/* 手牌 / 详情面板：次要文字提亮，描边收紧到 1px */
+.hud .hud-bcard .nm{color:#fff;font-weight:700}
+.hud .hud-oppanel .op-stat i{color:rgba(231,242,247,.72)}
+.hud .hud-oppanel .op-talent{color:rgba(231,242,247,.78)}
+.hud .hud-oppanel .op-gridlb{color:rgba(231,242,247,.86)}
+.hud .hud-oppanel .op-tag{background:rgba(231,242,247,.42);font-weight:600}
+.hud .hud-mark .t{color:rgba(231,242,247,.78);font-weight:700;letter-spacing:.1em}
+.hud .hud-item .ibox{box-shadow:inset 0 0 0 1px rgba(127,233,255,.16)}
+/* 请求费用 / 剩余可放置：读数与标注分层（读数白、标注 dim） */
+.hud .hud-reqcost b{font-weight:800}
+.hud .hud-reqcost i{color:var(--ef-hud-dim)}
+.hud .hud-cost .left b{font-weight:800}
+/* 分组留白：暂停面板行距与按钮描边（不动 padding / 尺寸） */
+.hud .hud-pause .prow{font-weight:600}
+.hud .hud-pause .pseg button{font-weight:700;letter-spacing:.06em}
+
+/* ---------- 21.7 可访问性 ---------- */
+/* 焦点可见：纸底用钴蓝描边，深底（弹窗 / 战斗 / 暗色屏）换成钴蓝-lit，保证 3:1 以上 */
+:focus-visible{outline:2px solid var(--ef-signal);outline-offset:2px}
+#stage:not(.theme-light) :focus-visible,#modal .box :focus-visible,.hud :focus-visible{
+  outline-color:var(--ef-signal-lit)}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline-style:solid;outline-width:2px}
+@media (prefers-reduced-motion:reduce){
+  .screen.on.anim,.fadein,.ef-in{animation:none!important}
+  .mq-track,.hm-scan,.tst{animation:none!important}
+  .loadingDots i{animation:none!important;opacity:1}
+  .topstrip .live::before,.ef-eng::before{animation:none!important}
+  .skbtn.ready{animation:none!important}
+  .ak-opcard,.pcard,.hm-item,.hm-btn,.ak-action,.navItem,.ak-btn,.ef-btn,.htoast,.ldot{transition:none!important}
+  .ef-tour .tv-hole{transition:none!important}
+}
+
+
+
+
+

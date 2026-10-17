@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:#141a20;font-family:sans-serif}canvas{display:block}#fat{display:none;color:#ffb4a2;font:14px/1.8 sans-serif;padding:18px;white-space:pre-wrap}</style></head>
+<body>
+<canvas id="cv" width="1600" height="900"></canvas>
+<div id="fat"></div>
+<!-- Q 版小人运行链：js/vendor/spine-canvas.js（Spine 3.8 运行时）+ data/chibi-anims.js（模型清单 CR_CHIBI）
+     + js/battle/anim.js（唯一的加载/播放实现，暴露 window.BAnim）。
+     旧版那个单独的 Q 版加载脚本在本工程里从未存在，引用已整体删除。 -->
+<script src="../js/vendor/spine-canvas.js"></script>
+<script src="../data/chibi-anims.js"></script>
+<script src="../js/battle/anim.js"></script>
+<script>
+/* 运行期 API 适配层：anim.js 的 BAnim 取代第一版那个 Chibi 加载器（该文件在本工程中不存在） */
+const INSTCACHE={}; const SIDE='front';
+function RECGET(gid){
+  if(!window.BAnim) return null;
+  const st=BAnim.loadState(gid,SIDE);
+  return { ready: st==='ready', anims: BAnim.anims(gid,SIDE)||[], error:(BAnim.failInfo(gid,SIDE).err||st) };
+}
+function INSTGET(gid,seed){ if(INSTCACHE[gid+'_'+seed]) return INSTCACHE[gid+'_'+seed];
+  const i=BAnim.instance(gid,SIDE); if(!i) return null; INSTCACHE[gid+'_'+seed]=i; return i; }
+</script>
+<script>
+(function(){
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+ctx.fillStyle='#141a20'; ctx.fillRect(0,0,1600,900);
+/* 兜底提示：依赖缺失时把中文原因写进页面，绝不静默失败 */
+function fatal(msg){
+  document.getElementById('fat').style.display='block';
+  document.getElementById('fat').textContent='无法渲染 Q 版小人：'+msg;
+  ctx.fillStyle='#141a20'; ctx.fillRect(0,0,1600,900);
+  ctx.fillStyle='#ffb4a2'; ctx.font='16px sans-serif'; ctx.textAlign='left';
+  ctx.fillText('无法渲染 Q 版小人：'+msg, 24, 52);
+}
+if(!window.spine){ window.__done='err:spine 运行时缺失'; fatal('Spine 运行时未加载（../js/vendor/spine-canvas.js 缺失或加载失败）—— 本页无法渲染骨骼动画。'); return; }
+if(!window.BAnim){ window.__done='err:anim.js 未加载'; fatal('Q 版渲染脚本未加载（../js/battle/anim.js 缺失或加载失败）。'); return; }
+if(!window.CR_CHIBI){ window.__done='err:chibi-anims.js 未加载'; fatal('模型清单未加载（../data/chibi-anims.js 缺失或加载失败）。'); return; }
+const UNITS=[
+  { gid:'char_103_angel', anims:['Relax','Interact','Sit','Move'] },
+  { gid:'char_172_svrash', anims:['Relax','Interact','Move'] },
+  { gid:'enemy_1078_sotisc', anims:['Idle','Move','Attack','Die'] },
+  { gid:'enemy_1007_slime_3', anims:['Idle','Move_Loop','Attack','Die'] }
+];
+const CELL_W=200, CELL_H=200, COLS=4;
+const out=[];
+function drawCell(x,y,w,h,label,sub){
+  ctx.strokeStyle='rgba(120,160,190,.35)'; ctx.strokeRect(x+.5,y+.5,w-1,h-1);
+  ctx.fillStyle='#8fd4ff'; ctx.font='13px sans-serif'; ctx.textAlign='left';
+  ctx.fillText(label, x+8, y+18);
+  ctx.fillStyle='#7d8f9a'; ctx.font='11px sans-serif';
+  ctx.fillText(sub||'', x+8, y+34);
+}
+let loaded=0; const FAIL=[];
+UNITS.forEach((u,ui)=>{
+  BAnim.load(u.gid, SIDE, (rec)=>{
+    loaded++;
+    if(!rec||!rec.ready){ FAIL.push(u.gid+':'+((rec&&rec.err)||'清单中无此模型或加载失败')); }
+    const y0=40+ui*210;
+    ctx.fillStyle='#eef5f8'; ctx.font='bold 14px sans-serif'; ctx.textAlign='left';
+    ctx.fillText(u.gid + ((rec&&rec.ready)? '' : '  [加载失败: '+((rec&&rec.err)||'无模型')+']'), 12, y0-8);
+    if(!rec||!rec.ready) return;
+    u.anims.forEach((an,ai)=>{
+      const x0=12+ai*CELL_W, y=y0;
+      drawCell(x0,y,CELL_W-8,CELL_H, an, (rec.anims.indexOf(an)>=0?'':'缺失→回退'));
+      const inst=BAnim.instance(u.gid,SIDE); if(!inst) return;
+      const sd=inst.skeleton.data;
+      const st=inst.state;
+      st.setAnimation(0, (rec.anims.indexOf(an)>=0? an : rec.anims[0]), true);
+      // 推进到动画中段，动作更明显
+      const dur=(sd.findAnimation(an)||{duration:1}).duration||1;
+      for(let t=0;t<dur*0.55;t+=1/60){ st.update(1/60); st.apply(inst.skeleton); }
+      const sk=inst.skeleton; sk.x=0; sk.y=0; sk.scaleX=1; sk.scaleY=1; sk.updateWorldTransform();
+      let bx0=0,by0=0,bx1=1,by1=1;
+      try{ const off=new spine.Vector2(), size=new spine.Vector2(); sk.getBounds(off,size); bx0=off.x; by0=off.y; bx1=off.x+size.x; by1=off.y+size.y; }catch(e){}
+      if(!isFinite(bx0)||bx1-bx0<1){ bx0=sd.x||0; by0=sd.y||0; bx1=bx0+(sd.width||100); by1=by0+(sd.height||100); }
+      const sc=(CELL_H*0.72)/(by1-by0);
+      sk.scaleX=sc; sk.scaleY=sc;
+      sk.x = x0 + CELL_W/2 - ((bx0+bx1)/2)*sc;
+      sk.y = y + CELL_H*0.9 - by0*sc;
+      sk.updateWorldTransform();
+      const rend=new spine.canvas.SkeletonRenderer(ctx);
+      rend.draw(inst.skeleton);
+    });
+  });
+});
+window.__done = '';
+function renderAll(){ ctx.fillStyle='#141a20'; ctx.fillRect(0,0,1600,900); render2(); }
+function render2(){
+  UNITS.forEach((u,ui)=>{ const rec=RECGET(u.gid); if(!rec||!rec.ready) return;
+    const y0=40+ui*210;
+    ctx.fillStyle='#eef5f8'; ctx.font='bold 14px sans-serif'; ctx.textAlign='left';
+    ctx.fillText(u.gid, 12, y0-8);
+    u.anims.forEach((an,ai)=>{ const x0=12+ai*CELL_W, y=y0;
+      drawCell(x0,y,CELL_W-8,CELL_H, an, (rec.anims.indexOf(an)>=0?'':'缺失→回退'));
+      const inst=INSTGET(u.gid, ui*10+ai); if(!inst) return; const sd=inst.skeleton.data;
+      const s=(CELL_H*0.72)/Math.max(20, sd.height||100);
+      const st=inst.state;
+      st.setAnimation(0, (rec.anims.indexOf(an)>=0? an : rec.anims[0]), true);
+      for(let k=0;k<1;k++){ st.update(1/30); st.apply(inst.skeleton); }
+      inst.skeleton.updateWorldTransform();
+      inst.skeleton.x=x0+CELL_W/2; inst.skeleton.y=y+CELL_H*0.88;
+      inst.skeleton.scaleX=s; inst.skeleton.scaleY=s;
+      new spine.canvas.SkeletonRenderer(ctx).draw(inst.skeleton);
+    });
+  });
+  requestAnimationFrame(render2);
+}
+/* 初始化：模型陆续就绪后启动渲染循环（renderAll 会清屏并进入 render2 自循环） */
+setTimeout(()=>{ renderAll(); }, 1500);
+setTimeout(()=>{ ctx.fillStyle='rgba(0,0,0,.6)'; ctx.fillRect(0,858,1600,42);
+  ctx.fillStyle='#b9eb3b'; ctx.font='13px sans-serif'; ctx.textAlign='left';
+  ctx.fillText('已加载模型: '+loaded+'/'+UNITS.length+'   骨骼数示例: '+((spine&&spine.Skeleton)?'runtime OK':'runtime 缺失'), 14, 884);
+  /* 按实际加载结果写入 __done：全部就绪才是 'ok'，否则带上失败原因 */
+  window.__done = (!FAIL.length && loaded>=UNITS.length) ? 'ok' : ('err:'+(FAIL.length? FAIL.join(' | ') : ('仅加载 '+loaded+'/'+UNITS.length)));
+}, 4000);
+})();
+</script></body></html>

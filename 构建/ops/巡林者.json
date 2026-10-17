@@ -1,0 +1,1 @@
+{"name":"巡林者","id":"char_503_rang","rarity":1,"class":"狙击","branch":"速射手","pos":"远程位","trait":"优先攻击空中单位","nation":"罗德岛","coder":"竜崎いち","cost":["7"],"block":"1","aspd":"1.0s","stats":{"e0":"780","e0a":"269","e0d":"66","e0r":"0"},"skills":[],"talents":[{"name":"空射大师","cond":"30级","eff":"攻击飞行目标时，攻击力+50%"}]}

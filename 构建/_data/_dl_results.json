@@ -1,0 +1,812 @@
+[
+ {
+  "local": "levels__activities__act2multi__level_act2multi_tr01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_tr01.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_tr01.json",
+  "expect": 93413,
+  "actual": 93413,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__level_act2multi_raft_tr_basic.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_raft_tr_basic.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_raft_tr_basic.json",
+  "expect": 421146,
+  "actual": 421146,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__level_act2multi_raft_normal_basic.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_raft_normal_basic.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_raft_normal_basic.json",
+  "expect": 414479,
+  "actual": 414479,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__level_act2multi_raft_ex_basic.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_raft_ex_basic.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_raft_ex_basic.json",
+  "expect": 421306,
+  "actual": 421306,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__level_act2multi_raft_hard_basic.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_raft_hard_basic.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_raft_hard_basic.json",
+  "expect": 418522,
+  "actual": 418522,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__level_act2multi_tr03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act2multi__level_act2multi_tr03.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/level_act2multi_tr03.json",
+  "expect": 178668,
+  "actual": 178668,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-1.json",
+  "expect": 502714,
+  "actual": 502714,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-3.json",
+  "expect": 513027,
+  "actual": 513027,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-4.json",
+  "expect": 491104,
+  "actual": 491104,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-1.json",
+  "expect": 494268,
+  "actual": 494268,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-3.json",
+  "expect": 497866,
+  "actual": 497866,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_end-l-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_end-l-2.json",
+  "expect": 497054,
+  "actual": 497054,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-2.json",
+  "expect": 498884,
+  "actual": 498884,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-5.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-5.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-5.json",
+  "expect": 494299,
+  "actual": 494299,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-6.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-6.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-6.json",
+  "expect": 498907,
+  "actual": 498907,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-7.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-7.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-7.json",
+  "expect": 501763,
+  "actual": 501763,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-1.json",
+  "expect": 465747,
+  "actual": 465747,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-2.json",
+  "expect": 469467,
+  "actual": 469467,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-3.json",
+  "expect": 499668,
+  "actual": 499668,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-b-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-b-4.json",
+  "expect": 474459,
+  "actual": 474459,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-8.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-8.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-8.json",
+  "expect": 491106,
+  "actual": 491106,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-t-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_mid-lr-t-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_mid-lr-t-1.json",
+  "expect": 472481,
+  "actual": 472481,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-3.json",
+  "expect": 492670,
+  "actual": 492670,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-2.json",
+  "expect": 494566,
+  "actual": 494566,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_end-l-3.json",
+  "expect": 506678,
+  "actual": 506678,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-4.json",
+  "expect": 496462,
+  "actual": 496462,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_end-l-1.json",
+  "expect": 488256,
+  "actual": 488256,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_end-l-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_end-l-2.json",
+  "expect": 482596,
+  "actual": 482596,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-dr-b-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-dr-b-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-dr-b-1.json",
+  "expect": 483900,
+  "actual": 483900,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-dr-b-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-dr-b-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-dr-b-2.json",
+  "expect": 473589,
+  "actual": 473589,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-1.json",
+  "expect": 481279,
+  "actual": 481279,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-2.json",
+  "expect": 496183,
+  "actual": 496183,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-4.json",
+  "expect": 482444,
+  "actual": 482444,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-3.json",
+  "expect": 488210,
+  "actual": 488210,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-6.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-6.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-6.json",
+  "expect": 496229,
+  "actual": 496229,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-5.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-5.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-5.json",
+  "expect": 483207,
+  "actual": 483207,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-1.json",
+  "expect": 469411,
+  "actual": 469411,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-7.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-7.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-7.json",
+  "expect": 488233,
+  "actual": 488233,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__level_act2multi_raft_start-r-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/level_act2multi_raft_start-r-1.json",
+  "expect": 490774,
+  "actual": 490774,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-2.json",
+  "expect": 462590,
+  "actual": 462590,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-3.json",
+  "expect": 488473,
+  "actual": 488473,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-8.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-8.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-8.json",
+  "expect": 480550,
+  "actual": 480550,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-5.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-5.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-5.json",
+  "expect": 468594,
+  "actual": 468594,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-6.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-6.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-6.json",
+  "expect": 484965,
+  "actual": 484965,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-b-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-b-4.json",
+  "expect": 460806,
+  "actual": 460806,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-t-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lr-t-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lr-t-1.json",
+  "expect": 472481,
+  "actual": 472481,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lu-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lu-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lu-1.json",
+  "expect": 482650,
+  "actual": 482650,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-1.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-1.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_start-r-1.json",
+  "expect": 482013,
+  "actual": 482013,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lu-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_mid-lu-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_mid-lu-2.json",
+  "expect": 492118,
+  "actual": 492118,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-4.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-4.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_start-r-4.json",
+  "expect": 485807,
+  "actual": 485807,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-3.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-3.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_start-r-3.json",
+  "expect": 482013,
+  "actual": 482013,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-2.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__hard__level_act2multi_raft_hard_start-r-2.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/hard/level_act2multi_raft_hard_start-r-2.json",
+  "expect": 485807,
+  "actual": 485807,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__training__level_act2multi_raft_tr_end-l.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__training__level_act2multi_raft_tr_end-l.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json",
+  "expect": 497636,
+  "actual": 497636,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_01.json",
+  "expect": 350867,
+  "actual": 350867,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2multi__raftlevels__training__level_act2multi_raft_tr_start-r.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2multi__raftlevels__training__level_act2multi_raft_tr_start-r.json",
+  "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json",
+  "expect": 509735,
+  "actual": 509735,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_04.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_04.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_04.json",
+  "expect": 309757,
+  "actual": 309757,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_02.json",
+  "expect": 362635,
+  "actual": 362635,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_03.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_03.json",
+  "expect": 255855,
+  "actual": 255855,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_05.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_05.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_05.json",
+  "expect": 427396,
+  "actual": 427396,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_07.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_07.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_07.json",
+  "expect": 399334,
+  "actual": 399334,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_06.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_06.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_06.json",
+  "expect": 593169,
+  "actual": 593169,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_hard-01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_hard-01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_hard-01.json",
+  "expect": 727111,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_hard-01.json https://cdn.jsdelivr.net/gh/Kengxxia"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_rm01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_rm01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_rm01.json",
+  "expect": 876607,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_rm01.json https://cdn.jsdelivr.net/gh/Kengxxiao/A"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-01.json",
+  "expect": 272545,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-02.json",
+  "expect": 800557,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_hard-03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-03.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_hard-03.json",
+  "expect": 418199,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_hard-03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arknigh"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm01.json",
+  "expect": 391818,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm01.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm02.json",
+  "expect": 312924,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm02.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm03.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm03.json",
+  "expect": 310440,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm03.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm04.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm04.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm04.json",
+  "expect": 288853,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm04.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm05.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm05.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm05.json",
+  "expect": 298648,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm05.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm06.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm06.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm06.json",
+  "expect": 532178,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm06.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_rm07.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm07.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_rm07.json",
+  "expect": 574475,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_rm07.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_tr02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_tr02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_tr02.json",
+  "expect": 128642,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_tr02.json https://cdn.jsdelivr.net/gh/Kengxxiao/ArknightsG"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_01.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_01.json",
+  "expect": 212378,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_02.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_02.json",
+  "expect": 351703,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_03.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_03.json",
+  "expect": 427562,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_04.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_04.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_04.json",
+  "expect": 240027,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_04.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_05.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_05.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_05.json",
+  "expect": 239165,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_05.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_02.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_02.json",
+  "expect": 601173,
+  "actual": 601173,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_06.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_06.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_06.json",
+  "expect": 342347,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_06.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_07.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_07.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_07.json",
+  "expect": 174691,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_07.json https://cdn.jsdelivr.net/gh/Kengxxiao/Arkni"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_fortress_01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_fortress_01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_fortress_01.json",
+  "expect": 737281,
+  "actual": 737281,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_football.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_football.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_football.json",
+  "expect": 1129987,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_football.json https://cdn.jsdelivr.net/gh/Kengxxiao"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_fortress.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_fortress.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_fortress.json",
+  "expect": 959421,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_fortress.json https://cdn.jsdelivr.net/gh/Kengxxiao"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr03.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr03.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr03.json",
+  "expect": 160394,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr03.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr02.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr02.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr02.json",
+  "expect": 129182,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr02.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark"
+ },
+ {
+  "local": "levels__activities__act2vmulti__level_act2vmulti_tr01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr01.json",
+  "path": "zh_CN/gamedata/levels/activities/act2vmulti/level_act2vmulti_tr01.json",
+  "expect": 106522,
+  "actual": 0,
+  "ok": false,
+  "err": "Command failed: curl.exe -sSL --retry 3 --retry-delay 2 -m 300 -o F:/DSHtemporary/促融共竞复刻/构建/_staged/levels__activities__act2vmulti__level_act2vmulti_tr01.json https://cdn.jsdelivr.net/gh/Kengxxiao/Ark"
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_football.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_football.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_football.json",
+  "expect": 2876316,
+  "actual": 2876316,
+  "ok": true,
+  "err": ""
+ },
+ {
+  "local": "levels__activities__act1multi__level_act1multi_football_hard-01.json",
+  "dest": "F:/DSHtemporary/促融共竞复刻/构建/gd/levels__activities__act1multi__level_act1multi_football_hard-01.json",
+  "path": "zh_CN/gamedata/levels/activities/act1multi/level_act1multi_football_hard-01.json",
+  "expect": 2646763,
+  "actual": 2646763,
+  "ok": true,
+  "err": ""
+ }
+]

@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "a001",
+    "path": "zh_CN/gamedata/levels/activities/a001",
+    "sha": "cd7101cf07c1c647986adc77d2e68a066bd36a8f",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/a001?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/a001",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cd7101cf07c1c647986adc77d2e68a066bd36a8f",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/a001?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cd7101cf07c1c647986adc77d2e68a066bd36a8f",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/a001"
+    }
+  },
+  {
+    "name": "act10d5",
+    "path": "zh_CN/gamedata/levels/activities/act10d5",
+    "sha": "618beffaf823cd1182c6fc7d66c28c0abd3c70cf",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act10d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act10d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/618beffaf823cd1182c6fc7d66c28c0abd3c70cf",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act10d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/618beffaf823cd1182c6fc7d66c28c0abd3c70cf",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act10d5"
+    }
+  },
+  {
+    "name": "act10mini",
+    "path": "zh_CN/gamedata/levels/activities/act10mini",
+    "sha": "97196c7205422238f1eecc7d2c300d6f6f1b7767",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act10mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act10mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/97196c7205422238f1eecc7d2c300d6f6f1b7767",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act10mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/97196c7205422238f1eecc7d2c300d6f6f1b7767",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act10mini"
+    }
+  },
+  {
+    "name": "act11d0",
+    "path": "zh_CN/gamedata/levels/activities/act11d0",
+    "sha": "ece6b311f9a1ff02fcd47ef73bb0e922f749c2fa",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act11d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act11d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ece6b311f9a1ff02fcd47ef73bb0e922f749c2fa",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act11d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ece6b311f9a1ff02fcd47ef73bb0e922f749c2fa",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act11d0"
+    }
+  },
+  {
+    "name": "act11mini",
+    "path": "zh_CN/gamedata/levels/activities/act11mini",
+    "sha": "a9e76826b395adfd6997d157b8f1302e797ce986",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act11mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act11mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a9e76826b395adfd6997d157b8f1302e797ce986",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act11mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a9e76826b395adfd6997d157b8f1302e797ce986",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act11mini"
+    }
+  },
+  {
+    "name": "act12d0",
+    "path": "zh_CN/gamedata/levels/activities/act12d0",
+    "sha": "938c4bd3df51e08ce338c668d4fa61632b99b484",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/938c4bd3df51e08ce338c668d4fa61632b99b484",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/938c4bd3df51e08ce338c668d4fa61632b99b484",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12d0"
+    }
+  },
+  {
+    "name": "act12d6",
+    "path": "zh_CN/gamedata/levels/activities/act12d6",
+    "sha": "39a8a3d84a0a947e22b5ecf0ded335f60ab70799",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12d6?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12d6",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/39a8a3d84a0a947e22b5ecf0ded335f60ab70799",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12d6?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/39a8a3d84a0a947e22b5ecf0ded335f60ab70799",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12d6"
+    }
+  },
+  {
+    "name": "act12mini",
+    "path": "zh_CN/gamedata/levels/activities/act12mini",
+    "sha": "2578c934c562d7c38d8be02b7d313877e99df82b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2578c934c562d7c38d8be02b7d313877e99df82b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2578c934c562d7c38d8be02b7d313877e99df82b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12mini"
+    }
+  },
+  {
+    "name": "act12side",
+    "path": "zh_CN/gamedata/levels/activities/act12side",
+    "sha": "e1bc6d63008d2ef62e9273a64c026ca95ca64ecc",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e1bc6d63008d2ef62e9273a64c026ca95ca64ecc",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act12side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e1bc6d63008d2ef62e9273a64c026ca95ca64ecc",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act12side"
+    }
+  },
+  {
+    "name": "act13d0",
+    "path": "zh_CN/gamedata/levels/activities/act13d0",
+    "sha": "2d8c0e7dea0843fc9efbd2cba64e8e1f3a0a22d5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2d8c0e7dea0843fc9efbd2cba64e8e1f3a0a22d5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2d8c0e7dea0843fc9efbd2cba64e8e1f3a0a22d5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13d0"
+    }
+  },
+  {
+    "name": "act13d5",
+    "path": "zh_CN/gamedata/levels/activities/act13d5",
+    "sha": "18bc4cf6729cbab8724c6d3c24c976db1e9bc6e8",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/18bc4cf6729cbab8724c6d3c24c976db1e9bc6e8",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/18bc4cf6729cbab8724c6d3c24c976db1e9bc6e8",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13d5"
+    }
+  },
+  {
+    "name": "act13mini",
+    "path": "zh_CN/gamedata/levels/activities/act13mini",
+    "sha": "7bdd27904451b3de2d2c91792339f675f14db4d5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7bdd27904451b3de2d2c91792339f675f14db4d5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7bdd27904451b3de2d2c91792339f675f14db4d5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13mini"
+    }
+  },
+  {
+    "name": "act13side",
+    "path": "zh_CN/gamedata/levels/activities/act13side",
+    "sha": "4163208efe04c055b1717c214c63e6f537aff48b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4163208efe04c055b1717c214c63e6f537aff48b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act13side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4163208efe04c055b1717c214c63e6f537aff48b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act13side"
+    }
+  },
+  {
+    "name": "act14mini",
+    "path": "zh_CN/gamedata/levels/activities/act14mini",
+    "sha": "a79be0a7cbc154f33e03bac07d579c0163aa7236",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act14mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act14mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a79be0a7cbc154f33e03bac07d579c0163aa7236",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act14mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a79be0a7cbc154f33e03bac07d579c0163aa7236",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act14mini"
+    }
+  },
+  {
+    "name": "act14side",
+    "path": "zh_CN/gamedata/levels/activities/act14side",
+    "sha": "5b453da80e7cf62f867010f72a4d4655ad89aeba",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act14side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act14side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5b453da80e7cf62f867010f72a4d4655ad89aeba",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act14side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5b453da80e7cf62f867010f72a4d4655ad89aeba",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act14side"
+    }
+  },
+  {
+    "name": "act15d0",
+    "path": "zh_CN/gamedata/levels/activities/act15d0",
+    "sha": "d2d2abc987054d6f39543c84673c67e7fb4bf6c2",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d2d2abc987054d6f39543c84673c67e7fb4bf6c2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d2d2abc987054d6f39543c84673c67e7fb4bf6c2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15d0"
+    }
+  },
+  {
+    "name": "act15d5",
+    "path": "zh_CN/gamedata/levels/activities/act15d5",
+    "sha": "cc2a322a6ead003869200a2fc1b39c00f83cd9c9",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cc2a322a6ead003869200a2fc1b39c00f83cd9c9",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cc2a322a6ead003869200a2fc1b39c00f83cd9c9",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15d5"
+    }
+  },
+  {
+    "name": "act15mini",
+    "path": "zh_CN/gamedata/levels/activities/act15mini",
+    "sha": "f46559dd55bee487a5ab03b54db1312c786027b9",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f46559dd55bee487a5ab03b54db1312c786027b9",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f46559dd55bee487a5ab03b54db1312c786027b9",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15mini"
+    }
+  },
+  {
+    "name": "act15side",
+    "path": "zh_CN/gamedata/levels/activities/act15side",
+    "sha": "bd72864aaf33762cf4be7ab408a37c2ac9114401",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bd72864aaf33762cf4be7ab408a37c2ac9114401",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act15side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bd72864aaf33762cf4be7ab408a37c2ac9114401",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act15side"
+    }
+  },
+  {
+    "name": "act16d5",
+    "path": "zh_CN/gamedata/levels/activities/act16d5",
+    "sha": "a82d8b725673b8cdb00c77b4bee46b8d1c46d999",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a82d8b725673b8cdb00c77b4bee46b8d1c46d999",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a82d8b725673b8cdb00c77b4bee46b8d1c46d999",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16d5"
+    }
+  },
+  {
+    "name": "act16mini",
+    "path": "zh_CN/gamedata/levels/activities/act16mini",
+    "sha": "4a50dd7d0da793062c34d576ffab57b20a7c5d97",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4a50dd7d0da793062c34d576ffab57b20a7c5d97",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4a50dd7d0da793062c34d576ffab57b20a7c5d97",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16mini"
+    }
+  },
+  {
+    "name": "act16side",
+    "path": "zh_CN/gamedata/levels/activities/act16side",
+    "sha": "1208d3aa79e0764ac87f1a3ba5c20c493e3350e3",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1208d3aa79e0764ac87f1a3ba5c20c493e3350e3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act16side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1208d3aa79e0764ac87f1a3ba5c20c493e3350e3",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act16side"
+    }
+  },
+  {
+    "name": "act17d0",
+    "path": "zh_CN/gamedata/levels/activities/act17d0",
+    "sha": "a443b8277d56baa7672fa4402be354589b73f132",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a443b8277d56baa7672fa4402be354589b73f132",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a443b8277d56baa7672fa4402be354589b73f132",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d0"
+    }
+  },
+  {
+    "name": "act17d1",
+    "path": "zh_CN/gamedata/levels/activities/act17d1",
+    "sha": "ff45f56eba2db0dc398fcb9f0fe3f55b05a51eab",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d1?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d1",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ff45f56eba2db0dc398fcb9f0fe3f55b05a51eab",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d1?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ff45f56eba2db0dc398fcb9f0fe3f55b05a51eab",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d1"
+    }
+  },
+  {
+    "name": "act17d7",
+    "path": "zh_CN/gamedata/levels/activities/act17d7",
+    "sha": "09507bd5d3ef07a5c60f5de1a41ad5138f7f9ffd",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d7?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d7",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/09507bd5d3ef07a5c60f5de1a41ad5138f7f9ffd",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17d7?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/09507bd5d3ef07a5c60f5de1a41ad5138f7f9ffd",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17d7"
+    }
+  },
+  {
+    "name": "act17mini",
+    "path": "zh_CN/gamedata/levels/activities/act17mini",
+    "sha": "768c6c7060ab789ebdded0e12be56669e9e544e7",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/768c6c7060ab789ebdded0e12be56669e9e544e7",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/768c6c7060ab789ebdded0e12be56669e9e544e7",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17mini"
+    }
+  },
+  {
+    "name": "act17side",
+    "path": "zh_CN/gamedata/levels/activities/act17side",
+    "sha": "2b7faada0260f5d87e4357d7c2f27980717103b9",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2b7faada0260f5d87e4357d7c2f27980717103b9",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act17side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2b7faada0260f5d87e4357d7c2f27980717103b9",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act17side"
+    }
+  },
+  {
+    "name": "act18d0",
+    "path": "zh_CN/gamedata/levels/activities/act18d0",
+    "sha": "44f15f35c231e3754307cf8043454a48ab67b8c5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/44f15f35c231e3754307cf8043454a48ab67b8c5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/44f15f35c231e3754307cf8043454a48ab67b8c5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18d0"
+    }
+  },
+  {
+    "name": "act18d3",
+    "path": "zh_CN/gamedata/levels/activities/act18d3",
+    "sha": "72479a1daaa85db05eebd880a11dfa4ee799c8a0",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18d3?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18d3",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/72479a1daaa85db05eebd880a11dfa4ee799c8a0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18d3?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/72479a1daaa85db05eebd880a11dfa4ee799c8a0",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18d3"
+    }
+  },
+  {
+    "name": "act18mini",
+    "path": "zh_CN/gamedata/levels/activities/act18mini",
+    "sha": "21296c95d30dc7aeb4d5f6e673d8d0cf842fc5df",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/21296c95d30dc7aeb4d5f6e673d8d0cf842fc5df",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/21296c95d30dc7aeb4d5f6e673d8d0cf842fc5df",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18mini"
+    }
+  },
+  {
+    "name": "act18side",
+    "path": "zh_CN/gamedata/levels/activities/act18side",
+    "sha": "590145e218c6305c3467f990a1db6859c7b0986d",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/590145e218c6305c3467f990a1db6859c7b0986d",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act18side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/590145e218c6305c3467f990a1db6859c7b0986d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act18side"
+    }
+  },
+  {
+    "name": "act19mini",
+    "path": "zh_CN/gamedata/levels/activities/act19mini",
+    "sha": "9f78faf1f46aaac9fdb818404c4e6fc229a9a258",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act19mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act19mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9f78faf1f46aaac9fdb818404c4e6fc229a9a258",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act19mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9f78faf1f46aaac9fdb818404c4e6fc229a9a258",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act19mini"
+    }
+  },
+  {
+    "name": "act19side",
+    "path": "zh_CN/gamedata/levels/activities/act19side",
+    "sha": "263d2a7cb1ebd60e95d97e55f2e8ee899d94012a",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act19side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act19side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/263d2a7cb1ebd60e95d97e55f2e8ee899d94012a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act19side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/263d2a7cb1ebd60e95d97e55f2e8ee899d94012a",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act19side"
+    }
+  },
+  {
+    "name": "act1arcade",
+    "path": "zh_CN/gamedata/levels/activities/act1arcade",
+    "sha": "d74b9b00c86aa201ecda557a166470252ae877ed",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1arcade?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1arcade",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d74b9b00c86aa201ecda557a166470252ae877ed",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1arcade?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d74b9b00c86aa201ecda557a166470252ae877ed",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1arcade"
+    }
+  },
+  {
+    "name": "act1arkhub",
+    "path": "zh_CN/gamedata/levels/activities/act1arkhub",
+    "sha": "fb78e8a060fc896ea2e253d6989aae64a9493717",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1arkhub?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1arkhub",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fb78e8a060fc896ea2e253d6989aae64a9493717",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1arkhub?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fb78e8a060fc896ea2e253d6989aae64a9493717",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1arkhub"
+    }
+  },
+  {
+    "name": "act1autochess",
+    "path": "zh_CN/gamedata/levels/activities/act1autochess",
+    "sha": "f2049574f0095f66c762dfe3d43b7a2af840ce30",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1autochess?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1autochess",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f2049574f0095f66c762dfe3d43b7a2af840ce30",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1autochess?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f2049574f0095f66c762dfe3d43b7a2af840ce30",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1autochess"
+    }
+  },
+  {
+    "name": "act1bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act1bossrush",
+    "sha": "7274d22af1140d9708549b70b149773f2c5e9e6d",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7274d22af1140d9708549b70b149773f2c5e9e6d",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/7274d22af1140d9708549b70b149773f2c5e9e6d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1bossrush"
+    }
+  },
+  {
+    "name": "act1break",
+    "path": "zh_CN/gamedata/levels/activities/act1break",
+    "sha": "1452f0f7078de7a33e9691ce887878abfd6c1ae1",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1break?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1break",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1452f0f7078de7a33e9691ce887878abfd6c1ae1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1break?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1452f0f7078de7a33e9691ce887878abfd6c1ae1",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1break"
+    }
+  },
+  {
+    "name": "act1dp",
+    "path": "zh_CN/gamedata/levels/activities/act1dp",
+    "sha": "2495603284127093e1a0438e20818aa170f51f20",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1dp?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1dp",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2495603284127093e1a0438e20818aa170f51f20",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1dp?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/2495603284127093e1a0438e20818aa170f51f20",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1dp"
+    }
+  },
+  {
+    "name": "act1enemyduel",
+    "path": "zh_CN/gamedata/levels/activities/act1enemyduel",
+    "sha": "94d7b4d757444f21bc38f6dad86d83a2dc228a42",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1enemyduel?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1enemyduel",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/94d7b4d757444f21bc38f6dad86d83a2dc228a42",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1enemyduel?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/94d7b4d757444f21bc38f6dad86d83a2dc228a42",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1enemyduel"
+    }
+  },
+  {
+    "name": "act1football",
+    "path": "zh_CN/gamedata/levels/activities/act1football",
+    "sha": "e2af057900b03632ef8d44ee7bf0558826548cd6",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1football?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1football",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e2af057900b03632ef8d44ee7bf0558826548cd6",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1football?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e2af057900b03632ef8d44ee7bf0558826548cd6",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1football"
+    }
+  },
+  {
+    "name": "act1lock",
+    "path": "zh_CN/gamedata/levels/activities/act1lock",
+    "sha": "4335f9ee33e3ce0fb5887afdc1dcd17b1dd99692",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1lock?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1lock",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4335f9ee33e3ce0fb5887afdc1dcd17b1dd99692",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1lock?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4335f9ee33e3ce0fb5887afdc1dcd17b1dd99692",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1lock"
+    }
+  },
+  {
+    "name": "act1multi",
+    "path": "zh_CN/gamedata/levels/activities/act1multi",
+    "sha": "b818e0e8c2b7f9f071ad8e0fcb8fc67724cfecc5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1multi?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1multi",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b818e0e8c2b7f9f071ad8e0fcb8fc67724cfecc5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1multi?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b818e0e8c2b7f9f071ad8e0fcb8fc67724cfecc5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1multi"
+    }
+  },
+  {
+    "name": "act1sandbox",
+    "path": "zh_CN/gamedata/levels/activities/act1sandbox",
+    "sha": "08a228e4d3e7a7d71cd0547118cae4c37b4c3ac3",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1sandbox?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1sandbox",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/08a228e4d3e7a7d71cd0547118cae4c37b4c3ac3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1sandbox?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/08a228e4d3e7a7d71cd0547118cae4c37b4c3ac3",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1sandbox"
+    }
+  },
+  {
+    "name": "act1vautochess",
+    "path": "zh_CN/gamedata/levels/activities/act1vautochess",
+    "sha": "5b10171c1332ec4a852582804c310413c2cfe3f8",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vautochess?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vautochess",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5b10171c1332ec4a852582804c310413c2cfe3f8",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vautochess?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5b10171c1332ec4a852582804c310413c2cfe3f8",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vautochess"
+    }
+  },
+  {
+    "name": "act1vecb",
+    "path": "zh_CN/gamedata/levels/activities/act1vecb",
+    "sha": "82ff8180d73ee0282edec8a47d39d6a071965c92",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vecb?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vecb",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/82ff8180d73ee0282edec8a47d39d6a071965c92",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vecb?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/82ff8180d73ee0282edec8a47d39d6a071965c92",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vecb"
+    }
+  },
+  {
+    "name": "act1vhalfidle",
+    "path": "zh_CN/gamedata/levels/activities/act1vhalfidle",
+    "sha": "a8de4da17aeb2566c8a76b1a7e53094b7860efd9",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vhalfidle?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vhalfidle",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a8de4da17aeb2566c8a76b1a7e53094b7860efd9",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act1vhalfidle?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a8de4da17aeb2566c8a76b1a7e53094b7860efd9",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act1vhalfidle"
+    }
+  },
+  {
+    "name": "act20mini",
+    "path": "zh_CN/gamedata/levels/activities/act20mini",
+    "sha": "4e081d2f256e0f5223a652d86d0432364a383a0f",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act20mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act20mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4e081d2f256e0f5223a652d86d0432364a383a0f",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act20mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/4e081d2f256e0f5223a652d86d0432364a383a0f",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act20mini"
+    }
+  },
+  {
+    "name": "act20side",
+    "path": "zh_CN/gamedata/levels/activities/act20side",
+    "sha": "887b75e68bd9fa08634ee07d4d1aa96a04248804",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act20side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act20side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/887b75e68bd9fa08634ee07d4d1aa96a04248804",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act20side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/887b75e68bd9fa08634ee07d4d1aa96a04248804",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act20side"
+    }
+  },
+  {
+    "name": "act21mini",
+    "path": "zh_CN/gamedata/levels/activities/act21mini",
+    "sha": "99afff7a654fb549aaa692fb3777cbd050124761",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act21mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act21mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/99afff7a654fb549aaa692fb3777cbd050124761",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act21mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/99afff7a654fb549aaa692fb3777cbd050124761",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act21mini"
+    }
+  },
+  {
+    "name": "act21side",
+    "path": "zh_CN/gamedata/levels/activities/act21side",
+    "sha": "3dd438c53821942aae9cbf4a15e421d31c9d2cee",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act21side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act21side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3dd438c53821942aae9cbf4a15e421d31c9d2cee",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act21side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3dd438c53821942aae9cbf4a15e421d31c9d2cee",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act21side"
+    }
+  },
+  {
+    "name": "act22side",
+    "path": "zh_CN/gamedata/levels/activities/act22side",
+    "sha": "945000e92949c0442ebeb957674e79ff047094de",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act22side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act22side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/945000e92949c0442ebeb957674e79ff047094de",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act22side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/945000e92949c0442ebeb957674e79ff047094de",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act22side"
+    }
+  },
+  {
+    "name": "act23side",
+    "path": "zh_CN/gamedata/levels/activities/act23side",
+    "sha": "dfea3da9c73ca5ac645c4c805c1460dd5495fe4c",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act23side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act23side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/dfea3da9c73ca5ac645c4c805c1460dd5495fe4c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act23side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/dfea3da9c73ca5ac645c4c805c1460dd5495fe4c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act23side"
+    }
+  },
+  {
+    "name": "act24side",
+    "path": "zh_CN/gamedata/levels/activities/act24side",
+    "sha": "0159a8cf9210803309cccafb32666f5e7787b41e",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act24side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act24side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0159a8cf9210803309cccafb32666f5e7787b41e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act24side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0159a8cf9210803309cccafb32666f5e7787b41e",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act24side"
+    }
+  },
+  {
+    "name": "act25side",
+    "path": "zh_CN/gamedata/levels/activities/act25side",
+    "sha": "164da4db142e1a04a63f867432caadde6cda930c",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act25side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act25side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/164da4db142e1a04a63f867432caadde6cda930c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act25side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/164da4db142e1a04a63f867432caadde6cda930c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act25side"
+    }
+  },
+  {
+    "name": "act26side",
+    "path": "zh_CN/gamedata/levels/activities/act26side",
+    "sha": "b0b3fe372bb5cf3a60ff122f994a4a0bda27c782",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act26side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act26side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b0b3fe372bb5cf3a60ff122f994a4a0bda27c782",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act26side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b0b3fe372bb5cf3a60ff122f994a4a0bda27c782",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act26side"
+    }
+  },
+  {
+    "name": "act27side",
+    "path": "zh_CN/gamedata/levels/activities/act27side",
+    "sha": "b0e8f1955a7959ea05e13ff4b6eb5b5509efcdc3",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act27side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act27side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b0e8f1955a7959ea05e13ff4b6eb5b5509efcdc3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act27side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b0e8f1955a7959ea05e13ff4b6eb5b5509efcdc3",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act27side"
+    }
+  },
+  {
+    "name": "act28side",
+    "path": "zh_CN/gamedata/levels/activities/act28side",
+    "sha": "537663667a5fb14c01f6de26ae88ad045057918a",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act28side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act28side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/537663667a5fb14c01f6de26ae88ad045057918a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act28side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/537663667a5fb14c01f6de26ae88ad045057918a",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act28side"
+    }
+  },
+  {
+    "name": "act29side",
+    "path": "zh_CN/gamedata/levels/activities/act29side",
+    "sha": "1a0f8ad5d33102e1dbbb9f09af072b6f32f2266b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act29side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act29side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1a0f8ad5d33102e1dbbb9f09af072b6f32f2266b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act29side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/1a0f8ad5d33102e1dbbb9f09af072b6f32f2266b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act29side"
+    }
+  },
+  {
+    "name": "act2autochess",
+    "path": "zh_CN/gamedata/levels/activities/act2autochess",
+    "sha": "5cea963ed9f888fe02805f259d371fa9202a6c66",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2autochess?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2autochess",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5cea963ed9f888fe02805f259d371fa9202a6c66",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2autochess?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5cea963ed9f888fe02805f259d371fa9202a6c66",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2autochess"
+    }
+  },
+  {
+    "name": "act2bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act2bossrush",
+    "sha": "95c78bbaf19c15b1f06eae5d3435855b92f330a5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/95c78bbaf19c15b1f06eae5d3435855b92f330a5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/95c78bbaf19c15b1f06eae5d3435855b92f330a5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2bossrush"
+    }
+  },
+  {
+    "name": "act2break",
+    "path": "zh_CN/gamedata/levels/activities/act2break",
+    "sha": "90b8e2caf0c2d56ebacb6c2af7f376df6eb03242",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2break?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2break",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/90b8e2caf0c2d56ebacb6c2af7f376df6eb03242",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2break?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/90b8e2caf0c2d56ebacb6c2af7f376df6eb03242",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2break"
+    }
+  },
+  {
+    "name": "act2enemyduel",
+    "path": "zh_CN/gamedata/levels/activities/act2enemyduel",
+    "sha": "d3fedda0cbeea8b06549fc01d29d1a24d8a579df",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2enemyduel?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2enemyduel",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d3fedda0cbeea8b06549fc01d29d1a24d8a579df",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2enemyduel?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/d3fedda0cbeea8b06549fc01d29d1a24d8a579df",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2enemyduel"
+    }
+  },
+  {
+    "name": "act2multi",
+    "path": "zh_CN/gamedata/levels/activities/act2multi",
+    "sha": "8180efdbeb6c997f864834d101f52049cfa8d6f3",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/8180efdbeb6c997f864834d101f52049cfa8d6f3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/8180efdbeb6c997f864834d101f52049cfa8d6f3",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2multi"
+    }
+  },
+  {
+    "name": "act2vmulti",
+    "path": "zh_CN/gamedata/levels/activities/act2vmulti",
+    "sha": "254b22ccec7263de39395f71dc12d2a3af9e3cdf",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2vmulti?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2vmulti",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/254b22ccec7263de39395f71dc12d2a3af9e3cdf",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2vmulti?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/254b22ccec7263de39395f71dc12d2a3af9e3cdf",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act2vmulti"
+    }
+  },
+  {
+    "name": "act30side",
+    "path": "zh_CN/gamedata/levels/activities/act30side",
+    "sha": "000bbe91084a7db7d54a0fc6ff404c1214deccb7",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act30side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act30side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/000bbe91084a7db7d54a0fc6ff404c1214deccb7",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act30side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/000bbe91084a7db7d54a0fc6ff404c1214deccb7",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act30side"
+    }
+  },
+  {
+    "name": "act31side",
+    "path": "zh_CN/gamedata/levels/activities/act31side",
+    "sha": "3e66e86ce8b20675af3a9425abc4d5c2821e4622",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act31side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act31side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3e66e86ce8b20675af3a9425abc4d5c2821e4622",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act31side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3e66e86ce8b20675af3a9425abc4d5c2821e4622",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act31side"
+    }
+  },
+  {
+    "name": "act32side",
+    "path": "zh_CN/gamedata/levels/activities/act32side",
+    "sha": "a40be0ff91298002a82daccfb52fad68244168d0",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act32side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act32side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a40be0ff91298002a82daccfb52fad68244168d0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act32side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/a40be0ff91298002a82daccfb52fad68244168d0",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act32side"
+    }
+  },
+  {
+    "name": "act33side",
+    "path": "zh_CN/gamedata/levels/activities/act33side",
+    "sha": "ff7aafc74a16793e9d108f8564ac6e3922778425",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act33side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act33side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ff7aafc74a16793e9d108f8564ac6e3922778425",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act33side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ff7aafc74a16793e9d108f8564ac6e3922778425",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act33side"
+    }
+  },
+  {
+    "name": "act34side",
+    "path": "zh_CN/gamedata/levels/activities/act34side",
+    "sha": "e40a8e050808c070c97072cac1a5ef43ef77840e",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act34side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act34side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e40a8e050808c070c97072cac1a5ef43ef77840e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act34side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e40a8e050808c070c97072cac1a5ef43ef77840e",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act34side"
+    }
+  },
+  {
+    "name": "act35side",
+    "path": "zh_CN/gamedata/levels/activities/act35side",
+    "sha": "9848ce824c33fe0bc8382f1891bbf395223dead2",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act35side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act35side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9848ce824c33fe0bc8382f1891bbf395223dead2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act35side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9848ce824c33fe0bc8382f1891bbf395223dead2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act35side"
+    }
+  },
+  {
+    "name": "act36side",
+    "path": "zh_CN/gamedata/levels/activities/act36side",
+    "sha": "620d977fc1e68a9787eebb02d6ae155d6ed2c378",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act36side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act36side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/620d977fc1e68a9787eebb02d6ae155d6ed2c378",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act36side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/620d977fc1e68a9787eebb02d6ae155d6ed2c378",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act36side"
+    }
+  },
+  {
+    "name": "act37side",
+    "path": "zh_CN/gamedata/levels/activities/act37side",
+    "sha": "5df36c18108a1bb538517e66e3a5c1b10ffe45e7",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act37side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act37side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5df36c18108a1bb538517e66e3a5c1b10ffe45e7",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act37side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5df36c18108a1bb538517e66e3a5c1b10ffe45e7",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act37side"
+    }
+  },
+  {
+    "name": "act38rune",
+    "path": "zh_CN/gamedata/levels/activities/act38rune",
+    "sha": "9074650ae4eaa9310da686082c2a65e9526764e0",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act38rune?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act38rune",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9074650ae4eaa9310da686082c2a65e9526764e0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act38rune?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9074650ae4eaa9310da686082c2a65e9526764e0",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act38rune"
+    }
+  },
+  {
+    "name": "act38side",
+    "path": "zh_CN/gamedata/levels/activities/act38side",
+    "sha": "60d5e4a8c2aeb66091c3eae145a09e849bd28c93",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act38side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act38side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/60d5e4a8c2aeb66091c3eae145a09e849bd28c93",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act38side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/60d5e4a8c2aeb66091c3eae145a09e849bd28c93",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act38side"
+    }
+  },
+  {
+    "name": "act39side",
+    "path": "zh_CN/gamedata/levels/activities/act39side",
+    "sha": "62f2c8f29f1dc7e9186ec945a7f34de44114ecdc",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act39side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act39side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/62f2c8f29f1dc7e9186ec945a7f34de44114ecdc",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act39side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/62f2c8f29f1dc7e9186ec945a7f34de44114ecdc",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act39side"
+    }
+  },
+  {
+    "name": "act3bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act3bossrush",
+    "sha": "c502e2b8971b7ca1106493b2ec1db870931bc1d1",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c502e2b8971b7ca1106493b2ec1db870931bc1d1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c502e2b8971b7ca1106493b2ec1db870931bc1d1",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3bossrush"
+    }
+  },
+  {
+    "name": "act3break",
+    "path": "zh_CN/gamedata/levels/activities/act3break",
+    "sha": "806839ca44f716c866d6c15ec4b6dd96ed53d93c",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3break?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3break",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/806839ca44f716c866d6c15ec4b6dd96ed53d93c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3break?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/806839ca44f716c866d6c15ec4b6dd96ed53d93c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3break"
+    }
+  },
+  {
+    "name": "act3d0",
+    "path": "zh_CN/gamedata/levels/activities/act3d0",
+    "sha": "aa02289ada1304b9a43723220e7d422b5f244b63",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/aa02289ada1304b9a43723220e7d422b5f244b63",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/aa02289ada1304b9a43723220e7d422b5f244b63",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3d0"
+    }
+  },
+  {
+    "name": "act3enemyduel",
+    "path": "zh_CN/gamedata/levels/activities/act3enemyduel",
+    "sha": "9ad2d0166f0d023f0a61a672caa55d1413e53347",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3enemyduel?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3enemyduel",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9ad2d0166f0d023f0a61a672caa55d1413e53347",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3enemyduel?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/9ad2d0166f0d023f0a61a672caa55d1413e53347",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3enemyduel"
+    }
+  },
+  {
+    "name": "act3fun",
+    "path": "zh_CN/gamedata/levels/activities/act3fun",
+    "sha": "19bf8464c01e261e5b532bc52121d4f2b23dbb7f",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3fun?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3fun",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/19bf8464c01e261e5b532bc52121d4f2b23dbb7f",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act3fun?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/19bf8464c01e261e5b532bc52121d4f2b23dbb7f",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act3fun"
+    }
+  },
+  {
+    "name": "act40side",
+    "path": "zh_CN/gamedata/levels/activities/act40side",
+    "sha": "632c2bda3fe38594497bda4779a458f14904dd41",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act40side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act40side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/632c2bda3fe38594497bda4779a458f14904dd41",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act40side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/632c2bda3fe38594497bda4779a458f14904dd41",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act40side"
+    }
+  },
+  {
+    "name": "act41side",
+    "path": "zh_CN/gamedata/levels/activities/act41side",
+    "sha": "06c395fa8589c62a155aa45c34afad045649a4a6",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act41side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act41side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/06c395fa8589c62a155aa45c34afad045649a4a6",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act41side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/06c395fa8589c62a155aa45c34afad045649a4a6",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act41side"
+    }
+  },
+  {
+    "name": "act42d0",
+    "path": "zh_CN/gamedata/levels/activities/act42d0",
+    "sha": "cb5a8327ffc565b00f50aaf35fddadf06b92751c",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act42d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act42d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cb5a8327ffc565b00f50aaf35fddadf06b92751c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act42d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/cb5a8327ffc565b00f50aaf35fddadf06b92751c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act42d0"
+    }
+  },
+  {
+    "name": "act42side",
+    "path": "zh_CN/gamedata/levels/activities/act42side",
+    "sha": "53c83e9521bd645db4fc535427fbd3fa096c6203",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act42side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act42side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/53c83e9521bd645db4fc535427fbd3fa096c6203",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act42side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/53c83e9521bd645db4fc535427fbd3fa096c6203",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act42side"
+    }
+  },
+  {
+    "name": "act43side",
+    "path": "zh_CN/gamedata/levels/activities/act43side",
+    "sha": "c427ff1425adb61aa0d4cb9c0aad68708176eca4",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act43side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act43side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c427ff1425adb61aa0d4cb9c0aad68708176eca4",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act43side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c427ff1425adb61aa0d4cb9c0aad68708176eca4",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act43side"
+    }
+  },
+  {
+    "name": "act44side",
+    "path": "zh_CN/gamedata/levels/activities/act44side",
+    "sha": "0e1cd4e29ebdf50023a38b9e3101cfee16c64e3b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act44side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act44side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0e1cd4e29ebdf50023a38b9e3101cfee16c64e3b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act44side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0e1cd4e29ebdf50023a38b9e3101cfee16c64e3b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act44side"
+    }
+  },
+  {
+    "name": "act45side",
+    "path": "zh_CN/gamedata/levels/activities/act45side",
+    "sha": "fefd8370aa2eb9b0625def1431fed8762660abf7",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act45side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act45side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fefd8370aa2eb9b0625def1431fed8762660abf7",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act45side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fefd8370aa2eb9b0625def1431fed8762660abf7",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act45side"
+    }
+  },
+  {
+    "name": "act46side",
+    "path": "zh_CN/gamedata/levels/activities/act46side",
+    "sha": "5d9724acb84d92b59ed6de46432ba13f162928b2",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act46side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act46side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5d9724acb84d92b59ed6de46432ba13f162928b2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act46side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/5d9724acb84d92b59ed6de46432ba13f162928b2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act46side"
+    }
+  },
+  {
+    "name": "act47side",
+    "path": "zh_CN/gamedata/levels/activities/act47side",
+    "sha": "40a7e08745f9bad9fffb2d0e78272f5c06409ed1",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act47side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act47side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/40a7e08745f9bad9fffb2d0e78272f5c06409ed1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act47side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/40a7e08745f9bad9fffb2d0e78272f5c06409ed1",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act47side"
+    }
+  },
+  {
+    "name": "act48side",
+    "path": "zh_CN/gamedata/levels/activities/act48side",
+    "sha": "c97eb6714bfb91d2dd3dd3ea2684633c86adbe2c",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act48side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act48side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c97eb6714bfb91d2dd3dd3ea2684633c86adbe2c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act48side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/c97eb6714bfb91d2dd3dd3ea2684633c86adbe2c",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act48side"
+    }
+  },
+  {
+    "name": "act49side",
+    "path": "zh_CN/gamedata/levels/activities/act49side",
+    "sha": "fce98c241f59b088519526030933c7f17d52db61",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act49side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act49side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fce98c241f59b088519526030933c7f17d52db61",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act49side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/fce98c241f59b088519526030933c7f17d52db61",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act49side"
+    }
+  },
+  {
+    "name": "act4bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act4bossrush",
+    "sha": "3b18e581a2c774ad2f0772a4815bb3870fbd09b7",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act4bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act4bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3b18e581a2c774ad2f0772a4815bb3870fbd09b7",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act4bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/3b18e581a2c774ad2f0772a4815bb3870fbd09b7",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act4bossrush"
+    }
+  },
+  {
+    "name": "act4fun",
+    "path": "zh_CN/gamedata/levels/activities/act4fun",
+    "sha": "253b4954ec6847e94587ae4d3e002bc25e69b28b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act4fun?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act4fun",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/253b4954ec6847e94587ae4d3e002bc25e69b28b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act4fun?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/253b4954ec6847e94587ae4d3e002bc25e69b28b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act4fun"
+    }
+  },
+  {
+    "name": "act50side",
+    "path": "zh_CN/gamedata/levels/activities/act50side",
+    "sha": "bf6e4ad407bb96445a508c952388b2e5f71d9fe5",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act50side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act50side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bf6e4ad407bb96445a508c952388b2e5f71d9fe5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act50side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bf6e4ad407bb96445a508c952388b2e5f71d9fe5",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act50side"
+    }
+  },
+  {
+    "name": "act51side",
+    "path": "zh_CN/gamedata/levels/activities/act51side",
+    "sha": "beca4d91dae44e80186e7da0ab6704a48a480ef6",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act51side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act51side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/beca4d91dae44e80186e7da0ab6704a48a480ef6",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act51side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/beca4d91dae44e80186e7da0ab6704a48a480ef6",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act51side"
+    }
+  },
+  {
+    "name": "act52side",
+    "path": "zh_CN/gamedata/levels/activities/act52side",
+    "sha": "6a7a6ccd0d2aad1aa037c064bb93a8be5f67370a",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act52side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act52side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/6a7a6ccd0d2aad1aa037c064bb93a8be5f67370a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act52side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/6a7a6ccd0d2aad1aa037c064bb93a8be5f67370a",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act52side"
+    }
+  },
+  {
+    "name": "act53side",
+    "path": "zh_CN/gamedata/levels/activities/act53side",
+    "sha": "77035e77575c00049dae8660070efe23cfd70692",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act53side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act53side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/77035e77575c00049dae8660070efe23cfd70692",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act53side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/77035e77575c00049dae8660070efe23cfd70692",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act53side"
+    }
+  },
+  {
+    "name": "act54side",
+    "path": "zh_CN/gamedata/levels/activities/act54side",
+    "sha": "ee61dcc730812af4f1a0d438c5e0139e1fba73fc",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act54side?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act54side",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ee61dcc730812af4f1a0d438c5e0139e1fba73fc",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act54side?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/ee61dcc730812af4f1a0d438c5e0139e1fba73fc",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act54side"
+    }
+  },
+  {
+    "name": "act5bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act5bossrush",
+    "sha": "e641a309dafe0931aa48f760bea92f3bf0ec70ec",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e641a309dafe0931aa48f760bea92f3bf0ec70ec",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/e641a309dafe0931aa48f760bea92f3bf0ec70ec",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5bossrush"
+    }
+  },
+  {
+    "name": "act5d0",
+    "path": "zh_CN/gamedata/levels/activities/act5d0",
+    "sha": "0d4840401f8263dcb5654d40a433bd244ff169b6",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0d4840401f8263dcb5654d40a433bd244ff169b6",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/0d4840401f8263dcb5654d40a433bd244ff169b6",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5d0"
+    }
+  },
+  {
+    "name": "act5d1",
+    "path": "zh_CN/gamedata/levels/activities/act5d1",
+    "sha": "212b412f74f75f5e5f05b3eb2ce7d3f55033607e",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5d1?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5d1",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/212b412f74f75f5e5f05b3eb2ce7d3f55033607e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5d1?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/212b412f74f75f5e5f05b3eb2ce7d3f55033607e",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5d1"
+    }
+  },
+  {
+    "name": "act5fun",
+    "path": "zh_CN/gamedata/levels/activities/act5fun",
+    "sha": "bddb55aabcf76024eecd813d3ffd4c3c97dca810",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5fun?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5fun",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bddb55aabcf76024eecd813d3ffd4c3c97dca810",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act5fun?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/bddb55aabcf76024eecd813d3ffd4c3c97dca810",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act5fun"
+    }
+  },
+  {
+    "name": "act6bossrush",
+    "path": "zh_CN/gamedata/levels/activities/act6bossrush",
+    "sha": "48dea762efabaf4bcd5726004c4e4cc66a7ad4d2",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6bossrush?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6bossrush",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/48dea762efabaf4bcd5726004c4e4cc66a7ad4d2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6bossrush?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/48dea762efabaf4bcd5726004c4e4cc66a7ad4d2",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6bossrush"
+    }
+  },
+  {
+    "name": "act6d5",
+    "path": "zh_CN/gamedata/levels/activities/act6d5",
+    "sha": "69a98b5902583efcbbfa97d7191f10e697cbb7cb",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/69a98b5902583efcbbfa97d7191f10e697cbb7cb",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/69a98b5902583efcbbfa97d7191f10e697cbb7cb",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6d5"
+    }
+  },
+  {
+    "name": "act6fun",
+    "path": "zh_CN/gamedata/levels/activities/act6fun",
+    "sha": "60095acce4563dc6e742a8a16b4ca00bac7fee64",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6fun?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6fun",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/60095acce4563dc6e742a8a16b4ca00bac7fee64",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act6fun?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/60095acce4563dc6e742a8a16b4ca00bac7fee64",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act6fun"
+    }
+  },
+  {
+    "name": "act7d5",
+    "path": "zh_CN/gamedata/levels/activities/act7d5",
+    "sha": "f0f64038ede94a6abc820d03aabe0b15ad1714af",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7d5?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7d5",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f0f64038ede94a6abc820d03aabe0b15ad1714af",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7d5?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/f0f64038ede94a6abc820d03aabe0b15ad1714af",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7d5"
+    }
+  },
+  {
+    "name": "act7fun",
+    "path": "zh_CN/gamedata/levels/activities/act7fun",
+    "sha": "576ec91b529731ff6f2773493f848babdadbbac1",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7fun?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7fun",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/576ec91b529731ff6f2773493f848babdadbbac1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7fun?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/576ec91b529731ff6f2773493f848babdadbbac1",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7fun"
+    }
+  },
+  {
+    "name": "act7mini",
+    "path": "zh_CN/gamedata/levels/activities/act7mini",
+    "sha": "90e45eb2c02543d3b7fa606961c9eb0fb2954383",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/90e45eb2c02543d3b7fa606961c9eb0fb2954383",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act7mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/90e45eb2c02543d3b7fa606961c9eb0fb2954383",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act7mini"
+    }
+  },
+  {
+    "name": "act8mini",
+    "path": "zh_CN/gamedata/levels/activities/act8mini",
+    "sha": "53497f53ff28b11c876cdddc201e55b546c56f64",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act8mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act8mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/53497f53ff28b11c876cdddc201e55b546c56f64",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act8mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/53497f53ff28b11c876cdddc201e55b546c56f64",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act8mini"
+    }
+  },
+  {
+    "name": "act9d0",
+    "path": "zh_CN/gamedata/levels/activities/act9d0",
+    "sha": "459fd76125229bd4e48a0506e8111a3035c54b1b",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act9d0?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act9d0",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/459fd76125229bd4e48a0506e8111a3035c54b1b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act9d0?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/459fd76125229bd4e48a0506e8111a3035c54b1b",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act9d0"
+    }
+  },
+  {
+    "name": "act9mini",
+    "path": "zh_CN/gamedata/levels/activities/act9mini",
+    "sha": "b1f6e0200c2f47e6dc082b1f2e2ff5283ed1bbff",
+    "size": 0,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act9mini?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act9mini",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b1f6e0200c2f47e6dc082b1f2e2ff5283ed1bbff",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act9mini?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/trees/b1f6e0200c2f47e6dc082b1f2e2ff5283ed1bbff",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/levels/activities/act9mini"
+    }
+  }
+]

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>促融共竞 #2 · RHODES ISLAND ICEBREAKER GAMES #2</title>
+<link rel="icon" href="assets/logo02.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/kit.css">
+<link rel="stylesheet" href="css/screens.css">
+<link rel="stylesheet" href="css/battle.css">
+<!-- 第 94 轮：界面重做「明日方舟：终末地」设计语言。排在最后 → 同级选择器直接覆盖前四张表。
+     改动说明与配色表见 文档/94-界面UI终末地风格重做.md；回退只需删掉这一行。 -->
+<link rel="stylesheet" href="css/endfield.css">
+<!-- 第 105 轮 · 线 D：表情/聊天（官方表情图 + 关闭路径）。必须排在 endfield.css 之后，
+     同特异性下才盖得住那边原有的文字表情样式；这一行是本次唯一对 index.html 的改动。 -->
+<link rel="stylesheet" href="css/emote.css">
+<!-- 第 97 轮 · W3：运行模式（工程模式 / 预览版）与部署配置。
+     · ?eng=1 工程模式全开（默认开）/ ?eng=0 回正式口径 —— 由 js/core/mode.js 决定，
+       放行判定仍在 W2 的 room.js（读 CR.engineerMode）；
+     · ?preview=1 预览版：隐藏探针读数 / 自测输出框 / 报错浮层 / 占位文案，给外部看干净版；
+     · 云部署：资源全部相对路径，站点放根目录或任意子目录都能跑（见 文档/100）。
+     想给云端指定联机服务器，在下面这行之前加一句即可（同源优先，不写就用同源）：
+       <script>window.CR_LAN_URL = 'wss://game.example.com/ws';</script>
+-->
+<style>
+/* 预览版：开发 / 调试件一律不显示（隐藏动作在 js/core/mode.js，这里只兜底样式） */
+html.preview-mode #diagout,
+html.preview-mode #lantestout,
+html.preview-mode #devbar,
+html.preview-mode #__errtoast,
+html.preview-mode [data-dev],
+html.preview-mode .dev-only,
+html.preview-mode .debugbar,
+html.preview-mode .lan-debug,
+html.preview-mode [data-preview-hidden="1"] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <header id="g-topbar" class="hide">
+    <button id="g-back" class="ak-btn ghost sm" title="返回"></button>
+    <div id="g-crumb" class="col">
+      <b id="g-title">促融共竞</b>
+      <i id="g-sub">RHODES ISLAND ICEBREAKER GAMES</i>
+    </div>
+    <div class="grow"></div>
+    <div id="g-chips"></div>
+  </header>
+
+  <button id="globalback">◀ 返回大厅</button>
+
+  <div id="screens"></div>
+
+  <div id="modal"></div>
+  <!-- Toast 容器必须是 #toasts（js/core/kit.js 的 tqHost() 按这个 id 找）。
+       原来写的是 #toast（旧的单槽节点），kit 找不到就**自己 new 一个 div#toasts 挂到 document.body**——
+       而 body 在 #stage 之外，不参与 1920×1080 的等比缩放，于是提示条的字号与位置和整个界面不一致。 -->
+  <div id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <div id="bootmask"><div class="col center" style="gap:18px">
+    <div class="ak-spin"></div>
+    <div id="boot-text" style="font-size:16px;letter-spacing:.24em;color:#8a8a8a">LOADING RESOURCES</div>
+  </div></div>
+</div>
+
+<script>
+window.__errs = [];
+/* 报错提示：游戏内小弹窗，9 秒自动消失，点一下立即关闭，同一条错误合并计数 */
+function __errArm(d, ms) {
+  try {
+    if (d.__t) clearTimeout(d.__t);
+    d.__t = setTimeout(function () { __errClose(d); }, ms || 9000);
+  } catch (e) { }
+}
+function __errClose(d) {
+  try {
+    if (!d || d.__closing) return;
+    d.__closing = true;
+    if (d.__t) clearTimeout(d.__t);
+    d.style.opacity = '0'; d.style.transform = 'translateX(14px)';
+    setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 280);
+  } catch (e) { }
+}
+function __errCloseAll() {
+  try {
+    var host = document.getElementById('__errtoast');
+    if (host) while (host.firstChild) __errClose(host.firstChild);
+  } catch (e) { }
+}
+function __errToast(msg) {
+  try {
+    window.__errs.push(msg);
+    if (window.__errs.length > 60) window.__errs.shift();
+    var host = document.getElementById('__errtoast');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = '__errtoast';
+      host.style.cssText = 'position:fixed;right:18px;top:18px;z-index:2147483647;display:flex;flex-direction:column;'
+        + 'gap:8px;align-items:flex-end;pointer-events:none;max-width:min(520px,44vw)';
+      (document.body || document.documentElement).appendChild(host);
+    }
+    var last = host.lastElementChild;
+    if (last && last.getAttribute('data-msg') === msg && !last.__closing) {
+      var n = (+last.getAttribute('data-n') || 1) + 1;
+      last.setAttribute('data-n', String(n));
+      var c0 = last.querySelector('.ecnt');
+      if (c0) c0.textContent = '\u00d7' + n;
+      __errArm(last, 9000);
+      return;
+    }
+    var d = document.createElement('div');
+    d.setAttribute('data-msg', msg); d.setAttribute('data-n', '1');
+    d.style.cssText = 'pointer-events:auto;cursor:pointer;position:relative;box-sizing:border-box;width:100%;'
+      + 'background:linear-gradient(180deg,rgba(26,28,34,.97),rgba(13,14,18,.97));'
+      + 'border:1px solid rgba(230,80,80,.5);border-left:4px solid #e2453f;border-radius:6px;'
+      + 'padding:9px 36px 9px 12px;color:#e9e9ec;font:12px/1.55 Consolas,monospace;'
+      + 'box-shadow:0 8px 24px rgba(0,0,0,.6);white-space:pre-wrap;word-break:break-word;'
+      + 'transition:opacity .25s ease,transform .25s ease;opacity:0;transform:translateX(16px)';
+    var t = document.createElement('div');
+    t.style.cssText = 'color:#ff9090;font-weight:700;letter-spacing:.1em;margin-bottom:2px;font-size:11px';
+    t.textContent = 'RUNTIME ERROR';
+    var b = document.createElement('div');
+    b.textContent = msg;
+    var c = document.createElement('div');
+    c.className = 'ecnt';
+    c.style.cssText = 'position:absolute;right:9px;top:5px;color:#9aa0aa;font-size:13px;font-weight:700';
+    c.textContent = '\u00d7';
+    var k = document.createElement('div');
+    k.style.cssText = 'position:absolute;right:9px;bottom:5px;color:#6f757f;font-size:10px;letter-spacing:.06em';
+    k.textContent = 'CLICK TO CLOSE';
+    d.appendChild(t); d.appendChild(b); d.appendChild(c); d.appendChild(k);
+    d.onclick = function (ev) { if (ev && ev.stopPropagation) ev.stopPropagation(); __errClose(d); };
+    host.appendChild(d);
+    requestAnimationFrame(function () { d.style.opacity = '1'; d.style.transform = 'none'; });
+    while (host.children.length > 4) __errClose(host.firstChild);
+    __errArm(d, 9000);
+  } catch (e) { }
+}
+window.__closeErrs = __errCloseAll;
+window.__errToast = __errToast;
+window.onerror = function (m, s, l, c) {
+  __errToast(m + ' @' + String(s).split('/').pop() + ':' + l);
+  return false;
+};
+window.addEventListener('unhandledrejection', function (e) {
+  __errToast('REJECT ' + (e.reason && e.reason.message || e.reason));
+});
+</script>
+
+<script src="data/gd-ops.js"></script>
+<script src="data/asset-index.js"></script>
+<script src="data/gd-skills.js"></script>
+<script src="data/gd-ranges.js"></script>
+<script src="data/gd-enemies.js"></script>
+<script src="data/gd-levels.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/levels-meta.js"></script>
+<script src="data/styles.js"></script>
+<!-- BUG（已修）：skill-icons.js / module-icons.js 被加载但**全工程零引用**
+     （js/ 与 _dev/ 里 CR_SKILL_ICON / CR_MODULE_ICON 命中数都是 0）——
+     技能图标实际由 prep/battle 运行时读 assets/skills/by-skill.json，
+     模组图标读 assets/modules/index.json。这两张表各约 30/60KB，纯属白付解析成本。 -->
+<script src="data/gd-modules.js"></script>
+<script src="data/missions.js"></script>
+<script src="data/factions.js"></script>
+<script src="data/enemy-flags.js"></script>
+<script src="data/enemy-combat.js"></script>
+<script src="data/level-runes.js"></script>
+<script src="data/level-goals.js"></script>
+<script src="data/level-devices.js"></script>
+<script src="data/skill-ammo.js"></script>
+<script src="data/gd-raft.js"></script>
+<script src="data/assess.js"></script>
+<script src="data/bgm.js"></script>
+<script src="data/level-bgm.js"></script>
+<script src="data/chibi-anims.js"></script>
+<script src="data/skill-ops.js"></script>
+
+<script src="js/core/kit.js"></script>
+<script src="js/core/wiki.js"></script>
+<script src="js/core/stage.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/core/mode.js"></script>
+<script src="js/core/sfx.js"></script>
+<script src="js/core/net.js"></script>
+<script src="js/core/lansnap.js"></script>
+
+<script src="js/vendor/spine-canvas.js"></script>
+
+<script src="js/battle/projection.js"></script>
+<!-- 第 115 轮 · 3D 线：战场 3D 场景（?render3d=1 才启用；默认仍是 2D，逐帧可复现） -->
+<script src="js/battle/scene3d.js"></script>
+<script src="js/battle/anim.js"></script>
+<script src="js/battle/fx.js"></script>
+<script src="js/battle/formula.js"></script>
+<script src="js/battle/model.js"></script>
+<script src="js/battle/engine.js"></script>
+<script src="js/battle/render.js"></script>
+<script src="js/battle/hud.js"></script>
+<script src="js/battle/modes.js"></script>
+
+<script src="js/ui/common.js"></script>
+<script src="js/ui/home.js"></script>
+<script src="js/ui/stages.js"></script>
+<script src="js/ui/squad.js"></script>
+<script src="js/ui/manual.js"></script>
+<script src="js/ui/heat.js"></script>
+<script src="js/ui/room.js"></script>
+<script src="js/ui/match.js"></script>
+<script src="js/ui/prep.js"></script>
+<script src="js/ui/loading.js"></script>
+<script src="js/ui/battle-screen.js"></script>
+<script src="js/ui/result.js"></script>
+<script src="js/ui/lan.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>

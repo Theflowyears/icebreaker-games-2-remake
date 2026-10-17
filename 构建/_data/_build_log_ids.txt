@@ -1,0 +1,57 @@
+BUILD3 关卡53
+  -> F:\DSHtemporary\促融共竞复刻\游戏\gd\levels.js
+  -> F:\DSHtemporary\促融共竞复刻\游戏\data\gd-levels.js
+关卡 id 列表:
+  [act1multi_01]  12x9  waves=2  本局出怪=111
+  [act1multi_02]  12x8  waves=3  本局出怪=83
+  [act1multi_03]  12x8  waves=2  本局出怪=52
+  [act1multi_04]  13x9  waves=3  本局出怪=144
+  [act1multi_05]  13x8  waves=2  本局出怪=88
+  [act1multi_06]  13x9  waves=2  本局出怪=223
+  [act1multi_07]  13x9  waves=2  本局出怪=120
+  [act1multi_football]  13x9  waves=65  本局出怪=648
+  [act1multi_football_hard-01]  13x9  waves=55  本局出怪=624
+  [act1multi_fortress_01]  22x14  waves=43  本局出怪=256
+  [act1multi_fortress_02]  32x14  waves=52  本局出怪=290
+  [act1multi_fortress_hard-01]  19x23  waves=53  本局出怪=412
+  [act1multi_fortress_rm01]  26x16  waves=23  本局出怪=273
+  [act1multi_hard-01]  11x9  waves=12  本局出怪=255
+  [act1multi_hard-02]  13x9  waves=2  本局出怪=325
+  [act1multi_hard-03]  13x9  waves=3  本局出怪=165
+  [act1multi_rm01]  13x9  waves=2  本局出怪=142
+  [act1multi_rm02]  13x9  waves=2  本局出怪=90
+  [act1multi_rm03]  13x9  waves=3  本局出怪=27
+  [act1multi_rm04]  12x8  waves=2  本局出怪=104
+  [act1multi_rm05]  13x9  waves=3  本局出怪=53
+  [act1multi_rm06]  14x11  waves=2  本局出怪=76
+  [act1multi_rm07]  13x7  waves=2  本局出怪=188
+  [act1multi_tr01]  10x8  waves=3  本局出怪=21
+  [act1multi_tr02]  13x9  waves=3  本局出怪=11
+  [act1multi_tr03]  20x9  waves=6  本局出怪=15
+  [act2multi_01]  12x8  waves=2  本局出怪=101
+  [act2multi_02]  12x8  waves=3  本局出怪=153
+  [act2multi_03]  11x8  waves=2  本局出怪=45
+  [act2multi_04]  13x8  waves=2  本局出怪=135
+  [act2multi_05]  12x9  waves=2  本局出怪=38
+  [act2multi_06]  13x9  waves=2  本局出怪=51
+  [act2multi_07]  12x8  waves=2  本局出怪=145
+  [act2multi_08]  12x9  waves=3  本局出怪=64
+  [act2multi_09]  13x8  waves=2  本局出怪=55
+  [act2multi_10]  15x9  waves=2  本局出怪=82
+  [act2multi_fortress_01]  24x10  waves=11  本局出怪=206
+  [act2multi_fortress_02]  20x15  waves=15  本局出怪=232
+  [act2multi_fortress_rm01]  22x14  waves=43  本局出怪=253
+  [act2multi_fortress-hard-01]  27x12  waves=77  本局出怪=341
+  [act2multi_hard-01]  12x8  waves=2  本局出怪=53
+  [act2multi_hard-02]  12x9  waves=2  本局出怪=93
+  [act2multi_hard-03]  13x9  waves=2  本局出怪=140
+  [act2multi_raft_ex_basic]  40x40  waves=0  本局出怪=0
+  [act2multi_raft_hard_basic]  40x40  waves=0  本局出怪=0
+  [act2multi_raft_normal_basic]  40x40  waves=0  本局出怪=0
+  [act2multi_raft_tr_basic]  40x40  waves=0  本局出怪=0
+  [act2multi_rm01]  12x9  waves=2  本局出怪=102
+  [act2multi_rm02]  13x9  waves=2  本局出怪=98
+  [act2multi_rm03]  12x8  waves=3  本局出怪=80
+  [act2multi_rm04]  13x9  waves=3  本局出怪=145
+  [act2multi_tr01]  10x8  waves=3  本局出怪=21
+  [act2multi_tr03]  20x9  waves=6  本局出怪=15

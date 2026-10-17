@@ -1,0 +1,34 @@
+[
+  {
+    "name": "level_act2multi_raft_tr_end-l.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json",
+    "sha": "b0bb8cc05a04d264209a50a5c2d245f3ad79609d",
+    "size": 497636,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/b0bb8cc05a04d264209a50a5c2d245f3ad79609d",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/b0bb8cc05a04d264209a50a5c2d245f3ad79609d",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_end-l.json"
+    }
+  },
+  {
+    "name": "level_act2multi_raft_tr_start-r.json",
+    "path": "zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json",
+    "sha": "21e33df4683952c763b595293908606b6b501b9e",
+    "size": 509735,
+    "url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json?ref=master",
+    "html_url": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json",
+    "git_url": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/21e33df4683952c763b595293908606b6b501b9e",
+    "download_url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/contents/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json?ref=master",
+      "git": "https://api.github.com/repos/Kengxxiao/ArknightsGameData/git/blobs/21e33df4683952c763b595293908606b6b501b9e",
+      "html": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/levels/activities/act2multi/raftlevels/training/level_act2multi_raft_tr_start-r.json"
+    }
+  }
+]

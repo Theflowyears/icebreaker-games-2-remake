@@ -1,0 +1,1 @@
+{"name":"夜刀","id":"char_502_nblade","rarity":1,"class":"先锋","branch":"尖兵","pos":"近战位","trait":"能够阻挡两个敌人","nation":"罗德岛","coder":"Skade","cost":["7"],"block":"2","aspd":"1.05s","stats":{"e0":"1030","e0a":"232","e0d":"192","e0r":"0"},"skills":[],"talents":[{"name":"快速重新部署","cond":"30级","eff":"再部署时间-30秒"}]}

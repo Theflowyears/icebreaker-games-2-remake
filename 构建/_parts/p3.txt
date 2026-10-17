@@ -1,0 +1,325 @@
+
+  /* ---------------- 五、静态几何构建（换关/换图集才重建；相机移动完全不用重建） ----------------
+     这是 3D 化最直接的收益：2D 那条路每换一次相机就要把 1920×1080 的地面层重烤一遍
+     （跟随相机下 ~1.5ms/帧，漂航/堡垒跟随时每帧都在重建）；3D 的几何与相机无关，
+     一关只建一次，之后每帧只是把同一批三角形重新光栅化。 */
+
+  function dropGeom() {
+    var T = three();
+    for (var i = 0; i < G.geo.length; i++) {
+      try { G.geo[i].geometry.dispose(); } catch (e) { }
+    }
+    G.geo.length = 0;
+    if (G.devGroup && G.scene) { G.scene.remove(G.devGroup); }
+    G.devGroup = null; G.meshes.length = 0;
+    BUCKETS = {};
+  }
+
+  function finishBucket(B, T) {
+    if (!B.idx.length) return null;
+    var tex = texOf(B.src);
+    if (!tex) return null;
+    var g = new T.BufferGeometry();
+    g.setAttribute('position', new T.Float32BufferAttribute(B.pos, 3));
+    g.setAttribute('uv', new T.Float32BufferAttribute(B.uv, 2));
+    g.setAttribute('color', new T.Float32BufferAttribute(B.col, 3));
+    g.setIndex(B.idx);
+    g.computeBoundingSphere();
+    var m = new T.MeshBasicMaterial({
+      map: tex, vertexColors: true, side: T.DoubleSide,
+      transparent: false, depthTest: true, depthWrite: true, fog: false
+    });
+    var mesh = new T.Mesh(g, m);
+    mesh.frustumCulled = false;      // 一大块几何横跨整图，逐 mesh 外面自己算包围球意义不大
+    G.geo.push(mesh);
+    return mesh;
+  }
+
+  function buildTiles(renderer, b, I, A) {
+    var T = three(), W = b.W, H = b.H;
+    var theme = I.theme(b);
+    var bd = I.backdropMat(b), cf = I.cliffMat(b);
+    var notDrawn = (A.notDrawn || []);
+    var order = renderer.buildOrder(b);       // 远→近：与 2D 的画家顺序一致（透明面片依赖它）
+    var i, x, y, lv, c, spec, B, st;
+
+    /* 5.1 岛下底板平面（Y = -CLIFF_DEPTH，每格一块，贴 backdrop 每 4 格重复） */
+    var rg = renderer.planeRange(b);
+    var step = ((rg.x1 - rg.x0) * (rg.y1 - rg.y0) > 4000) ? 2 : 1;
+    var mat0 = bd && bd.v ? bd.v[0] : (bd && bd.rect);
+    var srcBd = A.sources[bd.s], rectBd = mat0;
+    var repW = rectBd[2] / PLANE_REPEAT, repH = rectBd[3] / PLANE_REPEAT;
+    var planeY = -CLIFF_DEPTH;
+    var bdW = srcBd ? srcBd.w : 2048, bdH = srcBd ? srcBd.h : 2048;
+    var B0 = bkt(bd.s);
+    for (y = rg.y0; y < rg.y1; y += step) {
+      for (x = rg.x0; x < rg.x1; x += step) {
+        var occ = I.planeDistAt(b, x + step / 2, y + step / 2);
+        var sh = PLANE_SHADE * I.planeOcc(occ);
+        if (sh < 0.01) continue;
+        var sx = rectBd[0] + (((x % PLANE_REPEAT) + PLANE_REPEAT) % PLANE_REPEAT) * repW;
+        var sy = rectBd[1] + (((y % PLANE_REPEAT) + PLANE_REPEAT) % PLANE_REPEAT) * repH;
+        var U0 = uvsOf([sx, sy, repW, repH], bdW, bdH, false);
+        var ax = x - W / 2, ax1 = ax + step, az = H / 2 - y, az1 = az - step;
+        pushQuad(B0, [[ax, planeY, az], [ax1, planeY, az], [ax1, planeY, az1], [ax, planeY, az1]],
+          U0, [sh, sh, sh]);
+      }
+    }
+
+    /* 5.2 逐格：顶面 / 高台侧壁 / 岛缘崖面 / 边界带 */
+    var CB = null;                                  // 边界带（forbidden/hole）暗面：单独一桶（无色贴图）
+    for (i = 0; i < order.length; i++) {
+      c = order[i]; x = c.x; y = c.y; lv = c.lv;
+      var key = c.key;
+      var isBand = I.band(key);
+      var drawn = I.drawn(b, x, y);
+      var top = HU * lv;
+      if (isBand || !drawn) {
+        /* 边界/洞：3D 里就是**没有地面**，看到的是 0.62 深的下沉底板。
+           这里在底板高度贴一层 38% 暗 + 描边（2D edgeBand 同口径），位置取真正的坑底。 */
+        var yb = planeY + 0.012;
+        if (!CB) CB = { pos: [], col: [], idx: [], uv: [] };
+        var bx0 = x - W / 2, bx1 = bx0 + 1, bz0 = H / 2 - y, bz1 = bz0 - 1;
+        var base2 = CB.pos.length / 3;
+        var bc = isBand ? 0.38 : 0.30;
+        var P4 = [[bx0, yb, bz0], [bx1, yb, bz0], [bx1, yb, bz1], [bx0, yb, bz1]];
+        for (var q = 0; q < 4; q++) {
+          CB.pos.push(P4[q][0], P4[q][1], P4[q][2]);
+          CB.col.push(0, 0, 0, bc);
+          CB.uv.push(0, 0);
+        }
+        CB.idx.push(base2, base2 + 1, base2 + 2, base2, base2 + 2, base2 + 3);
+        continue;
+      }
+      spec = renderer.tileSpec(x, y);
+      if (!spec) continue;
+      st = A.sources[spec.img]; if (!st) continue;
+      B = bkt(spec.img);
+      var tint = spec.tint ? hex2rgb(spec.tint) : [1, 1, 1];
+      var shl = (lv === 1) ? 1.0 : TILE_DARK;      // lv1 的提亮由下面 5.4 的白色面片负责（同 2D）
+      var col = [tint[0] * shl, tint[1] * shl, tint[2] * shl];
+      pushTileTop(B, W, H, x, y, lv, uvsOf(spec.rect, st.w, st.h, spec.flip), col);
+      G.tiles++;
+
+      /* 5.2b 高台侧壁（南/东/西；邻格同高或更高就没有露出来的面） */
+      if (lv === 1) {
+        var st2 = A.tiles[key];
+        var sideSrc = (st2 && st2.side) ? (st2.sideS || st2.s) : spec.img;
+        var sideRect = (st2 && st2.side) ? st2.side : spec.rect;
+        var ss = A.sources[sideSrc];
+        if (ss) {
+          var SB = bkt(sideSrc);
+          var Su = uvsOf(sideRect, ss.w, ss.h, false);
+          pushSides(SB, W, H, x, y, 0, 1, Su, col, function (dx, dy) {
+            var nb = (b.grid[y + dy] || [])[x + dx];
+            return (nb && nb[1]) ? 1 : 0;
+          });
+          G.cliffs++;
+        }
+      }
+
+      /* 5.2c 岛缘崖面：往"没有已画格"的方向从 Y=0 往下 0.62 */
+      if (cf && cf.v && !I.band(key)) {
+        var cs = A.sources[cf.s];
+        if (cs) {
+          var B2 = bkt(cf.s), Cu = uvsOf(cf.v[0], cs.w, cs.h, false);
+          pushCliff(B2, W, H, x, y, Cu, function (dx, dy) { return I.drawn(b, x + dx, y + dy); });
+        }
+      }
+    }
+
+    /* 5.3 高台落影：低地顶面上一条 0.34 格的渐变暗带（顶点 alpha，两段近似 3 档渐变） */
+    var DEC = null;
+    if (!I.hlShadowOff()) {
+      for (i = 0; i < order.length; i++) {
+        c = order[i]; if (c.lv !== 1) continue;
+        if (I.band(c.key)) continue;
+        for (var k = 0; k < 3; k++) {
+          var D = HL_DIRS[k];
+          var nb = (b.grid[c.y + D.dy] || [])[c.x + D.dx];
+          if (!nb || nb[1]) continue;
+          if (I.band(nb[0])) continue;
+          if (!DEC) DEC = { pos: [], col: [], idx: [], uv: [] };
+          pushShadowDecal(DEC, W, H, c.x, c.y, D);
+          G.decals++;
+        }
+      }
+    }
+
+    /* 5.4 lv1 顶面提亮（2D drawMap 的 rgba(255,255,255,.15)，改成 3D 面片 → 近处物件能挡住它） */
+    var HI = null;
+    for (i = 0; i < order.length; i++) {
+      c = order[i]; if (c.lv !== 1) continue;
+      if (I.band(c.key) || !I.drawn(b, c.x, c.y)) continue;
+      if (!HI) HI = { pos: [], col: [], idx: [], uv: [] };
+      var yy = HU * 1 + 0.006;
+      var hx0 = c.x - W / 2, hx1 = hx0 + 1, hz0 = H / 2 - c.y, hz1 = hz0 - 1;
+      pushQuad4(HI, [[hx0, yy, hz0], [hx1, yy, hz0], [hx1, yy, hz1], [hx0, yy, hz1]], 0.15);
+    }
+    G.hiGroup = mkOverlay(HI, 0xffffff);
+    if (G.hiGroup) G.hiGroup.renderOrder = 3;
+
+    /* 5.5 格线（每格一圈；边界格用淡白线，其余用淡黑线 —— 与 2D drawMap 同口径） */
+    var LINE_A = { pos: [], col: [], idx: [] }, LINE_B = { pos: [], col: [], idx: [] };
+    for (i = 0; i < order.length; i++) {
+      c = order[i];
+      var isBd = I.band(c.key);
+      var L = isBd ? LINE_B : LINE_A;
+      var ly = HU * c.lv + 0.010;
+      var lx0 = c.x - W / 2, lx1 = lx0 + 1, lz0 = H / 2 - c.y, lz1 = lz0 - 1;
+      var seg = [[lx0, lz0, lx1, lz0], [lx1, lz0, lx1, lz1], [lx1, lz1, lx0, lz1], [lx0, lz1, lx0, lz0]];
+      for (var s2 = 0; s2 < 4; s2++) {
+        var b0 = L.pos.length / 3;
+        L.pos.push(seg[s2][0], ly, seg[s2][1], seg[s2][2], ly, seg[s2][3]);
+        L.col.push(0, 0, 0, 0, 0, 0);
+        L.idx.push(b0, b0 + 1);
+      }
+    }
+    G.lineA = mkLines(LINE_A, 0x000000, 0.28, 1);
+    G.lineB = mkLines(LINE_B, 0x1a1a1a, 0.18, 1);
+    G.lines = (LINE_A.idx.length + LINE_B.idx.length) / 2;
+
+    /* 5.6 边界带描边（只在与非边界格相邻的那条边上画） */
+    var EG = { pos: [], col: [], idx: [] };
+    for (i = 0; i < order.length; i++) {
+      c = order[i];
+      if (!I.band(c.key)) continue;
+      var gy2 = planeY + 0.016;
+      var ex0 = c.x - W / 2, ex1 = ex0 + 1, ez0 = H / 2 - c.y, ez1 = ez0 - 1;
+      var edges = [
+        [I.bandAt(b, c.x, c.y - 1), ex0, ez0, ex1, ez0],
+        [I.bandAt(b, c.x + 1, c.y), ex1, ez0, ex1, ez1],
+        [I.bandAt(b, c.x, c.y + 1), ex1, ez1, ex0, ez1],
+        [I.bandAt(b, c.x - 1, c.y), ex0, ez1, ex0, ez0]
+      ];
+      for (var e2 = 0; e2 < 4; e2++) {
+        if (edges[e2][0]) continue;
+        var c0 = EG.pos.length / 3;
+        EG.pos.push(edges[e2][1], gy2, edges[e2][2], edges[e2][3], gy2, edges[e2][4]);
+        EG.col.push(0, 0, 0, 0, 0, 0);
+        EG.idx.push(c0, c0 + 1);
+      }
+    }
+    G.edgeL = mkLines(EG, 0x000000, 0.42, 2);
+
+    G.bandGroup = mkOverlay(CB, 0x000000);
+    if (G.bandGroup) G.bandGroup.renderOrder = 1;
+    G.decalGroup = mkOverlay(DEC, 0x000000, true);
+    if (G.decalGroup) G.decalGroup.renderOrder = 2;
+  }
+
+  /* 高台落影的三个可见方向（与 render.js paintHighlandShadow 的 DIRS 同向） */
+  var HL_DIRS = [
+    { dx: 0, dy: -1, a: [0, 0], bq: [1, 0], ao: [0, -HL_SHADOW], bo: [1, -HL_SHADOW] },
+    { dx: 1, dy: 0, a: [1, 0], bq: [1, 1], ao: [1 + HL_SHADOW, 0], bo: [1 + HL_SHADOW, 1] },
+    { dx: -1, dy: 0, a: [0, 0], bq: [0, 1], ao: [-HL_SHADOW, 0], bo: [-HL_SHADOW, 1] }
+  ];
+
+  /** 一条 0.34 格的渐变暗带：两段四边形，alpha 0.34 → 0.14 → 0 */
+  function pushShadowDecal(D, W, H, x, y, dir) {
+    var yy = HU * 0 + 0.008;
+    function pt(p) { return [x + p[0] - W / 2, yy, H / 2 - (y + p[1])]; }
+    var a0 = pt(dir.a), b0 = pt(dir.bq), a1 = pt(dir.ao), b1 = pt(dir.bo);
+    var mid = function (p, q2) { return [(p[0] + q2[0]) / 2, (p[1] + q2[1]) / 2, (p[2] + q2[2]) / 2]; };
+    var m0 = mid(a0, a1), m1 = mid(b0, b1);
+    quadA(D, [a0, b0, m1, m0], [0.34, 0.34, 0.14, 0.14]);
+    quadA(D, [m0, m1, b1, a1], [0.14, 0.14, 0, 0]);
+  }
+  function quadA(D, P, A) {
+    var base = D.pos.length / 3, i;
+    for (i = 0; i < 4; i++) {
+      D.pos.push(P[i][0], P[i][1], P[i][2]);
+      D.col.push(0, 0, 0, A[i]);
+      D.uv.push(0, 0);
+    }
+    D.idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
+  }
+  function pushQuad4(D, P, a) {
+    var base = D.pos.length / 3, i;
+    for (i = 0; i < 4; i++) {
+      D.pos.push(P[i][0], P[i][1], P[i][2]);
+      D.col.push(1, 1, 1, a);
+      D.uv.push(0, 0);
+    }
+    D.idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
+  }
+
+  /** 半透明覆盖层（黑/白，顶点 alpha；**预乘混合**：src=One, dst=1-srcA → 与 Canvas2D 的 source-over 同解） */
+  function mkOverlay(D, color, isShadow) {
+    var T = three();
+    if (!D || !D.idx.length) return null;
+    var g = new T.BufferGeometry();
+    g.setAttribute('position', new T.Float32BufferAttribute(D.pos, 3));
+    g.setAttribute('color', new T.Float32BufferAttribute(D.col, 4));
+    g.setAttribute('uv', new T.Float32BufferAttribute(D.uv, 2));
+    g.setIndex(D.idx);
+    g.computeBoundingSphere();
+    var m = new T.MeshBasicMaterial({
+      color: color, vertexColors: true, transparent: true,
+      depthTest: true, depthWrite: false, side: T.DoubleSide, fog: false,
+      blending: T.CustomBlending, blendSrc: T.OneFactor,
+      blendDst: T.OneMinusSrcAlphaFactor, blendEquation: T.AddEquation
+    });
+    var mesh = new T.Mesh(g, m);
+    mesh.frustumCulled = false;
+    G.geo.push(mesh);
+    return mesh;
+  }
+  function mkLines(D, color, opacity, order) {
+    var T = three();
+    if (!D || !D.idx.length) return null;
+    var g = new T.BufferGeometry();
+    g.setAttribute('position', new T.Float32BufferAttribute(D.pos, 3));
+    g.setIndex(D.idx);
+    g.computeBoundingSphere();
+    var m = new T.LineBasicMaterial({
+      color: color, transparent: true, opacity: 1,
+      depthTest: true, depthWrite: false, fog: false,
+      blending: T.CustomBlending, blendSrc: T.OneFactor,
+      blendDst: T.OneMinusSrcAlphaFactor, blendEquation: T.AddEquation
+    });
+    /* 预乘：颜色要**预先乘上 alpha**，这样预乘混合的结果与 Canvas2D 的 source-over 完全一致 */
+    m.color.setRGB(color === 0x000000 ? 0 : (opacity * 1), color === 0x000000 ? 0 : (opacity * 1),
+      color === 0x000000 ? 0 : (opacity * 1));
+    if (color === 0x000000) { m.opacity = 1; m.blending = T.NormalBlending; m.color.setRGB(0, 0, 0); }
+    else { m.opacity = 1; }
+    var line = new T.LineSegments(g, m);
+    line.frustumCulled = false;
+    line.renderOrder = order;
+    G.geo.push(line);
+    return line;
+  }
+
+  /** 高台侧壁（南/东/西三面，从顶面拉到 Y=0） */
+  function pushSides(B, W, H, x, y, lvTop, lvBase, U, col, nLv) {
+    var yt = HU * lvTop, yb = HU * lvBase;
+    var x0 = x - W / 2, x1 = x0 + 1, z0 = H / 2 - y, z1 = z0 - 1;
+    var F = [
+      { dx: 0, dy: -1, P: [[x0, yt, z0], [x1, yt, z0], [x1, yb, z0], [x0, yb, z0]] },
+      { dx: 1, dy: 0, P: [[x1, yt, z0], [x1, yt, z1], [x1, yb, z1], [x1, yb, z0]] },
+      { dx: -1, dy: 0, P: [[x0, yt, z1], [x0, yt, z0], [x0, yb, z0], [x0, yb, z1]] }
+    ];
+    for (var i = 0; i < 3; i++) {
+      if (nLv(F[i].dx, F[i].dy) >= lvTop) continue;
+      pushQuad(B, F[i].P, U, col);
+    }
+  }
+  /** 岛缘崖面（从 Y=0 拉到 -CLIFF_DEPTH；S 0.84 / E·W 0.52，与 2D drawIslandCliff 同明暗） */
+  function pushCliff(B, W, H, x, y, U, drawn) {
+    var x0 = x - W / 2, x1 = x0 + 1, z0 = H / 2 - y, z1 = z0 - 1, yt = 0, yb = -CLIFF_DEPTH;
+    var F = [
+      { dx: 0, dy: -1, sh: 0.84, P: [[x0, yt, z0], [x1, yt, z0], [x1, yb, z0], [x0, yb, z0]] },
+      { dx: 1, dy: 0, sh: 0.52, P: [[x1, yt, z0], [x1, yt, z1], [x1, yb, z1], [x1, yb, z0]] },
+      { dx: -1, dy: 0, sh: 0.52, P: [[x0, yt, z1], [x0, yt, z0], [x0, yb, z0], [x0, yb, z1]] }
+    ];
+    for (var i = 0; i < 3; i++) {
+      if (drawn(F[i].dx, F[i].dy)) continue;
+      pushQuad(B, F[i].P, U, [F[i].sh, F[i].sh, F[i].sh]);
+    }
+  }
+  function hex2rgb(h) {
+    var s = String(h || '#ffffff').replace('#', '');
+    if (s.length === 3) s = s[0] + s[0] + s[1] + s[1] + s[2] + s[2];
+    var n = parseInt(s, 16) || 0;
+    return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+  }

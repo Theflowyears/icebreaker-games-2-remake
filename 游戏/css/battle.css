@@ -1,0 +1,363 @@
+
+.hud{position:absolute;inset:0;pointer-events:none;z-index:10;font-variant-numeric:tabular-nums}
+.hud>*{pointer-events:auto}
+
+
+.hud-gear{position:absolute;left:24px;top:18px;width:78px;height:78px;background:none;border:0;cursor:pointer;padding:0;
+  display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7))}
+.hud-gear img{width:62px;height:62px;object-fit:contain}
+.hud-gear:hover{transform:scale(1.06)}
+.hud-ping{position:absolute;left:120px;top:34px;color:#8fe36a;font-size:17px;text-shadow:0 1px 6px #000}
+
+
+.hud-topbar{position:absolute;left:540px;top:14px;width:1100px;height:96px;display:flex;align-items:flex-start}
+.hud-side{display:flex;align-items:center;gap:8px;height:56px;padding:0 16px;background:rgba(24,22,24,.78);
+  min-width:118px}
+.hud-side.a{background:linear-gradient(90deg,rgba(127,233,255,.30) 0%,rgba(12,16,21,.88) 62%)}
+.hud-side.b{background:linear-gradient(270deg,rgba(95,227,208,.30) 0%,rgba(12,16,21,.88) 62%);
+  justify-content:flex-end}
+.hud-side .hero{width:34px;height:34px;background:no-repeat center/contain;display:block}
+.hud-side.a .hero,.hud-side.b .hero{background-image:url(../assets/ui/multi/human.png)}
+.hud-side.a .hero{filter:hue-rotate(190deg) saturate(1.5) brightness(1.2)}
+.hud-side.b .hero{filter:hue-rotate(90deg) saturate(1.4) brightness(1.1)}
+.hud-side .num{font-size:30px;color:#fff;line-height:1}
+.hud-side.dead{opacity:.42}
+.hud-mid{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.hud-row1{height:56px;background:rgba(24,22,24,.78);display:flex;align-items:center;padding:0 12px;position:relative}
+.hud-stage{background:#3a3a3a;color:#fff;font-size:21px;letter-spacing:.06em;padding:6px 30px;font-weight:700}
+.hud-stage.p2{background:var(--ef-bad,#d63b2f)}
+.hud-stage.cleared::after{content:'\2714';margin-left:10px;color:#fff}
+.hud-mini{position:absolute;left:50%;top:-13px;transform:translateX(-50%);font-size:8px;letter-spacing:.14em;
+  color:rgba(255,255,255,.55);white-space:nowrap}
+.hud-kill{margin-left:auto;color:#fff;font-size:30px;display:flex;align-items:baseline;gap:2px}
+.hud-kill span{font-size:22px;color:rgba(255,255,255,.7)}
+.hud-row2{height:44px;background:rgba(24,22,24,.62);display:flex;align-items:center;gap:22px;padding:0 18px;
+  border-top:1px solid rgba(255,255,255,.10)}
+.hud-timer{font-size:25px;color:#fff;letter-spacing:.06em}
+.hud-mission{font-size:17px;color:rgba(255,255,255,.82);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* 倍速灯：跟着倍速按钮走（按钮现在在 right:174，见下） */
+.hud-speedlights{position:absolute;right:212px;top:106px;display:flex;gap:5px}
+.hud-speedlights i{width:22px;height:5px;background:rgba(255,255,255,.25);display:block}
+.hud-speedlights i.me.on{background:#2e9be8}
+.hud-speedlights i.mate.on{background:#12c79b}
+
+
+/* 右上：倍速 + 暂停。官方 02 §3.3 实测（1920×1080）1X 面板 x1634..1728、暂停面板 x1747..1868，
+   即**暂停在倍速右侧**、两者都贴右上角；官方 03 §1.4 把「暂停」列为关卡 HUD 固定元素。 */
+.hud-speed{position:absolute;right:190px;top:16px;width:96px;height:82px;background:rgba(24,22,24,.72);
+  border:0;cursor:pointer;transform:skewX(-8deg);padding:0;display:flex;align-items:center;justify-content:center}
+.hud-speed img{width:64px;height:64px;object-fit:contain;transform:skewX(8deg)}
+.hud-speed:hover{background:rgba(40,38,40,.82)}
+.hud-speed.on{box-shadow:inset 0 0 0 2px rgba(255,210,0,.55)}
+.hud-pausebtn{position:absolute;right:30px;top:16px;width:130px;height:82px;background:rgba(24,22,24,.72);
+  border:0;cursor:pointer;transform:skewX(-8deg);padding:0;display:flex;align-items:center;justify-content:center;gap:14px}
+.hud-pausebtn i{width:20px;height:54px;background:#fff;display:block;transform:skewX(8deg)}
+.hud-pausebtn:hover{background:rgba(40,38,40,.82)}
+.hud-pausebtn.on{background:rgba(30,52,62,.95);box-shadow:inset 0 0 0 1px var(--ef-hud-cyan,#7fe9ff)}
+.hud-pausebtn.on i{background:#fff}
+.hud-speedhint{position:absolute;right:30px;top:112px;background:#1fb894;color:#fff;font-size:16px;padding:7px 18px;
+  border-radius:2px;box-shadow:0 3px 12px rgba(0,0,0,.4)}
+/* 阵地足球的官方比分条（文档 03 §7.2「顶部显示 我方 VS 敌方」） */
+.hud-modescore{font-family:inherit}
+.hud-reqcost{position:absolute;right:80px;top:576px;display:flex;align-items:center;gap:12px;background:none;border:0;
+  cursor:pointer;font-family:inherit;padding:0}
+.hud-reqcost .ic{width:52px;height:52px;background:#2e9be8;color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:28px;font-weight:700}
+.hud-reqcost b{display:block;color:#fff;font-size:22px;text-align:left;text-shadow:0 2px 6px #000}
+.hud-reqcost i{display:block;color:#fff;font-size:15px;font-style:normal;text-shadow:0 2px 6px #000}
+.hud-reqcost.off{opacity:.4;cursor:not-allowed}
+
+
+.hud-cost{position:absolute;right:38px;bottom:212px;text-align:right}
+.hud-cost .line{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.hud-cost .diamond{width:42px;height:42px;background:no-repeat center/contain;display:block}
+.hud-cost .num{font-size:62px;color:#fff;line-height:1;text-shadow:0 3px 10px rgba(0,0,0,.85)}
+.hud-cost .num.max{color:var(--ef-hud-cyan,#7fe9ff)}
+.hud-cost .maxflag{position:absolute;right:0;bottom:-2px;font-size:13px;color:var(--ef-hud-cyan,#7fe9ff);letter-spacing:.12em}
+.hud-cost .track{height:9px;background:rgba(255,255,255,.24);margin:6px 0 10px auto;width:250px;position:relative}
+.hud-cost .track>i{position:absolute;left:0;top:0;bottom:0;background:#fff}
+.hud-cost .left{font-size:19px;color:#fff;text-shadow:0 2px 6px #000;background:rgba(0,0,0,.42);padding:3px 10px;display:inline-block}
+.hud-cost .left b{color:#fff}
+/* 官方 D_p02 截图里就是「剩余可放置角色 0 / 4」——为 0 时必须显示（原来整块被 display:none 藏掉） */
+.hud-cost .left.zero{background:rgba(168,39,31,.82)}
+.hud-cost .left.zero b{color:#ff9a9a}
+
+
+.hud-mark{position:absolute;left:18px;bottom:22px;width:126px;height:126px;background:rgba(10,10,12,.55);
+  border:2px solid rgba(255,255,255,.22);color:#fff;font-family:inherit;cursor:grab;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.hud-mark .ic{font-size:34px;color:var(--ef-hud-cyan,#7fe9ff)}
+.hud-mark .t{font-size:16px}
+.hud-mark:hover{background:rgba(24,183,240,.25)}
+
+
+.hud-deck{position:absolute;left:0;right:0;bottom:0;height:212px;display:flex;align-items:flex-end;
+  justify-content:center;gap:8px;padding-bottom:2px}
+.hud-bcard{position:relative;width:176px;height:206px;background:#101012;overflow:hidden;cursor:grab;
+  box-shadow:0 -4px 16px rgba(0,0,0,.5)}
+.hud-bcard .top{position:absolute;left:0;right:0;top:0;height:5px}
+.hud-bcard .art{position:absolute;inset:0;background-size:cover;background-position:50% 12%}
+.hud-bcard .profbox{position:absolute;left:0;top:0;width:52px;height:44px;background:#e9e9e9;
+  display:flex;align-items:center;justify-content:center}
+.hud-bcard .profbox img{width:30px;height:30px;object-fit:contain;mix-blend-mode:multiply}
+.hud-bcard .costbox{position:absolute;left:52px;top:0;right:0;height:44px;background:rgba(0,0,0,.62);
+  display:flex;align-items:center;justify-content:flex-end;padding-right:14px}
+.hud-bcard .cost{font-size:38px;color:#fff;line-height:1;font-weight:500}
+.hud-bcard .costd{position:absolute;left:50%;top:-10px;transform:translateX(-50%);width:26px;height:24px;
+  background:no-repeat center/contain;z-index:3}
+.hud-bcard .dim{position:absolute;inset:0;background:rgba(0,0,0,.66)}
+.hud-bcard .cdnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:44px;color:#fff;z-index:4}
+.hud-bcard .status{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--ef-hud-mint,#5fe3d0)}
+.hud-bcard .nm{position:absolute;left:0;right:0;bottom:4px;padding:14px 4px 3px;text-align:center;
+  background:linear-gradient(0deg,rgba(0,0,0,.92) 40%,transparent);color:#fff;font-size:14px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 3px #000}
+.hud-bcard.cant .cost{color:#ff7b7b}
+.hud-bcard.sel{outline:3px solid #fff;outline-offset:-3px}
+.hud-bcard.dragging{opacity:.5}
+.hud-item{position:absolute;left:170px;bottom:26px}
+.hud-item .ibox{background:rgba(10,10,12,.62);border:2px solid rgba(255,255,255,.25);padding:8px 14px;color:#fff;
+  display:flex;align-items:center;gap:10px;cursor:grab;font-size:15px}
+.hud-item .icost{color:var(--ef-hud-mint,#5fe3d0);font-weight:700}
+.hud-item.cant{opacity:.5}
+
+
+.hud-pause{position:absolute;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55)}
+.hud-pause .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.25}
+.hud-pause .pbox{position:relative;background:rgba(18,17,18,.94);border:1px solid rgba(255,255,255,.2);
+  padding:30px 44px;min-width:520px;display:flex;flex-direction:column;gap:18px}
+.hud-pause .ptitle{font-size:30px;letter-spacing:.3em;color:#fff;text-align:center}
+.hud-pause .prow{display:flex;align-items:center;justify-content:space-between;color:#ddd;font-size:19px}
+.hud-pause .pseg{display:flex}
+.hud-pause .pseg button{background:#2a2a2c;color:#ccc;border:1px solid #3a3a3c;font-family:inherit;font-size:18px;
+  padding:8px 22px;cursor:pointer}
+.hud-pause .pseg button.on,.hud-pause .pseg button:hover{background:var(--ef-hud-cyan,#7fe9ff);color:#04161c;border-color:var(--ef-hud-cyan,#7fe9ff);font-weight:700}
+.hud-pause .ptog{background:#2a2a2c;color:#ccc;border:1px solid #3a3a3c;font-family:inherit;font-size:18px;padding:8px 22px;cursor:pointer}
+.hud-pause .pbtns{display:flex;gap:12px;margin-top:8px}
+.hud-pause .pbtns .ak-btn{flex:1}
+
+
+/* 身份卡（开场「双方选手入场 / 确认身份专项」）
+   第 113 轮（用户口径第 6 轮 1「弹关卡名称和目标那个界面有一层白纱笼罩，清楚一下」）：
+   原来这里是**整屏 rgba(0,0,0,.45) 暗罩 + 一张半透明卡** —— 实测（同一关卡、同一帧，
+   把这一层 display:none 前后逐像素比对）整屏平均亮度 45→26，也就是战场被压暗 42%，
+   玻璃质感的卡片再叠上去，整幅画面就成了一片发灰的薄纱，地图与单位全糊掉。
+   现在：整屏不铺任何色罩（background:transparent），可读性交给卡片自身的不透明底
+   （.idp 的 linear-gradient 已到 .88）+ 标题的 text-shadow。战场保持原亮度。 */
+.hud-identity{position:absolute;inset:0;z-index:36;display:none;align-items:center;justify-content:center;
+  flex-direction:column;gap:26px;background:transparent}
+.hud-identity.on{display:flex}
+.idtitle{text-align:center;color:#fff}
+.idtitle b{font-size:38px;display:block;letter-spacing:.06em;text-shadow:0 3px 14px #000}
+.idtitle i{font-size:14px;letter-spacing:.34em;color:rgba(255,255,255,.75);font-style:normal}
+/* 卡片外发光替代整屏暗罩：让「这是开场演出」这件事靠卡片的对比度表达，不靠压暗全屏 */
+.idbar{display:flex;width:1460px;height:212px;
+  filter:drop-shadow(0 18px 44px rgba(0,0,0,.62))}
+.idp{flex:1;display:flex;align-items:center;gap:26px;padding:0 34px;position:relative;overflow:hidden}
+.idp.a{background:linear-gradient(90deg,rgba(127,233,255,.28),rgba(12,16,21,.88) 72%);box-shadow:inset 6px 0 0 0 var(--ef-hud-cyan,#7fe9ff)}
+.idp.b{background:linear-gradient(270deg,rgba(95,227,208,.28),rgba(12,16,21,.88) 72%);flex-direction:row-reverse;
+  box-shadow:inset -6px 0 0 0 var(--ef-hud-mint,#5fe3d0)}
+.idp .badge{width:104px;height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:#fff;gap:6px}
+.idp .badge .ring{width:40px;height:40px;border:5px solid #fff;border-radius:50%}
+.idp .badge span{font-size:12px;letter-spacing:.16em}
+.idp .mid{display:flex;flex-direction:column}
+.idp .mid i{font-style:normal;font-size:19px;color:rgba(255,255,255,.85)}
+.idp .mid b{font-size:46px;color:#fff}
+.idp .fig{width:120px;height:150px;margin-left:auto;
+  clip-path:polygon(50% 0,68% 12%,68% 34%,88% 46%,88% 100%,12% 100%,12% 46%,32% 34%,32% 12%)}
+.idp.b .fig{margin-left:0;margin-right:auto}
+
+
+.hud-taskcard{position:absolute;left:412px;top:322px;width:1120px;height:248px;z-index:34;display:none}
+.hud-taskcard.on{display:block;animation:akIn .3s ease both}
+.hud-taskcard .tc{position:absolute;inset:0;background:var(--ef-hud-bg-2,rgba(12,16,21,.94));display:flex;align-items:center;gap:26px;
+  padding:0 40px;border-left:6px solid var(--ef-hud-cyan,#7fe9ff)}
+.hud-taskcard .tc-logo{width:96px;height:96px;background:var(--ef-hud-cyan,#7fe9ff);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.hud-taskcard .tc-live{font-size:14px;letter-spacing:.3em;color:#cfcfcf;margin-top:8px;text-align:center}
+.hud-taskcard .tc-right{flex:1 1 auto}
+.hud-taskcard .tc-stage{display:inline-block;background:rgba(127,233,255,.16);color:var(--ef-hud-cyan,#7fe9ff);
+  border:1px solid var(--ef-hud-line,rgba(127,233,255,.34));font-size:17px;padding:4px 20px;letter-spacing:.1em;font-weight:700}
+.hud-taskcard .tc-type{font-size:52px;color:#fff;font-weight:800;margin-top:8px}
+.hud-taskcard .tc-objs{margin-top:8px;display:flex;flex-direction:column;gap:4px}
+.hud-taskcard .tc-obj{display:flex;align-items:center;gap:12px;color:#fff;font-size:23px}
+.hud-taskcard .tc-obj .orb{width:26px;height:26px;border-radius:50%;
+  background:conic-gradient(#fff 0 25%,var(--ef-hud-mint,#5fe3d0) 0 50%,#fff 0 75%,var(--ef-hud-mint,#5fe3d0) 0)}
+.hud-taskcard .tc-marquee{position:absolute;left:0;right:0;bottom:0;height:26px;overflow:hidden;
+  background:rgba(255,255,255,.06);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.3em;white-space:nowrap;
+  display:flex;align-items:center;padding-left:12px}
+
+
+.hud-rest{position:absolute;left:0;right:0;top:131px;height:126px;z-index:35;display:none;
+  background:rgba(18,17,18,.80);align-items:center;justify-content:center}
+.hud-rest.on{display:flex}
+.hud-rest .rstbar{display:flex;align-items:center;gap:44px;width:100%;justify-content:center}
+.hud-rest .rside{color:rgba(255,255,255,.72);font-size:18px;display:flex;align-items:center;gap:8px}
+.hud-rest .rside.right{flex-direction:row-reverse}
+.hud-rest .dots{color:var(--ef-hud-cyan,#7fe9ff);font-size:24px;letter-spacing:3px}
+.hud-rest .rmid{display:flex;flex-direction:column;align-items:center;gap:2px}
+.hud-rest .rnum{font-size:52px;color:#fff;line-height:1}
+.hud-rest .rlabel{font-size:16px;color:rgba(255,255,255,.8)}
+.hud-rest .rskip{margin-top:4px;background:var(--ef-hud-cyan,#7fe9ff);color:#04161c;
+  border:1px solid var(--ef-hud-line,rgba(127,233,255,.34));border-radius:0;font-family:inherit;font-weight:700;
+  font-size:17px;padding:6px 26px;cursor:pointer}
+.hud-rest .rskip:hover{background:#a7f1ff}
+
+
+.hud-done{position:absolute;left:0;right:0;top:300px;height:340px;z-index:38;display:flex;align-items:center;
+  justify-content:center}
+.hud-done img{width:1140px;height:auto;filter:drop-shadow(0 10px 40px rgba(0,0,0,.6))}
+.hud-done.on{animation:akIn .35s ease both}
+
+
+.hud-toasts{position:absolute;left:50%;top:190px;transform:translateX(-50%);display:flex;flex-direction:column;
+  gap:6px;align-items:flex-start;z-index:35}
+.htoast{background:var(--ef-hud-bg-2,rgba(12,16,21,.94));border-left:4px solid var(--ef-hud-cyan,#7fe9ff);
+  border-top:1px solid var(--ef-hud-line-2,rgba(127,233,255,.18));color:#fff;font-size:17px;padding:6px 18px;
+  transition:opacity .4s}
+.htoast.out{opacity:0}
+
+
+#battleCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.battleRoot{position:absolute;inset:0;background:#0a0a0b;overflow:hidden}
+.battleRoot .vignette{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 100% at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+
+
+/* 干员技能按钮（官方样式：菱形框 + 技能图标 + 技力环 + READY）
+   菱形用 clip-path 两层叠加做描边，避免 rotate 把图标一起转歪
+
+   —— 第五轮B线 · 用户口径：「干员技能好的那个标志图标，不需要外面那一圈圆形，
+      有黄色标志就好了，然后标志是在头顶的！」 ——
+   · 去圆环：就绪态整圈技力环（conic-gradient 满格）就是那圈黄圆，隐藏掉（.skbtn.ready .ring）；
+     未就绪时保留技力环 —— 那是冷却进度，不是「就绪标志」。
+   · 移到头顶：JS（battle-screen.js 第 98 轮布局）只设 left/top 与 transform:scale(k)，
+     transform-origin 是「0 100%」（盒子左下角）。所以**不动盒子的 left/top**、
+     改成把盒子里的每一层（::before / ::after / .ic / .ring / .lb）整体向左上平移
+     —— 平移量在盒子内部，会被 scale(k) 一起放大，于是「抬多高」自动与格距 T 成正比
+     （不受堡垒小图 / 大图缩放影响）。
+     推导（k = S/62 = 0.7T/62，未触到 22/62 上下限时）：把菱形中心抬到干员头顶上方，
+     需要局部位移 lift = 1.42T/k ≈ 125px、水平对中 shift = 31 + 0.42T/k ≈ 68px，
+     两者都是与 T 无关的常数 —— 正是这里写死的两个值。
+   · 点击区：盒子本体 pointer-events:none!important（它已经被空出来了），
+     各层 pointer-events:auto —— 点黄色菱形即命中按钮，不会点到空地。 */
+.skbtn{--sk-lift:125px;--sk-shift:68px;
+  position:absolute;width:62px;height:62px;padding:0;border:0;background:none;
+  transform:translate(-50%,-50%);pointer-events:none!important;cursor:pointer;overflow:visible;
+  filter:drop-shadow(0 4px 12px rgba(0,0,0,.85))}
+.skbtn::before,.skbtn::after{content:'';position:absolute;z-index:0;pointer-events:auto;
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);transition:background .15s}
+.skbtn::before{top:calc(1px - var(--sk-lift));right:calc(1px + var(--sk-shift));
+  bottom:calc(1px + var(--sk-lift));left:calc(1px - var(--sk-shift));background:rgba(186,194,206,.8)}
+.skbtn::after{top:calc(4px - var(--sk-lift));right:calc(4px + var(--sk-shift));
+  bottom:calc(4px + var(--sk-lift));left:calc(4px - var(--sk-shift));
+  background:linear-gradient(160deg,#33333a,#0b0b0e)}
+.skbtn .ic{position:absolute;z-index:1;pointer-events:auto;
+  top:calc(7px - var(--sk-lift));right:calc(7px + var(--sk-shift));
+  bottom:calc(7px + var(--sk-lift));left:calc(7px - var(--sk-shift));
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+  background:50% 50%/cover no-repeat #14141a;filter:brightness(.62) saturate(.65);
+  transition:filter .15s}
+.skbtn .ring{position:absolute;z-index:2;border-radius:50%;pointer-events:auto;
+  top:calc(-3px - var(--sk-lift));right:calc(-3px + var(--sk-shift));
+  bottom:calc(-3px + var(--sk-lift));left:calc(-3px - var(--sk-shift));
+  -webkit-mask:radial-gradient(closest-side,transparent 78%,#000 80%);
+          mask:radial-gradient(closest-side,transparent 78%,#000 80%)}
+.skbtn .lb{position:absolute;z-index:3;text-align:center;font-size:11px;pointer-events:auto;
+  left:calc(0px - var(--sk-shift));right:calc(0px + var(--sk-shift));bottom:calc(-6px + var(--sk-lift));
+  font-weight:700;color:#e8eef5;letter-spacing:.5px;
+  text-shadow:0 1px 3px #000,0 0 6px #000,0 0 10px #000}
+/* 就绪标志 = 只有黄色菱形，不要外圈圆环 */
+.skbtn.ready .ring{display:none}
+.skbtn.ready::before{background:#ffd200;box-shadow:0 0 0 1px rgba(255,210,0,.35)}
+.skbtn.ready::after{background:linear-gradient(160deg,#5d4a0a,#191204)}
+.skbtn.ready .ic{filter:brightness(1.15) saturate(1.1)}
+.skbtn.ready .lb{color:#ffd200;font-size:10px}
+.skbtn.ready{animation:skpulse 1.15s ease-in-out infinite}
+@keyframes skpulse{
+  0%,100%{filter:drop-shadow(0 0 5px rgba(255,210,0,.45))}
+  50%{filter:drop-shadow(0 0 16px rgba(255,210,0,.95))}}
+.skbtn.active::before{background:#7ce0ff}
+.skbtn.active{filter:drop-shadow(0 0 12px rgba(124,224,255,.75))}
+.skbtn:not(.ready){cursor:default}
+.skbtn:hover::before{background:#fff}
+.skbtn.ready:hover::before{background:#fff8c8}
+/* 额外增益效果提示条 */
+.hud-supply{position:absolute;left:50%;top:132px;transform:translateX(-50%);z-index:46;
+  min-width:430px;padding:14px 30px 16px;text-align:center;pointer-events:none;
+  background:var(--ef-hud-bg-2,rgba(12,16,21,.94));
+  border:1px solid var(--ef-hud-line,rgba(127,233,255,.34));border-left:5px solid var(--ef-hud-cyan,#7fe9ff);
+  box-shadow:0 10px 40px rgba(0,0,0,.7);transition:opacity .5s,transform .5s}
+.hud-supply.out{opacity:0;transform:translateX(-50%) translateY(-14px)}
+.hud-supply .sl-title{font-size:13px;letter-spacing:.32em;color:var(--ef-hud-cyan,#7fe9ff);margin-bottom:6px}
+.hud-supply .sl-name{font-size:22px;color:#fff;font-weight:700}
+.hud-supply .sl-cond{font-size:13px;color:var(--ef-hud-dim,rgba(231,242,247,.7));margin-top:5px}
+/* 声音开关（与齿轮同排） */
+.hud-sound{font-size:26px;font-weight:700;color:var(--ef-hud-cyan,#7fe9ff);line-height:1;
+  border:1px solid var(--ef-hud-line-2,rgba(127,233,255,.18));background:rgba(12,16,21,.72);border-radius:0}
+.hud-killtotal{margin-left:auto;margin-right:14px;color:#fff;font-size:22px;display:flex;align-items:baseline;gap:3px;opacity:.9}
+.hud-killtotal i{font-style:normal;font-size:13px;color:rgba(255,255,255,.65);margin-right:3px}
+.hud-killtotal span{font-size:16px;color:rgba(255,255,255,.6)}
+.hud-kill{margin-left:0}
+/* 暂停申请条 */
+.hud-pausereq{position:absolute;left:50%;top:150px;transform:translateX(-50%);z-index:45;display:none}
+.hud-pausereq .prbox{background:rgba(18,17,18,.95);border:1px solid rgba(255,255,255,.25);padding:20px 28px;
+  display:flex;flex-direction:column;gap:16px;align-items:center;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.hud-pausereq .prtitle{color:#fff;font-size:20px}
+.hud-pausereq .prbtns{display:flex;gap:12px}
+.hud-bcard.picked{outline:1px solid var(--ef-hud-cyan,#7fe9ff);outline-offset:-3px;transform:translateY(-8px);
+  box-shadow:0 0 0 3px rgba(127,233,255,.22),0 -4px 18px rgba(0,0,0,.6)}
+/* ---------------- 干员详情面板（立绘 + 数值） ---------------- */
+.hud-oppanel{position:absolute;left:0;bottom:214px;width:520px;height:560px;display:none;pointer-events:none;overflow:hidden}
+.hud-oppanel.on{display:block;pointer-events:auto}
+.hud-oppanel .op-art{position:absolute;left:0;top:0;width:420px;height:100%;
+  background:no-repeat 50% 6%;background-size:contain;filter:drop-shadow(0 6px 24px rgba(0,0,0,.7))}
+.hud-oppanel .op-shade{position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 42%,transparent 72%),
+             linear-gradient(0deg,rgba(0,0,0,.9) 0%,transparent 46%)}
+.hud-oppanel .op-info{position:absolute;left:16px;right:16px;bottom:22px;color:#fff}
+.hud-oppanel .op-top{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.hud-oppanel .op-class{width:58px;height:58px;display:flex;align-items:center;justify-content:center;position:relative;
+  outline:3px solid rgba(79,195,232,.95);outline-offset:1px}
+.hud-oppanel .op-class img{width:32px;height:32px;object-fit:contain;filter:brightness(0) invert(1)}
+.hud-oppanel .op-name{font-size:30px;font-weight:700;text-shadow:0 2px 8px #000}
+.hud-oppanel .op-elite{font-size:15px;color:#ffd76a}
+.hud-oppanel .op-stats{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px}
+.hud-oppanel .op-stat{display:flex;align-items:baseline;gap:6px;font-size:16px}
+.hud-oppanel .op-stat i{font-style:normal;color:#bdbdbd;font-size:14px}
+.hud-oppanel .op-stat b{font-size:19px}
+.hud-oppanel .op-hp{height:14px;background:rgba(0,0,0,.6);position:relative;border:1px solid rgba(255,255,255,.3)}
+.hud-oppanel .op-hp>i{position:absolute;left:0;top:0;bottom:0;background:#019efe}
+.hud-oppanel .op-hptxt{font-size:14px;color:#cfe9ff;margin-top:3px}
+.hud-oppanel .op-skillrow{display:flex;gap:10px;align-items:center;margin-top:8px}
+.hud-oppanel .op-skic{width:44px;height:44px;background:#222 center/cover no-repeat;border:2px solid rgba(255,255,255,.4)}
+.hud-oppanel .op-skillrow b{font-size:19px;display:block}
+.hud-oppanel .op-skillrow span{font-size:14px;color:#ffd76a}
+.hud-oppanel .op-talent{font-size:14px;color:#c9c9c9;margin-top:6px}
+.hud-oppanel .op-tip{font-size:15px;color:#8fd6ff}
+/* ==========================================================================
+   干员详情面板：本轮补齐官方 02 §4.1/§4.2 的第 ⑤ 项「攻击范围网格」与第 ⑨ 项「技能标签行」，
+   并给四维加实时增减色（参考 detailPanel.js statTone）
+   ========================================================================== */
+.hud-oppanel .op-gridrow{margin:2px 0 8px}
+/* 攻击范围网格：官方 02 §7 实测——单元格 ≈21×20px（2844 坐标）、pitch ≈23px、
+   描边 #F97709、填充 rgba(230,120,20,0.45)、自身站位格纯白 #FFFFFF */
+.hud-oppanel .op-range{display:grid;gap:2px}
+.hud-oppanel .op-range i{width:20px;height:20px;border:2px solid rgba(249,119,9,.85);border-radius:2px;box-sizing:border-box;display:block}
+.hud-oppanel .op-range i.on{background:rgba(230,120,20,.45)}
+.hud-oppanel .op-range i.self{background:#fff;border-color:#fff}
+.hud-oppanel .op-range.all{font-size:15px;color:#bfe8ff}
+.hud-oppanel .op-gridlb{font-size:13px;color:#efefef;margin-top:3px}
+/* 技能标签行：官方 02 §4.2 第 9 项三个胶囊（自动回复 = 绿 #8FC41E，其余半透明白灰） */
+.hud-oppanel .op-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.hud-oppanel .op-tag{font-size:13px;color:#fff;background:rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.hud-oppanel .op-tag.sp{background:#8FC41E}
+.hud-oppanel .op-ammo{font-size:13px;color:#ffd76a;display:block;margin-top:2px}
+/* 状态（近似：文字标签 + 剩余秒数，替代参考项目 effectsList.js 的图标列） */
+.hud-oppanel .op-buffs{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.hud-oppanel .op-buffs .chip{font-size:12px;color:#dff3ff;background:rgba(24,183,240,.22);
+  border:1px solid rgba(24,183,240,.6);border-radius:2px;padding:1px 7px}
+.hud-oppanel .op-buffs .chip.bad{color:#ffd9d9;background:rgba(232,64,74,.24);border-color:rgba(232,64,74,.7)}
+/* 四维实时增减色（参考 detailPanel.js statTone：增益绿、减益红） */
+.hud-oppanel .op-stat.is-up b{color:#7fe07f}
+.hud-oppanel .op-stat.is-down b{color:#ff8080}
