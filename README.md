@@ -55,18 +55,21 @@
 | `game-assets-1.zip` | `audio/` `chibi/` `chibi_battle/` `enemies/` `example/` `fx/` + 根目录零散贴图 |
 | `game-assets-2.zip` | `maps/` `modules/` `ops/` `skills/` `ui/` |
 
-**用法：把两个 zip 都解压到本仓库根目录**，它们各自带着 `游戏/assets/…` 的路径，会合并进正确位置：
+**用法：把两个 zip 都解压到 `游戏/` 目录**（不是仓库根）。zip 内的条目名是纯 ASCII 的
+`assets/…`——这是刻意的，Windows 资源管理器自带的解压会把 UTF-8 的条目名弄乱，而这个包就是要用
+资源管理器打开的。解压后应当得到：
 
 ```
-<仓库根>/游戏/assets/chibi/…
-<仓库根>/游戏/assets/ops/…
+游戏/assets/chibi/…
+游戏/assets/ops/…
+游戏/assets/audio/…
 ```
 
-解压后 `游戏/assets/` 应包含 11 个子目录 + 12 个零散贴图。
+也就是 `游戏/assets/` 下 11 个子目录 + 12 个零散贴图。
 
-> The 1.95 GB asset set ships as two split Release archives because this machine cannot reach
-> `github.com` over git and the REST API budget (5,000 requests/hour) does not cover 14,866 binary
-> uploads. Extract **both** zips at the repository root; they carry their `游戏/assets/…` paths.
+> The archives' entry names are ASCII (`assets/…`) on purpose — Windows Explorer's built-in
+> extractor mangles UTF-8 entry names. Extract **both** zips into the `游戏/` directory, not the
+> repository root.
 
 ---
 
